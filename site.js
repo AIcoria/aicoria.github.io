@@ -1,4 +1,4 @@
-import { ALCOR, DIPPER, STARS } from './stars.js?1.0.1';
+import { ALCOR, DIPPER, STARS } from './stars.js?1.1.0';
 
 // ---- The sky -------------------------------------------------------------------
 // A long photo of the northern sky, as it is now for people in this time zone. The stars
@@ -186,6 +186,15 @@ place.addEventListener('click', ({ target }) => {
   showCard(true);
 });
 startOver(false);
+
+// ---- The memory AI ----------------------------------------------------------------
+// Whoever downloads Alcor without AIs can add the small one for its memory. Then the links
+// lead to the setup that brings it.
+
+for (const add of document.querySelectorAll('.add')) {
+  add.hidden = false;
+  add.addEventListener('click', () => document.documentElement.toggleAttribute('data-memory'));
+}
 
 // ---- What can be switched ----------------------------------------------------------
 
