@@ -1,4 +1,4 @@
-import { ALCOR, DIPPER, STARS } from './stars.js?1.1.0';
+import { ALCOR, DIPPER, STARS } from './stars.js?1.2.0';
 
 // ---- The sky -------------------------------------------------------------------
 // A long photo of the northern sky, as it is now for people in this time zone. The stars
@@ -141,6 +141,9 @@ const [first, ...others] = [place.firstElementChild, ...document.querySelector('
 const last = others.pop(), row = document.querySelector('#version').content.firstElementChild;
 const ORIGINAL = list.querySelector('strong').textContent, IN_USE = list.querySelector('span').textContent;
 let versions, queue;
+// Texts that only this script needs, in the language of the page.
+const words = document.querySelector('#words').content;
+const word = (name, value = '') => words.querySelector(`[data-for=${name}]`).textContent.replace('{0}', () => value);
 
 function showCard(focus) {
   const card = (queue[0] ?? last).cloneNode(true);
@@ -154,22 +157,22 @@ function showVersions(grew) {
   const all = versions.map(({ title }, i) => {
     const el = row.cloneNode(true), now = i === versions.length - 1;
     el.querySelector('strong').textContent = title;
-    el.querySelector('span').textContent = now ? IN_USE : `Version ${i + 1}`;
+    el.querySelector('span').textContent = now ? IN_USE : word('version', i + 1);
     if (now) { el.querySelector('button').remove(); el.classList.toggle('fresh', grew); } else el.querySelector('button').addEventListener('click', () => goBack(i));
     return el;
   }).reverse();
   list.replaceChildren(...all.slice(0, 5));
 }
 const say = (what) => { document.querySelector('#said').textContent = what; };
-function add(title, does) { versions.push({ title, does }); showVersions(true); }
+function add(title, does, of = title) { versions.push({ title, does, of }); showVersions(true); }
 function goBack(i) {
-  const { title, does } = versions[i];
-  add(`Went back to "${title.replace(/^Went back to "(.*)"$/, '$1')}"`, does);
-  say(`The older code is in use. This is version ${versions.length}.`);
+  const { of, does } = versions[i];
+  add(word('back', of), does, of);
+  say(word('older', versions.length));
   list.querySelector('button')?.focus({ preventScroll: true });
 }
 function startOver(focus) {
-  versions = [{ title: ORIGINAL, does: [] }];
+  versions = [{ title: ORIGINAL, does: [], of: ORIGINAL }];
   queue = [first, ...others];
   showVersions(false);
   showCard(focus);
@@ -181,8 +184,8 @@ place.addEventListener('click', ({ target }) => {
   const change = queue.shift(), title = change.querySelector('h3').textContent;
   if (button.classList.contains('approve')) {
     add(title, [...versions.at(-1).does, change.dataset.does]);
-    say(`Approved. Version ${versions.length} is in use now.`);
-  } else say('Declined. Nothing changed.');
+    say(word('approved', versions.length));
+  } else say(word('declined'));
   showCard(true);
 });
 startOver(false);
@@ -194,6 +197,26 @@ startOver(false);
 for (const add of document.querySelectorAll('.add')) {
   add.hidden = false;
   add.addEventListener('click', () => document.documentElement.toggleAttribute('data-memory'));
+}
+
+// ---- Languages ----------------------------------------------------------------------
+// When the browser asks for another language that is there, a line on top leads to it, until
+// somebody chooses in the menu.
+
+const menu = document.querySelector('#language'), also = document.querySelector('#also');
+addEventListener('click', ({ target }) => {
+  if (menu.open && !menu.contains(target)) menu.open = false;
+  const { hreflang } = target.closest('#language a, #also a') ?? {};
+  if (hreflang) try { localStorage.setItem('language', hreflang); } catch { /* only for this visit */ }
+});
+addEventListener('keydown', ({ key }) => { if (key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+const its = document.documentElement.lang.slice(0, 2);
+const theirs = navigator.languages.map((one) => one.slice(0, 2).toLowerCase()).find((one) => one === its || also.querySelector(`[hreflang="${one}"]`));
+let before = null;
+try { before = localStorage.getItem('language'); } catch { /* this browser keeps nothing */ }
+if (theirs && theirs !== its && before !== its) {
+  for (const link of also.children) link.hidden = link.hreflang !== theirs;
+  also.hidden = false;
 }
 
 // ---- What can be switched ----------------------------------------------------------
@@ -211,7 +234,7 @@ const button = document.querySelector('#theme');
 const label = () => {
   const night = document.documentElement.dataset.theme === 'dark';
   button.setAttribute('aria-pressed', String(night));
-  button.title = night ? 'Switch to light' : 'Switch to dark';
+  button.title = word(night ? 'light' : 'dark');
 };
 new MutationObserver(label).observe(document.documentElement, { attributeFilter: ['data-theme'] });
 label();

@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Alcor，会改写自己的 AI</title>
+<meta name="description" content="一个免费的 AI，在你自己的 Windows 电脑上运行。它会记住你告诉它的事，从错误中学习，改进自己的代码，每次改动都等你批准。">
+<meta name="theme-color" content="#0d1843">
+<link rel="canonical" href="https://aicoria.github.io/zh/">
+<link rel="alternate" hreflang="en" href="https://aicoria.github.io/">
+<link rel="alternate" hreflang="es" href="https://aicoria.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://aicoria.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://aicoria.github.io/de/">
+<link rel="alternate" hreflang="pt-BR" href="https://aicoria.github.io/pt/">
+<link rel="alternate" hreflang="zh-CN" href="https://aicoria.github.io/zh/">
+<link rel="alternate" hreflang="x-default" href="https://aicoria.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aicoria.github.io/zh/">
+<meta property="og:title" content="Alcor，会改写自己的 AI">
+<meta property="og:description" content="一个免费的 AI，在你自己的 Windows 电脑上运行。它会改进自己的代码，改之前先问你。">
+<meta property="og:image" content="https://aicoria.github.io/pictures/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../pictures/icon.png" type="image/png">
+<link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<script src="../theme.js?1.2.0"></script>
+<link rel="stylesheet" href="../style.css?1.2.0">
+<script type="module" src="../site.js?1.2.0"></script>
+</head>
+<body>
+<a class="skip" href="#itself">跳到正文</a>
+
+<nav class="bar" aria-label="本页内容">
+  <div class="wide">
+    <a class="name" href="#top"><svg data-rings="4" aria-hidden="true"></svg>Alcor</a>
+    <ul>
+      <li><a href="#itself">它能做什么</a></li>
+      <li><a href="#stays">隐私</a></li>
+      <li><a href="#questions">常见问题</a></li>
+    </ul>
+    <details id="language">
+      <summary title="语言" aria-label="语言"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="M2.800 10h14.400M10 2.800c-4.600 4.200-4.600 10.200 0 14.400M10 2.800c4.600 4.200 4.600 10.200 0 14.400"/></svg></summary>
+      <ul><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt">Português</a></li><li><a href="./" lang="zh-CN" hreflang="zh" aria-current="page">简体中文</a></li></ul>
+    </details>
+    <button id="theme" type="button" aria-label="深色模式" hidden>
+      <svg class="in-dark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.500"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.350 4.350l1.400 1.400M14.250 14.250l1.400 1.400M4.350 15.650l1.400-1.400M14.250 5.750l1.400-1.400"/></svg>
+      <svg class="in-light" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.800 11.900A7 7 0 1 1 8.100 3.200a5.500 5.500 0 0 0 8.700 8.700z"/></svg>
+    </button>
+    <a class="button get" href="#download">下载</a>
+  </div>
+</nav>
+
+<header class="sky" id="top">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wide opening">
+    <p id="also" hidden><a href="../" lang="en" hreflang="en" hidden>This page is also in English</a><a href="../es/" lang="es" hreflang="es" hidden>Esta página también está en español</a><a href="../fr/" lang="fr" hreflang="fr" hidden>Cette page existe aussi en français</a><a href="../de/" lang="de" hreflang="de" hidden>Diese Seite gibt es auch auf Deutsch</a><a href="../pt/" lang="pt-BR" hreflang="pt" hidden>Esta página também está em português</a></p>
+    <h1>会改写自己的 AI，改之前先问你</h1>
+    <p class="lead">Alcor 在你自己的 Windows 电脑上运行。它会记住你告诉它的事，从错误中学习，并改进自己的代码。每次改动都会先经过测试，然后等你同意。</p>
+    <div class="buttons">
+      <div>
+        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="下载带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>带预装 AI</a>
+        <p>首次打开时会自动下载</p>
+      </div>
+      <div>
+        <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="下载不带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>不带预装 AI</a>
+        <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="下载不带预装 AI、但带记忆 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>不带预装 AI</a>
+        <p class="alone">只有应用，AI 由你自己添加</p>
+        <p class="along">应用，加一个用于记忆的小型 AI</p>
+        <button class="add" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="alone" d="M10 4.5v11M4.5 10h11"/><path class="along" d="m4.5 10.5 3.700 3.700 7.300-8"/></svg><span class="alone">添加记忆 AI</span><span class="along">已添加记忆 AI</span></button>
+      </div>
+    </div>
+    <p class="small">免费，适用于 Windows 11。<a href="#download">我该选哪个？</a></p>
+  </div>
+  <div class="wide above">
+    <fieldset class="tabs" id="looks"><legend class="unseen">应用的外观</legend>
+      <label><input type="radio" name="look" value="apple" checked><span>Apple 风格</span></label>
+      <label><input type="radio" name="look" value="windows"><span>Windows 风格</span></label>
+      <label><input type="radio" name="look" value="simple"><span>简洁</span></label>
+    </fieldset>
+    <p class="caption">这是你所在时区此刻的北方星空。金色的那颗就是 Alcor（辅星），北斗七星斗柄上一颗暗淡的小星。古人曾用它来测试视力。</p>
+  </div>
+  <figure class="wide window first" data-look="apple">
+    <picture class="apple in-light"><source media="(max-width: 700px)" srcset="../pictures/apple-light-phone.webp"><img src="../pictures/apple-light-1200.webp" srcset="../pictures/apple-light-1200.webp 1200w, ../pictures/apple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Apple 风格的 Alcor。它回答冬夜用双筒望远镜能看到什么：它查看了记忆，用表格列出四样东西，并记下这个人想找到开阳星和辅星。"></picture>
+    <picture class="apple in-dark"><source media="(max-width: 700px)" srcset="../pictures/apple-dark-phone.webp"><img src="../pictures/apple-dark-1200.webp" srcset="../pictures/apple-dark-1200.webp 1200w, ../pictures/apple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Apple 风格的 Alcor，深色。它回答冬夜用双筒望远镜能看到什么：它查看了记忆，用表格列出四样东西，并记下这个人想找到开阳星和辅星。"></picture>
+    <picture class="windows in-light"><source media="(max-width: 700px)" srcset="../pictures/windows-light-phone.webp"><img src="../pictures/windows-light-1200.webp" srcset="../pictures/windows-light-1200.webp 1200w, ../pictures/windows-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，Windows 风格"></picture>
+    <picture class="windows in-dark"><source media="(max-width: 700px)" srcset="../pictures/windows-dark-phone.webp"><img src="../pictures/windows-dark-1200.webp" srcset="../pictures/windows-dark-1200.webp 1200w, ../pictures/windows-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，Windows 风格，深色"></picture>
+    <picture class="simple in-light"><source media="(max-width: 700px)" srcset="../pictures/simple-light-phone.webp"><img src="../pictures/simple-light-1200.webp" srcset="../pictures/simple-light-1200.webp 1200w, ../pictures/simple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，简洁风格"></picture>
+    <picture class="simple in-dark"><source media="(max-width: 700px)" srcset="../pictures/simple-dark-phone.webp"><img src="../pictures/simple-dark-1200.webp" srcset="../pictures/simple-dark-1200.webp 1200w, ../pictures/simple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，简洁风格，深色"></picture>
+  </figure>
+</header>
+
+<main>
+<section id="itself" class="wide">
+  <div class="beside">
+    <div>
+      <h2>它会修改自⁠己的代码</h2>
+      <p>你可以让它学一项还不会的技能，也可以让它自己找弱点。它会阅读自己的代码，写出改动并进行测试。</p>
+      <p>然后你能看到每一行，由你决定。用这四个改动试试看。</p>
+    </div>
+    <div id="waiting">
+      <article class="change" data-does="longer">
+        <header>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 6 3 10l4 4M13 6l4 4-4 4"/></svg>
+          <div><h3>在长对话中记住更多内容</h3><p><b>它自己的代码</b>，等你批准</p></div>
+        </header>
+        <p>你两次告诉我，我忘了你开头说过的话。现在还有空间多记四分之一。</p>
+        <p class="passed">9 项测试全部通过</p>
+        <pre tabindex="0" aria-label="改动的行"><code><span>const MOST_NOTES = 12;</span>
+<span>const MOST_LESSONS = 10;</span>
+<del>const MOST_HISTORY = 160_000;</del>
+<ins>const MOST_HISTORY = 200_000;</ins></code></pre>
+        <footer><button type="button" class="button decline">拒绝</button><button type="button" class="button approve">批准</button></footer>
+      </article>
+    </div>
+  </div>
+
+  <div class="beside grown">
+    <figure class="mark"><svg data-rings="1" id="mark" aria-hidden="true"></svg><figcaption>你每批准一次改动，它的标志就多一道环，就像星星划过的轨迹</figcaption></figure>
+    <div>
+      <h3>每个版本都会保留</h3>
+      <p>更喜欢以前的某个版本？点一下就能恢复。外围的应用是锁定的，所以糟糕的改动既不会弄丢你的对话，也不会弄丢这个按钮。</p>
+      <ol id="versions"><li><div><strong>最初版本</strong><span>当前使用</span></div></li></ol>
+    </div>
+  </div>
+  <p id="said" class="unseen" role="status"></p>
+
+  <template id="changes">
+    <article class="change" data-does="moon">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.500l1.700 4.800 4.800 1.700-4.800 1.700L10 16.500l-1.700-4.800L3.500 10l4.800-1.700z"/></svg>
+        <div><h3>知道月相</h3><p><b>一项新技能</b>，等你批准</p></div>
+      </header>
+      <p>你常问晚上能看到什么。明亮的月亮会盖过暗淡的天体，所以现在我可以先查一下月相再回答。</p>
+      <p class="passed">8 项测试全部通过</p>
+      <pre tabindex="0" aria-label="新增的行"><code><ins>const age = (((day - FIRST) % MONTH) + MONTH) % MONTH;</ins>
+<ins>const lit = Math.round((1 - Math.cos((age / MONTH) * 2 * Math.PI)) * 50);</ins>
+<ins>return NAMES[Math.round((age / MONTH) * 8) % 8] + ', ' + lit + '% lit';</ins></code></pre>
+      <footer><button type="button" class="button decline">拒绝</button><button type="button" class="button approve">批准</button></footer>
+    </article>
+    <article class="change" data-does="rounder">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.500"/><path d="M10 3.500v13a6.500 6.500 0 0 0 0-13z" class="full"/></svg>
+        <div><h3>更圆的边角</h3><p><b>它的外观</b>，等你批准</p></div>
+      </header>
+      <p>你想要更柔和的外观。</p>
+      <p class="passed">9 项测试全部通过</p>
+      <pre tabindex="0" aria-label="改动的行"><code><del>"corner": 18,</del>
+<ins>"corner": 20,</ins></code></pre>
+      <footer><button type="button" class="button decline">拒绝</button><button type="button" class="button approve">批准</button></footer>
+    </article>
+    <article class="change" data-does="cups">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.500l1.700 4.800 4.800 1.700-4.800 1.700L10 16.500l-1.700-4.800L3.500 10l4.800-1.700z"/></svg>
+        <div><h3>把杯换算成毫升</h3><p><b>一项新技能</b>，等你批准</p></div>
+      </header>
+      <p>你的菜谱用杯，而你的厨房秤用克和毫升。</p>
+      <p class="passed">9 项测试全部通过</p>
+      <pre tabindex="0" aria-label="新增的行"><code><ins>description: 'Turn cups of a recipe into milliliters.',</ins>
+<ins>run({ amount }) { return (amount * 236.6).toFixed(1) + ' ml'; },</ins></code></pre>
+      <footer><button type="button" class="button decline">拒绝</button><button type="button" class="button approve">批准</button></footer>
+    </article>
+    <article class="change done">
+      <h3>没有等你批准的改动</h3>
+      <p>在应用里，只要你允许，它会继续寻找可以改进的地方。</p>
+      <footer><button type="button" class="button decline again">重新开始</button></footer>
+    </article>
+  </template>
+  <template id="words"><p data-for="version">版本 {0}</p><p data-for="back">已恢复到“{0}”</p><p data-for="older">现在使用较早的代码。这是版本 {0}。</p><p data-for="approved">已批准。现在使用版本 {0}。</p><p data-for="declined">已拒绝。没有任何变化。</p><p data-for="light">切换到浅色</p><p data-for="dark">切换到深色</p></template>
+  <template id="version"><li><div><strong></strong><span></span></div><button type="button" class="button decline">恢复</button></li></template>
+</section>
+
+<section class="wide" id="remembers">
+  <div class="beside">
+    <div>
+      <h2>它会记住，也让你看到记了什么</h2>
+      <p>关于你的事实、从你的反馈中得到的经验，以及它查到的内容。每条笔记都写明来源。你可以修改、删除，或者关闭学习。</p>
+      <p>当你告诉它某个回答错了，它会记下原因，下次回答类似问题之前先看这份记录。</p>
+    </div>
+    <figure class="paper">
+      <img class="in-light" src="../pictures/memory-light.webp" width="604" height="493" loading="lazy" alt="“记忆”页面。关于你：有一只叫 Pepper 的狗，星期天烤面包，有一副 10x50 双筒望远镜。经验：回答要简短，除非我要求细节。用克和毫升给出用量。">
+      <img class="in-dark" src="../pictures/memory-dark.webp" width="604" height="493" loading="lazy" alt="深色的“记忆”页面。关于你：有一只叫 Pepper 的狗，星期天烤面包，有一副 10x50 双筒望远镜。经验：回答要简短，除非我要求细节。用克和毫升给出用量。">
+    </figure>
+  </div>
+</section>
+
+<section id="spaces">
+  <div class="wide">
+    <h2>聊天、代码和科学，一个应用就够了</h2>
+    <p class="large">提问、写作、做计划，或者直接开口说话。给它看图片、文档和 YouTube 视频，也可以让它为你画画。给它一个目标，它会连续工作好几个小时。</p>
+  </div>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/code-light-phone.webp"><img src="../pictures/code-light-1200.webp" srcset="../pictures/code-light-1200.webp 1200w, ../pictures/code-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 做了一个显示今天月亮模样的网页。网页就在对话旁边运行：盈凸月，被照亮 74%。"></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/code-dark-phone.webp"><img src="../pictures/code-dark-1200.webp" srcset="../pictures/code-dark-1200.webp 1200w, ../pictures/code-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 做了一个显示今天月亮模样的网页。网页就在对话旁边运行：盈凸月，被照亮 74%。"></picture>
+    </figure>
+    <div>
+      <h3>代码</h3>
+      <p>说出你想要的东西。它会写代码，能运行 19 种语言，并修复出错的地方。你可以检查每一行改动，也可以全部撤销。</p>
+    </div>
+  </div>
+  <div class="wide far">
+    <div>
+      <h3>科学</h3>
+      <p>它会查找并阅读论文，把自己的每个论断与来源对照，并标出无法证实的内容。它还能用你的数据画出图表。</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/science-light-phone.webp"><img src="../pictures/science-light-1200.webp" srcset="../pictures/science-light-1200.webp 1200w, ../pictures/science-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 算出了奥斯陆、罗马和内罗毕全年的白昼时长，并画成有三条线的图表。"></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/science-dark-phone.webp"><img src="../pictures/science-dark-1200.webp" srcset="../pictures/science-dark-1200.webp 1200w, ../pictures/science-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 算出了奥斯陆、罗马和内罗毕全年的白昼时长，并画成有三条线的图表。"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="wide" id="stays">
+  <h2>哪些留在你的电脑上，哪些会离开</h2>
+  <div class="border">
+    <div class="pc">
+      <h3>留在电脑上</h3>
+      <ul>
+        <li>你的对话、笔记和文件</li>
+        <li>AI 本身，所以没有网络也能回答</li>
+        <li>它对自己做过的所有改动</li>
+      </ul>
+      <p>不需要注册账号，应用也不会上报任何关于你的信息。</p>
+    </div>
+    <div class="out">
+      <h3>会离开，而且只在这些时候</h3>
+      <dl>
+        <div><dt>当它搜索网页时</dt><dd><b>你的搜索词</b><span>会发送到 DuckDuckGo、维基百科或论文库。它像浏览器一样打开网页。</span></dd></div>
+        <div><dt>当你搜索更多 AI 时</dt><dd><b>你的搜索词</b><span>会在你点击“搜索”时发送到 Ollama 和 Hugging Face。你可以关闭这项搜索。</span></dd></div>
+        <div><dt>当你连接云端 AI 时</dt><dd><b>你写给它的内容</b><span>会发送给它的提供商。你的密钥加密保存在你的电脑上。</span></dd></div>
+        <div><dt>当某项技能需要网站时</dt><dd><b>它在那里查询的内容</b><span>会发送到那个网站，例如查天气用的 Open-Meteo。新网站总要先经你同意。</span></dd></div>
+        <div><dt>当它下载或检查新版本时</dt><dd><b>没有任何关于你的信息。</b><span>AI 来自 Ollama 和 Hugging Face，其他组件来自各自的制作者。它会向本网站查询更新，你可以关闭这一功能。</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wide">
+    <h2>下载 Alcor 1.2.0</h2>
+    <div class="choices">
+      <div>
+        <h3>带预装 AI</h3>
+        <p>首次打开时，它会查看你的显卡并下载合适的 AI，以及语音、图片和代码所需的一切。下载时你可以先四处看看。</p>
+        <div class="extra">
+          <p class="has"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.7 3.7 7.3-8"/></svg>已包含记忆 AI</p>
+          <p>一个小型 AI，即使你换了说法，也能找到对应的记忆。</p>
+        </div>
+        <p class="size">110 MB，之后再下载 7 到 35 GB</p>
+        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="下载带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载带 AI 的版本</a>
+      </div>
+      <div>
+        <h3>不带预装 AI</h3>
+        <p>只有应用。启动后从列表中选一个 AI，或者在 Ollama 和 Hugging Face 上搜索其他的。它也可以使用你已有的 Ollama，或你自己在 Claude、OpenAI、Google 等处的账号。</p>
+        <div class="extra">
+          <button class="add" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="alone" d="M10 4.5v11M4.5 10h11"/><path class="along" d="m4.5 10.5 3.700 3.700 7.300-8"/></svg><span class="alone">添加记忆 AI</span><span class="along">已添加记忆 AI</span></button>
+          <noscript><p><a href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe">下载带记忆 AI 的版本</a></p></noscript>
+          <p>你在应用里选任何 AI 时，它都会一起下载。如果你只用云端 AI 或自己的 Ollama，就在这里添加它。</p>
+        </div>
+        <p class="size"><span class="alone">110 MB</span><span class="along">110 MB，之后再下载 0.7 GB</span></p>
+        <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="下载不带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载不带 AI 的版本</a>
+        <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="下载不带预装 AI、但带记忆 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载带记忆 AI 的版本</a>
+      </div>
+    </div>
+
+    <div class="apart">
+      <h3 id="which">你的电脑会用哪个 AI</h3>
+      <div>
+        <div class="scroll" tabindex="0" role="region" aria-labelledby="which">
+          <table>
+            <thead><tr><th scope="col">显卡</th><th scope="col">AI</th><th scope="col">速度</th><th scope="col">下载大小</th><th scope="col">磁盘空间</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">16 GB 或更多</th><td data-is="AI">Muse Glimmer 1.5</td><td data-is="速度">快</td><td data-is="下载大小">31 到 35 GB</td><td data-is="磁盘空间">50 GB</td></tr>
+              <tr><th scope="row">6 到 12 GB</th><td data-is="AI">MiMo 2.6</td><td data-is="速度">快</td><td data-is="下载大小">19 到 23 GB</td><td data-is="磁盘空间">35 GB</td></tr>
+              <tr><th scope="row">3 到 4 GB</th><td data-is="AI">Bonsai 2</td><td data-is="速度">快</td><td data-is="下载大小">7 到 11 GB</td><td data-is="磁盘空间">21 GB</td></tr>
+              <tr><th scope="row">无，16 GB 内存</th><td data-is="AI">MiMo 2.6</td><td data-is="速度">慢</td><td data-is="下载大小">11 GB</td><td data-is="磁盘空间">21 GB</td></tr>
+              <tr><th scope="row">无，8 GB 内存</th><td data-is="AI">Bonsai 2</td><td data-is="速度">慢</td><td data-is="下载大小">7 GB</td><td data-is="磁盘空间">17 GB</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">下载内容包含所需的一切，也包括语音、图片和代码。这些 AI 都免费且开放：Meta 的 <a href="https://ollama.com/library/muse-glimmer-1.5">Muse Glimmer 1.5</a>、小米的 <a href="https://ollama.com/library/mimo-v2.6">MiMo 2.6</a> 和 Prism ML 的 <a href="https://ollama.com/library/bonsai-2">Bonsai 2</a>。你可以在设置中添加其他 AI，例如阿里巴巴的 Qwen 4。</p>
+      </div>
+    </div>
+
+    <div class="apart">
+      <h3>Windows 会发出警告</h3>
+      <div>
+        <p>Alcor 没有用付费证书签名，所以 Windows 会提示它保护了你的电脑。如果你信任 Alcor，请选择<strong>更多信息</strong>，再选择<strong>仍要运行</strong>。如果开启了智能应用控制 (Smart App Control)，Windows 会阻止它，而且无法为单个应用设置例外。</p>
+        <details class="sure">
+          <summary>核对你下载的是否为原版文件</summary>
+          <p>在 PowerShell 中，进入下载文件所在的文件夹，运行这条命令。结果必须与这里的一致。</p>
+          <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>d96b1d8efc49d16773f68cc2eef75797bcfb11e82ddd00414bfec6b5ab87c70d</dd><dt>Alcor-setup.exe</dt><dd>bff0afbba601053b77a0e2b02fd5f49369828375de20fafb6fe9f655711467d8</dd><dt>Alcor-setup-with-memory.exe</dt><dd>652651d1b4b105ebf3e1cbf1395a4323702aa746b65374c9a7b13411a2035cd9</dd></dl>
+        </details>
+      </div>
+    </div>
+
+    <div class="apart" id="questions">
+      <h2>常见问题</h2>
+      <div class="questions">
+        <details><summary>要花多少钱？</summary><p>不花钱。没有账号，没有订阅，也没有广告。只有当你连接云端 AI 时，才按其提供商的价格收费。那时 Alcor 会显示你的用量。</p></details>
+        <details><summary>它和大型 AI 一样聪明吗？</summary><p>不。能装进一台电脑的 AI，懂的比数据中心里的少，犯的错也更多。重要的内容请自己核实。遇到难题，你可以用自己的密钥连接一个大型 AI。</p></details>
+        <details><summary>它支持哪些语言？</summary><p>应用有英语、西班牙语、法语、德语、葡萄牙语和简体中文。它默认使用 Windows 的语言，你也可以在设置中选择其他语言。你用什么语言写，AI 就用什么语言回答。</p></details>
+        <details><summary>没有网络能用吗？</summary><p>可以，只要全部下载完毕：对话、记忆、代码、图片和语音都能用。搜索网页、阅读论文和云端 AI 则需要网络。</p></details>
+        <details><summary>它会把自己改坏吗？</summary><p>它只能改动让它思考、说话和学习的少数几个文件。改动必须先通过测试，所有旧版本也都会保留。应用的其余部分是锁定的。</p></details>
+        <details><summary>我能看它的代码吗？</summary><p>它会改写的那部分可以：那是普通的 JavaScript，应用也会向你展示每次改动。外围的应用可以免费使用，但不开源。</p></details>
+        <details><summary>更新是怎么进行的？</summary><p>自动进行。Alcor 在后台获取新版本，下次启动时就能用上。新版本准备好时会出现一个小图标，想立刻使用可以点它。你可以在设置中关闭。你的对话、它的记忆、技能和 AI 都会保留。</p></details>
+        <details><summary>怎么卸载？</summary><p>在 Windows 设置的“应用”中。卸载时会询问是否同时删除 AI 和你的对话。</p></details>
+        <details><summary>能在 Mac 或 Linux 上运行吗？</summary><p>还不行。目前需要 Windows 11 和 Intel 或 AMD 的 64 位处理器。</p></details>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 AIcoria <a href="https://github.com/AIcoria/alcor-app/releases">所有版本</a> <a href="../fonts/LICENSES.txt">字体许可证</a></p>
+      <p>图片展示的是真实的应用，界面为英文，对话是虚构的。Alcor 不隶属于 Apple、Microsoft、Meta、小米、Prism ML、阿里巴巴、Anthropic、OpenAI、Google 或 Ollama。这些名称归各自所有者所有。恒星数据来自《亮星星表》(Bright Star Catalogue)。</p>
+    </footer>
+  </div>
+</section>
+</main>
+</body>
+</html>

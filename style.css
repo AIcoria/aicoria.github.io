@@ -38,6 +38,8 @@ h1 { font-size: clamp(2.6rem, 1.3rem + 4.2vw, 4.75rem); font-weight: 500; line-h
 h2 { font-size: clamp(2.1rem, 1.4rem + 2.4vw, 3.4rem); font-weight: 500; line-height: 1.08; letter-spacing: -.018em; text-wrap: balance }
 h3 { font-size: 1.625rem; font-weight: 500; line-height: 1.25; letter-spacing: -.008em }
 p { max-width: 62ch; text-wrap: pretty }
+:lang(zh) :is(h1, h2, h3, .name) { letter-spacing: 0 }
+:lang(zh) :is(h1, h2) { line-height: 1.25 }
 a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: .07em }
 a:hover { text-decoration-thickness: .13em }
 img { display: block; max-width: 100%; height: auto }
@@ -75,14 +77,23 @@ button { font: inherit; color: inherit; cursor: pointer }
 .scrolled .bar { background: light-dark(rgb(16 27 78 / .93), rgb(10 17 48 / .8)); backdrop-filter: blur(18px) saturate(1.6); box-shadow: 0 1px 0 rgb(190 206 255 / .14) }
 .bar .wide { display: flex; align-items: center; height: 72px }
 .bar a { color: inherit; text-decoration: none }
-.bar ul { display: flex; gap: 6px; margin-left: auto }
-.bar li a { padding: 8px 13px; border-radius: 8px }
-.bar li a:hover { background: rgb(255 255 255 / .12) }
+.bar .wide > ul { display: flex; gap: 6px; margin-left: auto }
+.bar .wide > ul a { padding: 8px 13px; border-radius: 8px }
+.bar .wide > ul a:hover { background: rgb(255 255 255 / .12) }
 .name { display: flex; align-items: center; gap: 10px; font-size: 1.5rem; font-weight: 500; letter-spacing: -.01em }
 .name svg { width: 38px; height: 38px }
-#theme { width: 42px; height: 42px; margin-inline: 6px 14px; padding: 0; border: 0; border-radius: 50%; background: none }
-#theme:hover { background: rgb(255 255 255 / .12) }
-#theme svg { width: 22px; height: 22px; margin: auto; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round }
+#language { position: relative; margin-left: 6px }
+#language summary { display: grid; width: 42px; height: 42px; border-radius: 50%; list-style: none }
+#language summary::-webkit-details-marker { display: none }
+#language ul { position: absolute; top: calc(100% + 8px); right: -48px; min-width: 200px; padding: 6px; border-radius: 14px; background: var(--paper); color: var(--ink); box-shadow: var(--shade) }
+#language li a { display: flex; align-items: center; gap: 12px; padding: 9px 14px 10px; border-radius: 9px; line-height: 1.35 }
+#language li a:hover { background: var(--quiet) }
+#language [aria-current] { font-weight: 650 }
+#language [aria-current]::after { content: ''; width: 7px; height: 12px; margin: -4px 2px 0 auto; border: solid var(--link); border-width: 0 2.2px 2.2px 0; rotate: 42deg }
+#theme:not([hidden]) { display: grid }
+#theme { width: 42px; height: 42px; margin-inline: 0 14px; padding: 0; border: 0; border-radius: 50%; background: none }
+#theme:hover, #language summary:hover, #language[open] summary { background: rgb(255 255 255 / .12) }
+#theme svg, #language summary svg { width: 22px; height: 22px; margin: auto; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round }
 .bar .get { padding: 9px 18px 10px; border-radius: 10px; font-size: 1.0625rem; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .5) }
 .bar .get:hover { background: rgb(255 255 255 / .14) }
 .scrolled .bar .get { background: var(--gold); color: #1b1f33; box-shadow: none }
@@ -94,7 +105,12 @@ button { font: inherit; color: inherit; cursor: pointer }
 .sky a:not(.button) { color: inherit }
 /* The trails fade out towards the words and towards the horizon. */
 #stars { position: absolute; inset: 0 0 auto; width: 100%; height: 960px; z-index: -1; mask: linear-gradient(90deg, transparent max(0px, 50% - 500px), #000 max(320px, 50% + 60px)), linear-gradient(#000 66%, transparent 98%); mask-composite: intersect }
-.opening { padding-top: clamp(40px, 5vw, 76px) }
+.opening { position: relative; padding-top: clamp(40px, 5vw, 76px) }
+/* This page in the language of the browser, if it has that. It comes without moving anything. */
+#also { position: absolute; top: 6px }
+#also a { display: inline-block; padding: 7px 16px 8px; border-radius: 99px; background: rgb(190 206 255 / .16); font: 500 1.0625rem/1.3 Jost, "Century Gothic", "Segoe UI", sans-serif; text-decoration: none }
+#also a:hover { background: rgb(190 206 255 / .27) }
+#also [hidden] { display: none }
 .opening h1 { max-width: 9.6em }
 .lead { max-width: 31em; margin-top: 24px; font-size: 1.25rem; line-height: 1.55 }
 .buttons { display: flex; flex-wrap: wrap; gap: 18px 16px; margin-top: 32px }
@@ -195,6 +211,7 @@ h3 + p { margin-top: 12px }
 .out dt { color: var(--soft) }
 .out dd b { font-weight: 650 }
 .out dd span::before { content: ' ' }
+:lang(zh) .out dd span::before { content: none }
 
 /* The night side of the earth */
 #download { position: relative; margin-top: var(--apart); padding-block: clamp(96px, 12vw, 176px) 56px !important; border-radius: 50% 50% 0 0 / clamp(28px, 6.500vw, 108px) clamp(28px, 6.500vw, 108px) 0 0; color: #e8edff;
@@ -254,8 +271,8 @@ code, .sums dd { font-family: "Cascadia Mono", Consolas, ui-monospace, monospace
 
 @media (max-width: 900px) {
   body { font-size: 1.0625rem }
-  .bar ul { display: none }
-  #theme { margin-left: auto }
+  .bar .wide > ul { display: none }
+  #language { margin-left: auto }
   .sky { background: linear-gradient(light-dark(#0d1843, #070d29), light-dark(#14266a, #101d56) 30%, light-dark(#2a4796, #1c3278) 58%, light-dark(#46649f, #1b2d6e) 72%, light-dark(#b9cbee, #111b48) 88%, var(--page) 98%) }
   #stars { height: 1000px; mask: linear-gradient(#000 37%, rgb(0 0 0 / .3) 45%, transparent 88%) }
   .opening { padding-top: 316px }

@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Alcor, una IA que se reescribe a sí misma</title>
+<meta name="description" content="Una IA gratuita para tu propio PC con Windows. Recuerda lo que le cuentas, aprende de sus errores y mejora su propio código, y cada cambio espera tu visto bueno.">
+<meta name="theme-color" content="#0d1843">
+<link rel="canonical" href="https://aicoria.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://aicoria.github.io/">
+<link rel="alternate" hreflang="es" href="https://aicoria.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://aicoria.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://aicoria.github.io/de/">
+<link rel="alternate" hreflang="pt-BR" href="https://aicoria.github.io/pt/">
+<link rel="alternate" hreflang="zh-CN" href="https://aicoria.github.io/zh/">
+<link rel="alternate" hreflang="x-default" href="https://aicoria.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aicoria.github.io/es/">
+<meta property="og:title" content="Alcor, una IA que se reescribe a sí misma">
+<meta property="og:description" content="Una IA gratuita para tu propio PC con Windows. Mejora su propio código, y antes te pregunta.">
+<meta property="og:image" content="https://aicoria.github.io/pictures/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../pictures/icon.png" type="image/png">
+<link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<script src="../theme.js?1.2.0"></script>
+<link rel="stylesheet" href="../style.css?1.2.0">
+<script type="module" src="../site.js?1.2.0"></script>
+</head>
+<body>
+<a class="skip" href="#itself">Ir al contenido</a>
+
+<nav class="bar" aria-label="En esta página">
+  <div class="wide">
+    <a class="name" href="#top"><svg data-rings="4" aria-hidden="true"></svg>Alcor</a>
+    <ul>
+      <li><a href="#itself">Qué hace</a></li>
+      <li><a href="#stays">Privacidad</a></li>
+      <li><a href="#questions">Preguntas</a></li>
+    </ul>
+    <details id="language">
+      <summary title="Idioma" aria-label="Idioma"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="M2.800 10h14.400M10 2.800c-4.600 4.200-4.600 10.200 0 14.400M10 2.800c4.600 4.200 4.600 10.200 0 14.400"/></svg></summary>
+      <ul><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="./" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt">Português</a></li><li><a href="../zh/" lang="zh-CN" hreflang="zh">简体中文</a></li></ul>
+    </details>
+    <button id="theme" type="button" aria-label="Modo oscuro" hidden>
+      <svg class="in-dark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.500"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.350 4.350l1.400 1.400M14.250 14.250l1.400 1.400M4.350 15.650l1.400-1.400M14.250 5.750l1.400-1.400"/></svg>
+      <svg class="in-light" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.800 11.900A7 7 0 1 1 8.100 3.200a5.500 5.500 0 0 0 8.700 8.700z"/></svg>
+    </button>
+    <a class="button get" href="#download">Descargar</a>
+  </div>
+</nav>
+
+<header class="sky" id="top">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wide opening">
+    <p id="also" hidden><a href="../" lang="en" hreflang="en" hidden>This page is also in English</a><a href="../fr/" lang="fr" hreflang="fr" hidden>Cette page existe aussi en français</a><a href="../de/" lang="de" hreflang="de" hidden>Diese Seite gibt es auch auf Deutsch</a><a href="../pt/" lang="pt-BR" hreflang="pt" hidden>Esta página também está em português</a><a href="../zh/" lang="zh-CN" hreflang="zh" hidden>此页面也有简体中文版</a></p>
+    <h1>Una IA que se reescribe a sí misma, y antes te pregunta</h1>
+    <p class="lead">Alcor funciona en tu propio PC con Windows. Recuerda lo que le cuentas, aprende de sus errores y mejora su propio código. Cada cambio se prueba y después espera tu visto bueno.</p>
+    <div class="buttons">
+      <div>
+        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="Descargar Alcor con las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Con las IA preinstaladas</a>
+        <p>Se descargan la primera vez que se abre</p>
+      </div>
+      <div>
+        <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="Descargar Alcor sin las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Sin las IA preinstaladas</a>
+        <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="Descargar Alcor sin las IA preinstaladas, pero con la IA de memoria"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Sin las IA preinstaladas</a>
+        <p class="alone">Solo la app, y tú añades una IA</p>
+        <p class="along">La app y una pequeña IA para su memoria</p>
+        <button class="add" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="alone" d="M10 4.5v11M4.5 10h11"/><path class="along" d="m4.5 10.5 3.700 3.700 7.300-8"/></svg><span class="alone">Añadir la IA de memoria</span><span class="along">IA de memoria añadida</span></button>
+      </div>
+    </div>
+    <p class="small">Gratis, para Windows 11. <a href="#download">¿Cuál necesito?</a></p>
+  </div>
+  <div class="wide above">
+    <fieldset class="tabs" id="looks"><legend class="unseen">El aspecto de la app</legend>
+      <label><input type="radio" name="look" value="apple" checked><span>Estilo Apple</span></label>
+      <label><input type="radio" name="look" value="windows"><span>Estilo Windows</span></label>
+      <label><input type="radio" name="look" value="simple"><span>Sencillo</span></label>
+    </fieldset>
+    <p class="caption">Este es el cielo del norte sobre tu zona horaria en este momento. La estrella dorada es Alcor, una estrella tenue en la cola de la Osa Mayor. Antiguamente servía para poner a prueba la vista.</p>
+  </div>
+  <figure class="wide window first" data-look="apple">
+    <picture class="apple in-light"><source media="(max-width: 700px)" srcset="../pictures/apple-light-phone.webp"><img src="../pictures/apple-light-1200.webp" srcset="../pictures/apple-light-1200.webp 1200w, ../pictures/apple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor en su estilo Apple. Responde qué se puede ver con prismáticos una noche de invierno: ha mirado en su memoria, enumera cuatro cosas en una tabla y anota que la persona quiere encontrar Mizar y Alcor."></picture>
+    <picture class="apple in-dark"><source media="(max-width: 700px)" srcset="../pictures/apple-dark-phone.webp"><img src="../pictures/apple-dark-1200.webp" srcset="../pictures/apple-dark-1200.webp 1200w, ../pictures/apple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor en su estilo Apple, oscuro. Responde qué se puede ver con prismáticos una noche de invierno: ha mirado en su memoria, enumera cuatro cosas en una tabla y anota que la persona quiere encontrar Mizar y Alcor."></picture>
+    <picture class="windows in-light"><source media="(max-width: 700px)" srcset="../pictures/windows-light-phone.webp"><img src="../pictures/windows-light-1200.webp" srcset="../pictures/windows-light-1200.webp 1200w, ../pictures/windows-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo Windows"></picture>
+    <picture class="windows in-dark"><source media="(max-width: 700px)" srcset="../pictures/windows-dark-phone.webp"><img src="../pictures/windows-dark-1200.webp" srcset="../pictures/windows-dark-1200.webp 1200w, ../pictures/windows-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo Windows, oscuro"></picture>
+    <picture class="simple in-light"><source media="(max-width: 700px)" srcset="../pictures/simple-light-phone.webp"><img src="../pictures/simple-light-1200.webp" srcset="../pictures/simple-light-1200.webp 1200w, ../pictures/simple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo sencillo"></picture>
+    <picture class="simple in-dark"><source media="(max-width: 700px)" srcset="../pictures/simple-dark-phone.webp"><img src="../pictures/simple-dark-1200.webp" srcset="../pictures/simple-dark-1200.webp 1200w, ../pictures/simple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo sencillo, oscuro"></picture>
+  </figure>
+</header>
+
+<main>
+<section id="itself" class="wide">
+  <div class="beside">
+    <div>
+      <h2>Cambia su propio código</h2>
+      <p>Pídele una habilidad que no tenga, o deja que busque sus propios puntos débiles. Lee su código, escribe el cambio y lo prueba.</p>
+      <p>Después ves cada línea y decides tú. Pruébalo con estos cuatro.</p>
+    </div>
+    <div id="waiting">
+      <article class="change" data-does="longer">
+        <header>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 6 3 10l4 4M13 6l4 4-4 4"/></svg>
+          <div><h3>Tiene presente más de un chat largo</h3><p><b>Su propio código</b>, a la espera de tu visto bueno</p></div>
+        </header>
+        <p>Me has dicho dos veces que había olvidado lo que dijiste al principio. Hay sitio para una cuarta parte más.</p>
+        <p class="passed">Superó las 9 pruebas</p>
+        <pre tabindex="0" aria-label="Las líneas cambiadas"><code><span>const MOST_NOTES = 12;</span>
+<span>const MOST_LESSONS = 10;</span>
+<del>const MOST_HISTORY = 160_000;</del>
+<ins>const MOST_HISTORY = 200_000;</ins></code></pre>
+        <footer><button type="button" class="button decline">Rechazar</button><button type="button" class="button approve">Aprobar</button></footer>
+      </article>
+    </div>
+  </div>
+
+  <div class="beside grown">
+    <figure class="mark"><svg data-rings="1" id="mark" aria-hidden="true"></svg><figcaption>Cada cambio que apruebas añade un anillo a su emblema, como la estela de una estrella</figcaption></figure>
+    <div>
+      <h3>Cada versión se conserva</h3>
+      <p>¿Te gustaba más una anterior? Vuelve a ella con un clic. La app que la rodea está bloqueada, así que un mal cambio no puede quitarte los chats ni ese botón.</p>
+      <ol id="versions"><li><div><strong>La original</strong><span>En uso ahora</span></div></li></ol>
+    </div>
+  </div>
+  <p id="said" class="unseen" role="status"></p>
+
+  <template id="changes">
+    <article class="change" data-does="moon">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.500l1.700 4.800 4.800 1.700-4.800 1.700L10 16.500l-1.700-4.800L3.500 10l4.800-1.700z"/></svg>
+        <div><h3>Conoce la fase de la luna</h3><p><b>Una habilidad nueva</b>, a la espera de tu visto bueno</p></div>
+      </header>
+      <p>Preguntas a menudo qué se puede ver de noche. Una luna brillante oculta lo más tenue, así que ahora puedo comprobarlo antes de responder.</p>
+      <p class="passed">Superó las 8 pruebas</p>
+      <pre tabindex="0" aria-label="Las líneas nuevas"><code><ins>const age = (((day - FIRST) % MONTH) + MONTH) % MONTH;</ins>
+<ins>const lit = Math.round((1 - Math.cos((age / MONTH) * 2 * Math.PI)) * 50);</ins>
+<ins>return NAMES[Math.round((age / MONTH) * 8) % 8] + ', ' + lit + '% lit';</ins></code></pre>
+      <footer><button type="button" class="button decline">Rechazar</button><button type="button" class="button approve">Aprobar</button></footer>
+    </article>
+    <article class="change" data-does="rounder">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.500"/><path d="M10 3.500v13a6.500 6.500 0 0 0 0-13z" class="full"/></svg>
+        <div><h3>Esquinas más redondeadas</h3><p><b>Su aspecto</b>, a la espera de tu visto bueno</p></div>
+      </header>
+      <p>Pediste un aspecto más suave.</p>
+      <p class="passed">Superó las 9 pruebas</p>
+      <pre tabindex="0" aria-label="Las líneas cambiadas"><code><del>"corner": 18,</del>
+<ins>"corner": 20,</ins></code></pre>
+      <footer><button type="button" class="button decline">Rechazar</button><button type="button" class="button approve">Aprobar</button></footer>
+    </article>
+    <article class="change" data-does="cups">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.500l1.700 4.800 4.800 1.700-4.800 1.700L10 16.500l-1.700-4.800L3.500 10l4.800-1.700z"/></svg>
+        <div><h3>Convierte tazas en mililitros</h3><p><b>Una habilidad nueva</b>, a la espera de tu visto bueno</p></div>
+      </header>
+      <p>Tus recetas usan tazas, y tu báscula, gramos y mililitros.</p>
+      <p class="passed">Superó las 9 pruebas</p>
+      <pre tabindex="0" aria-label="Las líneas nuevas"><code><ins>description: 'Turn cups of a recipe into milliliters.',</ins>
+<ins>run({ amount }) { return (amount * 236.6).toFixed(1) + ' ml'; },</ins></code></pre>
+      <footer><button type="button" class="button decline">Rechazar</button><button type="button" class="button approve">Aprobar</button></footer>
+    </article>
+    <article class="change done">
+      <h3>Nada espera tu visto bueno</h3>
+      <p>En la app sigue buscando qué podría hacer mejor, si tú se lo permites.</p>
+      <footer><button type="button" class="button decline again">Empezar de nuevo</button></footer>
+    </article>
+  </template>
+  <template id="words"><p data-for="version">Versión {0}</p><p data-for="back">Se volvió a "{0}"</p><p data-for="older">Se usa el código anterior. Esta es la versión {0}.</p><p data-for="approved">Aprobado. La versión {0} está ahora en uso.</p><p data-for="declined">Rechazado. No ha cambiado nada.</p><p data-for="light">Cambiar a claro</p><p data-for="dark">Cambiar a oscuro</p></template>
+  <template id="version"><li><div><strong></strong><span></span></div><button type="button" class="button decline">Volver</button></li></template>
+</section>
+
+<section class="wide" id="remembers">
+  <div class="beside">
+    <div>
+      <h2>Recuerda, y te enseña qué</h2>
+      <p>Datos sobre ti, lecciones de tus comentarios y cosas que ha buscado. Cada nota dice de dónde viene. Corrígela, elimínala o desactiva el aprendizaje.</p>
+      <p>Cuando le dices que una respuesta estaba mal, anota por qué, y consulta esa lista antes de volver a responder algo parecido.</p>
+    </div>
+    <figure class="paper">
+      <img class="in-light" src="../pictures/memory-light.webp" width="604" height="493" loading="lazy" alt="La página Memoria. Sobre ti: tiene un perro que se llama Pepper, hace pan los domingos, tiene unos prismáticos 10x50. Lecciones: respuestas cortas, salvo que pida detalles. Cantidades en gramos y mililitros.">
+      <img class="in-dark" src="../pictures/memory-dark.webp" width="604" height="493" loading="lazy" alt="La página Memoria en oscuro. Sobre ti: tiene un perro que se llama Pepper, hace pan los domingos, tiene unos prismáticos 10x50. Lecciones: respuestas cortas, salvo que pida detalles. Cantidades en gramos y mililitros.">
+    </figure>
+  </div>
+</section>
+
+<section id="spaces">
+  <div class="wide">
+    <h2>Una sola app para chats, código y ciencia</h2>
+    <p class="large">Pregunta, escribe y planifica, o habla en voz alta. Enséñale imágenes, documentos y vídeos de YouTube, y pídele que dibuje para ti. Dale un objetivo, y sigue trabajando en él durante horas.</p>
+  </div>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/code-light-phone.webp"><img src="../pictures/code-light-1200.webp" srcset="../pictures/code-light-1200.webp 1200w, ../pictures/code-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha hecho una página web que muestra la luna tal como está hoy. La página se ejecuta junto al chat: una luna gibosa creciente, iluminada al 74 por ciento."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/code-dark-phone.webp"><img src="../pictures/code-dark-1200.webp" srcset="../pictures/code-dark-1200.webp 1200w, ../pictures/code-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha hecho una página web que muestra la luna tal como está hoy. La página se ejecuta junto al chat: una luna gibosa creciente, iluminada al 74 por ciento."></picture>
+    </figure>
+    <div>
+      <h3>Código</h3>
+      <p>Di qué quieres tener. Escribe el código, lo ejecuta en cualquiera de 19 lenguajes y arregla lo que falle. Puedes revisar cada línea cambiada y deshacerlo todo.</p>
+    </div>
+  </div>
+  <div class="wide far">
+    <div>
+      <h3>Ciencia</h3>
+      <p>Encuentra artículos y los lee, compara cada una de sus afirmaciones con la fuente y marca lo que no ha podido respaldar. Con tus números dibuja gráficos.</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/science-light-phone.webp"><img src="../pictures/science-light-1200.webp" srcset="../pictures/science-light-1200.webp 1200w, ../pictures/science-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha calculado cuánta luz del día reciben Oslo, Roma y Nairobi a lo largo del año, y lo muestra en un gráfico con tres líneas."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/science-dark-phone.webp"><img src="../pictures/science-dark-1200.webp" srcset="../pictures/science-dark-1200.webp 1200w, ../pictures/science-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha calculado cuánta luz del día reciben Oslo, Roma y Nairobi a lo largo del año, y lo muestra en un gráfico con tres líneas."></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="wide" id="stays">
+  <h2>Qué se queda en tu PC y qué sale de él</h2>
+  <div class="border">
+    <div class="pc">
+      <h3>Se queda</h3>
+      <ul>
+        <li>Tus chats, notas y archivos</li>
+        <li>La propia IA, así que también responde sin internet</li>
+        <li>Todo lo que ha cambiado de sí misma</li>
+      </ul>
+      <p>No hay que crear ninguna cuenta, y la app no comunica nada sobre ti.</p>
+    </div>
+    <div class="out">
+      <h3>Sale, y solo en estos casos</h3>
+      <dl>
+        <div><dt>Cuando busca en la web</dt><dd><b>Tus palabras de búsqueda</b><span>van a DuckDuckGo, Wikipedia o una biblioteca de artículos. Abre las páginas como lo hace un navegador.</span></dd></div>
+        <div><dt>Cuando buscas más IA</dt><dd><b>Tus palabras de búsqueda</b><span>van a Ollama y Hugging Face cuando pulsas Buscar. Puedes desactivar esta búsqueda.</span></dd></div>
+        <div><dt>Cuando conectas una IA en la nube</dt><dd><b>Lo que le escribes</b><span>va a su proveedor. Tu clave se guarda cifrada en tu PC.</span></dd></div>
+        <div><dt>Cuando una habilidad necesita una web</dt><dd><b>Lo que pregunta allí</b><span>va a esa web, por ejemplo Open-Meteo para el tiempo. Una web nueva siempre necesita tu visto bueno.</span></dd></div>
+        <div><dt>Cuando descarga algo o busca una versión nueva</dt><dd><b>Nada sobre ti.</b><span>Las IA vienen de Ollama y Hugging Face, y las demás partes, de quienes las hacen. Pregunta a esta web si hay actualizaciones, y puedes desactivarlo.</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wide">
+    <h2>Descargar Alcor 1.2.0</h2>
+    <div class="choices">
+      <div>
+        <h3>Con las IA preinstaladas</h3>
+        <p>La primera vez que la abres, mira tu tarjeta gráfica y descarga la IA adecuada, con todo lo necesario para voz, imágenes y código. Mientras tanto, puedes echar un vistazo.</p>
+        <div class="extra">
+          <p class="has"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.7 3.7 7.3-8"/></svg>La IA de memoria está incluida</p>
+          <p>Una pequeña IA que encuentra los recuerdos adecuados, aunque uses otras palabras.</p>
+        </div>
+        <p class="size">110 MB, y después entre 7 y 35 GB más</p>
+        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="Descargar Alcor con las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar con las IA</a>
+      </div>
+      <div>
+        <h3>Sin las IA preinstaladas</h3>
+        <p>Solo la app. Al iniciarla, elige una IA de la lista o busca otra en Ollama y Hugging Face. También puede usar el Ollama que ya tienes, o tu propia cuenta de Claude, OpenAI, Google y otros.</p>
+        <div class="extra">
+          <button class="add" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="alone" d="M10 4.5v11M4.5 10h11"/><path class="along" d="m4.5 10.5 3.700 3.700 7.300-8"/></svg><span class="alone">Añadir la IA de memoria</span><span class="along">IA de memoria añadida</span></button>
+          <noscript><p><a href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe">Descargarla con la IA de memoria</a></p></noscript>
+          <p>Viene con cada IA que eliges en la app. Añádela aquí si solo usas una en la nube, o tu propio Ollama.</p>
+        </div>
+        <p class="size"><span class="alone">110 MB</span><span class="along">110 MB, y después 0,7 GB más</span></p>
+        <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="Descargar Alcor sin las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar sin IA</a>
+        <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="Descargar Alcor sin las IA preinstaladas, pero con la IA de memoria"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar con la IA de memoria</a>
+      </div>
+    </div>
+
+    <div class="apart">
+      <h3 id="which">Qué IA recibe tu PC</h3>
+      <div>
+        <div class="scroll" tabindex="0" role="region" aria-labelledby="which">
+          <table>
+            <thead><tr><th scope="col">Tarjeta gráfica</th><th scope="col">IA</th><th scope="col">Velocidad</th><th scope="col">Descarga</th><th scope="col">Espacio en disco</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">16 GB o más</th><td data-is="IA">Muse Glimmer 1.5</td><td data-is="Velocidad">Rápida</td><td data-is="Descarga">De 31 a 35 GB</td><td data-is="Espacio en disco">50 GB</td></tr>
+              <tr><th scope="row">De 6 a 12 GB</th><td data-is="IA">MiMo 2.6</td><td data-is="Velocidad">Rápida</td><td data-is="Descarga">De 19 a 23 GB</td><td data-is="Espacio en disco">35 GB</td></tr>
+              <tr><th scope="row">De 3 a 4 GB</th><td data-is="IA">Bonsai 2</td><td data-is="Velocidad">Rápida</td><td data-is="Descarga">De 7 a 11 GB</td><td data-is="Espacio en disco">21 GB</td></tr>
+              <tr><th scope="row">Ninguna, 16 GB de RAM</th><td data-is="IA">MiMo 2.6</td><td data-is="Velocidad">Lenta</td><td data-is="Descarga">11 GB</td><td data-is="Espacio en disco">21 GB</td></tr>
+              <tr><th scope="row">Ninguna, 8 GB de RAM</th><td data-is="IA">Bonsai 2</td><td data-is="Velocidad">Lenta</td><td data-is="Descarga">7 GB</td><td data-is="Espacio en disco">17 GB</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">La descarga lo incluye todo, también para voz, imágenes y código. Todas estas IA son gratuitas y abiertas: <a href="https://ollama.com/library/muse-glimmer-1.5">Muse Glimmer 1.5</a> de Meta, <a href="https://ollama.com/library/mimo-v2.6">MiMo 2.6</a> de Xiaomi y <a href="https://ollama.com/library/bonsai-2">Bonsai 2</a> de Prism ML. En Ajustes puedes añadir otras, como Qwen 4 de Alibaba.</p>
+      </div>
+    </div>
+
+    <div class="apart">
+      <h3>Windows te avisará</h3>
+      <div>
+        <p>Alcor no está firmado con un certificado de pago, así que Windows dice que ha protegido tu PC. Si confías en Alcor, elige <strong>Más información</strong> y después <strong>Ejecutar de todas formas</strong>. Donde está activado Smart App Control (control inteligente de aplicaciones), Windows lo bloquea y no admite excepciones para una sola app.</p>
+        <details class="sure">
+          <summary>Comprueba que tu descarga es la auténtica</summary>
+          <p>Ejecuta esto en PowerShell, en la carpeta de tus descargas. El resultado tiene que ser igual que aquí.</p>
+          <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>d96b1d8efc49d16773f68cc2eef75797bcfb11e82ddd00414bfec6b5ab87c70d</dd><dt>Alcor-setup.exe</dt><dd>bff0afbba601053b77a0e2b02fd5f49369828375de20fafb6fe9f655711467d8</dd><dt>Alcor-setup-with-memory.exe</dt><dd>652651d1b4b105ebf3e1cbf1395a4323702aa746b65374c9a7b13411a2035cd9</dd></dl>
+        </details>
+      </div>
+    </div>
+
+    <div class="apart" id="questions">
+      <h2>Preguntas</h2>
+      <div class="questions">
+        <details><summary>¿Cuánto cuesta?</summary><p>Nada. No hay cuenta, ni suscripción, ni publicidad. Solo una IA en la nube cuesta lo que pida su proveedor, si conectas una. Alcor te muestra entonces cuánto usas.</p></details>
+        <details><summary>¿Es tan lista como las grandes IA?</summary><p>No. Una IA que cabe en un PC sabe menos que las de un centro de datos y comete más errores. Comprueba lo que importa. Para preguntas difíciles puedes conectar una grande con tu propia clave.</p></details>
+        <details><summary>¿Qué idiomas habla?</summary><p>La app está en inglés, español, francés, alemán, portugués y chino simplificado. Toma el idioma de Windows, y puedes elegir otro en Ajustes. La IA responde en el idioma en que le escribes.</p></details>
+        <details><summary>¿Funciona sin internet?</summary><p>Sí, cuando todo está descargado: chats, memoria, código, imágenes y voz. Buscar en la web, leer artículos y las IA en la nube sí lo necesitan.</p></details>
+        <details><summary>¿Puede estropearse a sí misma?</summary><p>Solo puede cambiar los pocos archivos que la hacen pensar, hablar y aprender. Un cambio tiene que superar antes las pruebas, y todas las versiones anteriores se conservan. El resto de la app está bloqueado.</p></details>
+        <details><summary>¿Puedo leer su código?</summary><p>La parte que reescribe, sí: es JavaScript normal, y la app te muestra cada cambio. La app que la rodea es gratuita, pero no de código abierto.</p></details>
+        <details><summary>¿Cómo funcionan las actualizaciones?</summary><p>Solas. Alcor descarga la versión nueva en segundo plano, y ya está ahí la próxima vez que lo abres. Un pequeño icono indica que hay una lista, por si la quieres enseguida. Puedes desactivarlo en Ajustes. Tus chats, su memoria, sus habilidades y las IA se conservan.</p></details>
+        <details><summary>¿Cómo la desinstalo?</summary><p>En la configuración de Windows, en Aplicaciones. Te pregunta si también deben eliminarse las IA y tus chats.</p></details>
+        <details><summary>¿Funciona en Mac o Linux?</summary><p>Todavía no. Por ahora necesita Windows 11 y un procesador de 64 bits de Intel o AMD.</p></details>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 AIcoria. <a href="https://github.com/AIcoria/alcor-app/releases">Todas las versiones</a> <a href="../fonts/LICENSES.txt">Licencias de las tipografías</a></p>
+      <p>Las imágenes muestran la app real, en inglés y con chats inventados. Alcor no pertenece a Apple, Microsoft, Meta, Xiaomi, Prism ML, Alibaba, Anthropic, OpenAI, Google ni Ollama. Sus nombres les pertenecen a ellos. Las estrellas proceden del Bright Star Catalogue.</p>
+    </footer>
+  </div>
+</section>
+</main>
+</body>
+</html>
