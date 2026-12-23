@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Alcor, an AI that rewrites itself</title>
 <meta name="description" content="A free AI for your own Windows PC. It remembers what you tell it, learns from its mistakes and improves its own code, and each change waits for your OK.">
-<meta name="theme-color" content="#0f1c4d">
+<meta name="theme-color" content="#0d1843">
 <link rel="canonical" href="https://aicoria.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aicoria.github.io/">
@@ -16,23 +16,31 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="pictures/icon.png" type="image/png">
 <link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?1.0.0">
-<script type="module" src="site.js?1.0.0"></script>
+<script src="theme.js?1.0.1"></script>
+<link rel="stylesheet" href="style.css?1.0.1">
+<script type="module" src="site.js?1.0.1"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Skip to the content</a>
 
-<header class="sky">
-  <canvas id="stars" aria-hidden="true"></canvas>
-  <nav class="wide" aria-label="On this page">
+<nav class="bar" aria-label="On this page">
+  <div class="wide">
     <a class="name" href="#top"><svg data-rings="4" aria-hidden="true"></svg>Alcor</a>
     <ul>
       <li><a href="#itself">What it does</a></li>
       <li><a href="#stays">Privacy</a></li>
       <li><a href="#questions">Questions</a></li>
-      <li><a href="#download">Download</a></li>
     </ul>
-  </nav>
+    <button id="theme" type="button" aria-label="Dark mode" hidden>
+      <svg class="in-dark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.500"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.350 4.350l1.400 1.400M14.250 14.250l1.400 1.400M4.350 15.650l1.400-1.400M14.250 5.750l1.400-1.400"/></svg>
+      <svg class="in-light" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.800 11.900A7 7 0 1 1 8.100 3.200a5.500 5.500 0 0 0 8.700 8.700z"/></svg>
+    </button>
+    <a class="button get" href="#download">Download</a>
+  </div>
+</nav>
+
+<header class="sky" id="top">
+  <canvas id="stars" aria-hidden="true"></canvas>
   <div class="wide opening">
     <h1>An AI that rewrites itself, and asks you first</h1>
     <p class="lead">Alcor runs on your own Windows PC. It remembers what you tell it, learns from its mistakes and improves its own code. Each change is tested, and then waits for your OK.</p>
@@ -48,93 +56,148 @@
     </div>
     <p class="small">Free, for Windows 11. <a href="#download">Which one do I need?</a></p>
   </div>
-  <p class="wide caption" id="star">This is the northern sky over your time zone right now. The gold star is Alcor, the faint one in the handle of the Big Dipper. People once tested their eyes with it.</p>
-  <figure class="wide window first">
-    <picture><source media="(max-width: 700px)" srcset="pictures/apple-dark-phone.webp"><img src="pictures/apple-dark-1200.webp" srcset="pictures/apple-dark-1200.webp 1200w, pictures/apple-dark-2384.webp 2384w" sizes="(min-width: 1240px) 1160px, 94vw" width="1192" height="766" alt="Alcor answers what can be seen with binoculars on a winter evening. It looked in its memory, lists four things in a table, and notes that the person wants to find Mizar and Alcor."></picture>
+  <div class="wide above">
+    <fieldset class="tabs" id="looks"><legend class="unseen">How the app looks</legend>
+      <label><input type="radio" name="look" value="apple" checked><span>Apple style</span></label>
+      <label><input type="radio" name="look" value="windows"><span>Windows style</span></label>
+      <label><input type="radio" name="look" value="simple"><span>Simple</span></label>
+    </fieldset>
+    <p class="caption">This is the northern sky over your time zone right now. The gold star is Alcor, the faint one in the handle of the Big Dipper. People once tested their eyes with it.</p>
+  </div>
+  <figure class="wide window first" data-look="apple">
+    <picture class="apple in-light"><source media="(max-width: 700px)" srcset="pictures/apple-light-phone.webp"><img src="pictures/apple-light-1200.webp" srcset="pictures/apple-light-1200.webp 1200w, pictures/apple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor in its Apple style. It answers what can be seen with binoculars on a winter evening: it looked in its memory, lists four things in a table, and notes that the person wants to find Mizar and Alcor."></picture>
+    <picture class="apple in-dark"><source media="(max-width: 700px)" srcset="pictures/apple-dark-phone.webp"><img src="pictures/apple-dark-1200.webp" srcset="pictures/apple-dark-1200.webp 1200w, pictures/apple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor in its Apple style, dark. It answers what can be seen with binoculars on a winter evening: it looked in its memory, lists four things in a table, and notes that the person wants to find Mizar and Alcor."></picture>
+    <picture class="windows in-light"><source media="(max-width: 700px)" srcset="pictures/windows-light-phone.webp"><img src="pictures/windows-light-1200.webp" srcset="pictures/windows-light-1200.webp 1200w, pictures/windows-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="The same chat in the Windows style"></picture>
+    <picture class="windows in-dark"><source media="(max-width: 700px)" srcset="pictures/windows-dark-phone.webp"><img src="pictures/windows-dark-1200.webp" srcset="pictures/windows-dark-1200.webp 1200w, pictures/windows-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="The same chat in the Windows style, dark"></picture>
+    <picture class="simple in-light"><source media="(max-width: 700px)" srcset="pictures/simple-light-phone.webp"><img src="pictures/simple-light-1200.webp" srcset="pictures/simple-light-1200.webp 1200w, pictures/simple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="The same chat in the simple style"></picture>
+    <picture class="simple in-dark"><source media="(max-width: 700px)" srcset="pictures/simple-dark-phone.webp"><img src="pictures/simple-dark-1200.webp" srcset="pictures/simple-dark-1200.webp 1200w, pictures/simple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="The same chat in the simple style, dark"></picture>
   </figure>
 </header>
 
-<main id="top">
+<main>
 <section id="itself" class="wide">
   <div class="beside">
     <div>
       <h2>It changes its own code</h2>
       <p>Ask for a skill that it doesn't have, or let it look for its own weak spots. It reads its code, writes the change and tests it.</p>
-      <p>Then you see every line, and you decide.</p>
+      <p>Then you see every line, and you decide. Try it with these four.</p>
     </div>
-    <figure class="paper"><img src="pictures/change.webp" width="640" height="420" loading="lazy" alt="A change that waits for an OK: Keeps more of a long chat in mind. It says why, that all 9 tests passed, and shows the old and the new line of code, with the buttons Decline and Approve."></figure>
+    <div id="waiting">
+      <article class="change" data-does="longer">
+        <header>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 6 3 10l4 4M13 6l4 4-4 4"/></svg>
+          <div><h3>Keeps more of a long chat in mind</h3><p><b>Its own code</b>, waiting for your OK</p></div>
+        </header>
+        <p>You told me twice that I had forgotten what you said at the beginning. There is room for a quarter more.</p>
+        <p class="passed">Passed all 9 tests</p>
+        <pre tabindex="0" aria-label="The changed lines"><code><span>const MOST_NOTES = 12;</span>
+<span>const MOST_LESSONS = 10;</span>
+<del>const MOST_HISTORY = 160_000;</del>
+<ins>const MOST_HISTORY = 200_000;</ins></code></pre>
+        <footer><button type="button" class="button decline">Decline</button><button type="button" class="button approve">Approve</button></footer>
+      </article>
+    </div>
   </div>
 
-  <div class="rings">
-    <h3>Each change you approve adds a ring to its mark</h3>
-    <ol>
-      <li><svg data-rings="1" aria-hidden="true"></svg>First day</li>
-      <li><svg data-rings="2" aria-hidden="true"></svg>1 change</li>
-      <li><svg data-rings="5" aria-hidden="true"></svg>4 changes</li>
-      <li><svg data-rings="12" aria-hidden="true"></svg>11 changes</li>
-    </ol>
-  </div>
-
-  <div class="beside turned">
-    <figure class="paper"><img src="pictures/versions.webp" width="604" height="278" loading="lazy" alt="The list of its versions: Keeps more of a long chat in mind, Rounder corners, Turns cups into milliliters, Knows the phase of the moon, The original. Each older one has a button to go back."></figure>
+  <div class="beside grown">
+    <figure class="mark"><svg data-rings="1" id="mark" aria-hidden="true"></svg><figcaption>Each change you approve adds a ring to its mark, like the trail of a star</figcaption></figure>
     <div>
       <h3>Every version stays</h3>
       <p>Did you like an older one better? Go back with one click. The app around it is locked, so a bad change can't take your chats or that button away.</p>
+      <ol id="versions"><li><div><strong>The original</strong><span>In use now</span></div></li></ol>
     </div>
   </div>
+  <p id="said" class="unseen" role="status"></p>
+
+  <template id="changes">
+    <article class="change" data-does="moon">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.500l1.700 4.800 4.800 1.700-4.800 1.700L10 16.500l-1.700-4.800L3.500 10l4.800-1.700z"/></svg>
+        <div><h3>Knows the phase of the moon</h3><p><b>A new skill</b>, waiting for your OK</p></div>
+      </header>
+      <p>You often ask what you can see at night. A bright moon hides faint things, so I can check that now before I answer.</p>
+      <p class="passed">Passed all 8 tests</p>
+      <pre tabindex="0" aria-label="The new lines"><code><ins>const age = (((day - FIRST) % MONTH) + MONTH) % MONTH;</ins>
+<ins>const lit = Math.round((1 - Math.cos((age / MONTH) * 2 * Math.PI)) * 50);</ins>
+<ins>return NAMES[Math.round((age / MONTH) * 8) % 8] + ', ' + lit + '% lit';</ins></code></pre>
+      <footer><button type="button" class="button decline">Decline</button><button type="button" class="button approve">Approve</button></footer>
+    </article>
+    <article class="change" data-does="rounder">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.500"/><path d="M10 3.500v13a6.500 6.500 0 0 0 0-13z" class="full"/></svg>
+        <div><h3>Rounder corners</h3><p><b>Its look</b>, waiting for your OK</p></div>
+      </header>
+      <p>You asked for a softer look.</p>
+      <p class="passed">Passed all 9 tests</p>
+      <pre tabindex="0" aria-label="The changed lines"><code><del>"corner": 18,</del>
+<ins>"corner": 20,</ins></code></pre>
+      <footer><button type="button" class="button decline">Decline</button><button type="button" class="button approve">Approve</button></footer>
+    </article>
+    <article class="change" data-does="cups">
+      <header>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.500l1.700 4.800 4.800 1.700-4.800 1.700L10 16.500l-1.700-4.800L3.500 10l4.800-1.700z"/></svg>
+        <div><h3>Turns cups into milliliters</h3><p><b>A new skill</b>, waiting for your OK</p></div>
+      </header>
+      <p>Your recipes use cups, and your scales use grams and milliliters.</p>
+      <p class="passed">Passed all 9 tests</p>
+      <pre tabindex="0" aria-label="The new lines"><code><ins>description: 'Turn cups of a recipe into milliliters.',</ins>
+<ins>run({ amount }) { return (amount * 236.6).toFixed(1) + ' ml'; },</ins></code></pre>
+      <footer><button type="button" class="button decline">Decline</button><button type="button" class="button approve">Approve</button></footer>
+    </article>
+    <article class="change done">
+      <h3>Nothing waits for your OK</h3>
+      <p>In the app, it goes on looking for what it could do better, when you let it.</p>
+      <footer><button type="button" class="button decline again">Start over</button></footer>
+    </article>
+  </template>
+  <template id="version"><li><div><strong></strong><span></span></div><button type="button" class="button decline">Go back</button></li></template>
 </section>
 
-<section class="wide memory">
+<section class="wide" id="remembers">
   <div class="beside">
     <div>
       <h2>It remembers, and shows you what</h2>
       <p>Facts about you, lessons from your feedback and things that it looked up. Each note says where it came from. Correct it, delete it, or switch learning off.</p>
       <p>When you tell it that an answer was wrong, it writes down why, and looks at that list before it answers something like it again.</p>
     </div>
-    <figure class="paper"><img src="pictures/memory.webp" width="604" height="493" loading="lazy" alt="The page Memory. About you: Has a dog called Pepper, Bakes bread on Sundays, Has 10x50 binoculars. Lessons: Keep answers short, unless I ask for details. Give amounts in grams and milliliters."></figure>
+    <figure class="paper">
+      <img class="in-light" src="pictures/memory-light.webp" width="604" height="493" loading="lazy" alt="The page Memory. About you: Has a dog called Pepper, Bakes bread on Sundays, Has 10x50 binoculars. Lessons: Keep answers short, unless I ask for details. Give amounts in grams and milliliters.">
+      <img class="in-dark" src="pictures/memory-dark.webp" width="604" height="493" loading="lazy" alt="The page Memory in the dark. About you: Has a dog called Pepper, Bakes bread on Sundays, Has 10x50 binoculars. Lessons: Keep answers short, unless I ask for details. Give amounts in grams and milliliters.">
+    </figure>
   </div>
 </section>
 
-<section class="wide" id="spaces">
-  <h2>One app for chats, code and science</h2>
-  <div class="tabs" role="tablist" aria-label="The parts of the app">
-    <button role="tab" id="tab-chat" aria-controls="space-chat" aria-selected="true">Chat</button>
-    <button role="tab" id="tab-code" aria-controls="space-code" aria-selected="false" tabindex="-1">Code</button>
-    <button role="tab" id="tab-science" aria-controls="space-science" aria-selected="false" tabindex="-1">Science</button>
+<section id="spaces">
+  <div class="wide">
+    <h2>One app for chats, code and science</h2>
+    <p class="large">Ask, write and plan, or talk out loud. Show it pictures, documents and YouTube videos, and have it draw for you. Give it a goal, and it keeps working on it for hours.</p>
   </div>
-  <div role="tabpanel" id="space-chat" aria-labelledby="tab-chat">
-    <p>Ask, write, plan, or talk out loud. Show it pictures, documents and YouTube videos, and have it draw for you. Give it a goal, and it keeps working on it for hours.</p>
-    <figure class="window"><picture><source media="(max-width: 700px)" srcset="pictures/apple-light-phone.webp"><img src="pictures/apple-light-1200.webp" srcset="pictures/apple-light-1200.webp 1200w, pictures/apple-light-2384.webp 2384w" sizes="(min-width: 1240px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="A chat about what can be seen with binoculars, with a table of four things to look for."></picture></figure>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="pictures/code-light-phone.webp"><img src="pictures/code-light-1200.webp" srcset="pictures/code-light-1200.webp 1200w, pictures/code-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor made a web page that shows the moon as it is today. The page runs next to the chat: a waxing gibbous moon, 74 percent lit."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="pictures/code-dark-phone.webp"><img src="pictures/code-dark-1200.webp" srcset="pictures/code-dark-1200.webp 1200w, pictures/code-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor made a web page that shows the moon as it is today. The page runs next to the chat: a waxing gibbous moon, 74 percent lit."></picture>
+    </figure>
+    <div>
+      <h3>Code</h3>
+      <p>Say what you want to have. It writes the code, runs it in any of 19 languages and fixes what breaks. You can review each changed line, and undo all of it.</p>
+    </div>
   </div>
-  <div role="tabpanel" id="space-code" aria-labelledby="tab-code" hidden>
-    <p>Say what you want to have. It writes the code, runs it in any of 19 languages and fixes what breaks. You can review each changed line, and undo all of it.</p>
-    <figure class="window"><picture><source media="(max-width: 700px)" srcset="pictures/code-phone.webp"><img src="pictures/code-1200.webp" srcset="pictures/code-1200.webp 1200w, pictures/code-2384.webp 2384w" sizes="(min-width: 1240px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor made a web page that shows the moon as it is today. The page runs next to the chat: a waxing gibbous moon, 74 percent lit."></picture></figure>
+  <div class="wide far">
+    <div>
+      <h3>Science</h3>
+      <p>It finds papers and reads them, compares each of its claims with the source, and marks what it couldn't back up. From your numbers, it draws charts.</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="pictures/science-light-phone.webp"><img src="pictures/science-light-1200.webp" srcset="pictures/science-light-1200.webp 1200w, pictures/science-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor worked out how much daylight Oslo, Rome and Nairobi get through the year, and shows it as a chart with three lines."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="pictures/science-dark-phone.webp"><img src="pictures/science-dark-1200.webp" srcset="pictures/science-dark-1200.webp 1200w, pictures/science-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor worked out how much daylight Oslo, Rome and Nairobi get through the year, and shows it as a chart with three lines."></picture>
+    </figure>
   </div>
-  <div role="tabpanel" id="space-science" aria-labelledby="tab-science" hidden>
-    <p>It finds papers and reads them, compares each of its claims with the source, and marks what it couldn't back up. From your numbers, it draws charts.</p>
-    <figure class="window"><picture><source media="(max-width: 700px)" srcset="pictures/science-phone.webp"><img src="pictures/science-1200.webp" srcset="pictures/science-1200.webp 1200w, pictures/science-2384.webp 2384w" sizes="(min-width: 1240px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor worked out how much daylight Oslo, Rome and Nairobi get through the year, and shows it as a chart with three lines."></picture></figure>
-  </div>
-</section>
-
-<section class="wide" id="looks" data-look="light">
-  <div class="top">
-    <h2>Pick the look you like</h2>
-    <fieldset class="tabs"><legend class="unseen">Light or dark</legend>
-      <label><input type="radio" name="look" value="light" checked><span>Light</span></label>
-      <label><input type="radio" name="look" value="dark"><span>Dark</span></label>
-    </fieldset>
-  </div>
-  <ul class="three">
-    <li><img class="light" src="pictures/apple-light-1200.webp" width="1192" height="766" loading="lazy" alt="Alcor in Apple style, light"><img class="dark" src="pictures/apple-dark-1200.webp" width="1192" height="766" loading="lazy" alt="Alcor in Apple style, dark"><span>Apple style</span></li>
-    <li><img class="light" src="pictures/windows-light-1200.webp" width="1192" height="766" loading="lazy" alt="Alcor in Windows style, light"><img class="dark" src="pictures/windows-dark-1200.webp" width="1192" height="766" loading="lazy" alt="Alcor in Windows style, dark"><span>Windows style</span></li>
-    <li><img class="light" src="pictures/simple-light-1200.webp" width="1192" height="766" loading="lazy" alt="Alcor in the simple style, light"><img class="dark" src="pictures/simple-dark-1200.webp" width="1192" height="766" loading="lazy" alt="Alcor in the simple style, dark"><span>Simple</span></li>
-  </ul>
 </section>
 
 <section class="wide" id="stays">
   <h2>What stays on your PC, and what leaves it</h2>
-  <div class="sides">
-    <div>
+  <div class="border">
+    <div class="pc">
       <h3>Stays</h3>
       <ul>
         <li>Your chats, notes and files</li>
@@ -143,21 +206,21 @@
       </ul>
       <p>There is no account to make, and the app reports nothing about you.</p>
     </div>
-    <div>
+    <div class="out">
       <h3>Leaves, and only then</h3>
       <dl>
-        <dt>When it searches the web</dt><dd>Your search words go to DuckDuckGo, Wikipedia or a library of papers. It opens pages like a browser does.</dd>
-        <dt>When you connect an AI in the cloud</dt><dd>What you write to it goes to its provider. Your key is stored encrypted on your PC.</dd>
-        <dt>When a skill needs a website</dt><dd>The weather comes from Open-Meteo, for example. A new website always needs your OK.</dd>
-        <dt>When it downloads or looks for a new version</dt><dd>AIs come from Ollama and Hugging Face, other parts from their makers. It asks this website for updates, and you can switch that off.</dd>
+        <div><dt>When it searches the web</dt><dd><b>Your search words</b><span>go to DuckDuckGo, Wikipedia or a library of papers. It opens pages like a browser does.</span></dd></div>
+        <div><dt>When you connect an AI in the cloud</dt><dd><b>What you write to it</b><span>goes to its provider. Your key is stored encrypted on your PC.</span></dd></div>
+        <div><dt>When a skill needs a website</dt><dd><b>What it asks there</b><span>goes to that website, such as Open-Meteo for the weather. A new website always needs your OK.</span></dd></div>
+        <div><dt>When it downloads or looks for a new version</dt><dd><b>Nothing about you.</b><span>AIs come from Ollama and Hugging Face, other parts from their makers. It asks this website for updates, and you can switch that off.</span></dd></div>
       </dl>
     </div>
   </div>
 </section>
 
-<section id="download" class="night">
+<section id="download">
   <div class="wide">
-    <h2>Download Alcor 1.0.0</h2>
+    <h2>Download Alcor 1.0.1</h2>
     <div class="choices">
       <div>
         <h3>With the preinstalled AIs</h3>
@@ -173,52 +236,58 @@
       </div>
     </div>
 
-    <h3 id="which">Which AI your PC gets</h3>
-    <div class="scroll" tabindex="0" role="region" aria-labelledby="which">
-      <table>
-        <thead><tr><th scope="col">Graphics card</th><th scope="col">AI</th><th scope="col">Speed</th><th scope="col">Download with everything</th><th scope="col">Room on the disk</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">16 GB or more</th><td data-is="AI">Muse Glimmer 1.5</td><td data-is="Speed">Quick</td><td data-is="Download">33 to 35 GB</td><td data-is="Room on the disk">50 GB</td></tr>
-          <tr><th scope="row">6 to 12 GB</th><td data-is="AI">MiMo 2.6</td><td data-is="Speed">Quick</td><td data-is="Download">21 to 23 GB</td><td data-is="Room on the disk">35 GB</td></tr>
-          <tr><th scope="row">3 to 4 GB</th><td data-is="AI">Bonsai 2</td><td data-is="Speed">Quick</td><td data-is="Download">9 to 11 GB</td><td data-is="Room on the disk">21 GB</td></tr>
-          <tr><th scope="row">None, 16 GB of memory</th><td data-is="AI">MiMo 2.6</td><td data-is="Speed">Slow</td><td data-is="Download">12 GB</td><td data-is="Room on the disk">23 GB</td></tr>
-          <tr><th scope="row">None, 8 GB of memory</th><td data-is="AI">Bonsai 2</td><td data-is="Speed">Slow</td><td data-is="Download">9 GB</td><td data-is="Room on the disk">19 GB</td></tr>
-        </tbody>
-      </table>
+    <div class="apart">
+      <h3 id="which">Which AI your PC gets</h3>
+      <div>
+        <div class="scroll" tabindex="0" role="region" aria-labelledby="which">
+          <table>
+            <thead><tr><th scope="col">Graphics card</th><th scope="col">AI</th><th scope="col">Speed</th><th scope="col">Download</th><th scope="col">Room on the disk</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">16 GB or more</th><td data-is="AI">Muse Glimmer 1.5</td><td data-is="Speed">Quick</td><td data-is="Download">33 to 35 GB</td><td data-is="Room on the disk">50 GB</td></tr>
+              <tr><th scope="row">6 to 12 GB</th><td data-is="AI">MiMo 2.6</td><td data-is="Speed">Quick</td><td data-is="Download">21 to 23 GB</td><td data-is="Room on the disk">35 GB</td></tr>
+              <tr><th scope="row">3 to 4 GB</th><td data-is="AI">Bonsai 2</td><td data-is="Speed">Quick</td><td data-is="Download">9 to 11 GB</td><td data-is="Room on the disk">21 GB</td></tr>
+              <tr><th scope="row">None, 16 GB of memory</th><td data-is="AI">MiMo 2.6</td><td data-is="Speed">Slow</td><td data-is="Download">12 GB</td><td data-is="Room on the disk">23 GB</td></tr>
+              <tr><th scope="row">None, 8 GB of memory</th><td data-is="AI">Bonsai 2</td><td data-is="Speed">Slow</td><td data-is="Download">9 GB</td><td data-is="Room on the disk">19 GB</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">The download has everything in it, also for voice, pictures and code. All of these AIs are free and open: <a href="https://ollama.com/library/muse-glimmer-1.5">Muse Glimmer 1.5</a> from Meta, <a href="https://ollama.com/library/mimo-v2.6">MiMo 2.6</a> from Xiaomi and <a href="https://ollama.com/library/bonsai-2">Bonsai 2</a> from Prism ML. You can add others in Settings, such as Qwen 4 from Alibaba.</p>
+      </div>
     </div>
-    <p class="small">All of them are free and open: <a href="https://ollama.com/library/muse-glimmer-1.5">Muse Glimmer 1.5</a> from Meta, <a href="https://ollama.com/library/mimo-v2.6">MiMo 2.6</a> from Xiaomi and <a href="https://ollama.com/library/bonsai-2">Bonsai 2</a> from Prism ML. You can add others in Settings, such as Qwen 4 from Alibaba.</p>
 
-    <div class="warning">
+    <div class="apart">
       <h3>Windows will warn you</h3>
-      <p>Alcor isn't signed with a paid certificate, so Windows says that it protected your PC. If you trust Alcor, choose <strong>More info</strong> and then <strong>Run anyway</strong>. Where Smart App Control is on, Windows blocks it, and it can't make an exception for one app.</p>
-      <details>
-        <summary>Check that your download is the real one</summary>
-        <p>Run this in PowerShell, in the folder with your downloads. The result has to be the same as here.</p>
-        <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-        <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>e2a1a081527431f7437ba3d20eaa76f385120e9564874e421355c3db2f799a5a</dd><dt>Alcor-setup.exe</dt><dd>040b989cbd4094355c34b6c9ebccfa8c6052b44d297434d66faf04c92c19fb1c</dd></dl>
-      </details>
+      <div>
+        <p>Alcor isn't signed with a paid certificate, so Windows says that it protected your PC. If you trust Alcor, choose <strong>More info</strong> and then <strong>Run anyway</strong>. Where Smart App Control is on, Windows blocks it, and it can't make an exception for one app.</p>
+        <details class="sure">
+          <summary>Check that your download is the real one</summary>
+          <p>Run this in PowerShell, in the folder with your downloads. The result has to be the same as here.</p>
+          <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>4b64b620ffae196d0c4c4a189140aa99e563c6c31c29b2538d41aa25ba41826b</dd><dt>Alcor-setup.exe</dt><dd>94d248b68d1e741becd9a90c8b9fbdfd86067eb88d8f251e09c1a83f0c75e6ee</dd></dl>
+        </details>
+      </div>
     </div>
 
-    <h2 id="questions">Questions</h2>
-    <div class="questions">
-      <details><summary>What does it cost?</summary><p>Nothing. There is no account, no subscription and no advertising. Only an AI in the cloud costs what its provider asks for, if you connect one.</p></details>
-      <details><summary>Is it as clever as the large AIs?</summary><p>No. An AI that fits on one PC knows less than those in a data center, and makes more mistakes. Check what matters. For hard questions, you can connect a large one with your own key.</p></details>
-      <details><summary>Does it work without the internet?</summary><p>Yes, once everything is downloaded: chats, memory, code, pictures and voice. Searching the web, reading papers and AIs in the cloud need it.</p></details>
-      <details><summary>Can it break itself?</summary><p>It can only change the few files that make it think, talk and learn. A change has to pass tests first, and all older versions stay. The rest of the app is locked.</p></details>
-      <details><summary>Can I read its code?</summary><p>The part that it rewrites, yes: it is plain JavaScript, and the app shows you each change. The app around it is free to use, but not open source.</p></details>
-      <details><summary>How do updates work?</summary><p>When there is a new version, Alcor tells you, and installs it with one click. Your chats, its memory, its skills and the AIs stay.</p></details>
-      <details><summary>How do I remove it?</summary><p>In the Windows settings, under Apps. It asks whether the AIs and your chats should be deleted too.</p></details>
-      <details><summary>Does it run on a Mac or Linux?</summary><p>No, only on Windows 11 with a 64-bit processor from Intel or AMD.</p></details>
+    <div class="apart" id="questions">
+      <h2>Questions</h2>
+      <div class="questions">
+        <details><summary>What does it cost?</summary><p>Nothing. There is no account, no subscription and no advertising. Only an AI in the cloud costs what its provider asks for, if you connect one. Alcor then shows how much you use.</p></details>
+        <details><summary>Is it as clever as the large AIs?</summary><p>No. An AI that fits on one PC knows less than those in a data center, and makes more mistakes. Check what matters. For hard questions, you can connect a large one with your own key.</p></details>
+        <details><summary>Does it work without the internet?</summary><p>Yes, once everything is downloaded: chats, memory, code, pictures and voice. Searching the web, reading papers and AIs in the cloud need it.</p></details>
+        <details><summary>Can it break itself?</summary><p>It can only change the few files that make it think, talk and learn. A change has to pass tests first, and all older versions stay. The rest of the app is locked.</p></details>
+        <details><summary>Can I read its code?</summary><p>The part that it rewrites, yes: it is plain JavaScript, and the app shows you each change. The app around it is free to use, but not open source.</p></details>
+        <details><summary>How do updates work?</summary><p>By themselves. Alcor gets a new version in the background, and it is there the next time you start. A small icon shows when one is ready, if you want it at once. You can switch this off in Settings. Your chats, its memory, its skills and the AIs stay.</p></details>
+        <details><summary>How do I remove it?</summary><p>In the Windows settings, under Apps. It asks whether the AIs and your chats should be deleted too.</p></details>
+        <details><summary>Does it run on a Mac or Linux?</summary><p>Not yet. For now it needs Windows 11 and a 64-bit processor from Intel or AMD.</p></details>
+      </div>
     </div>
+
+    <footer>
+      <p>© 2026 AIcoria. <a href="https://github.com/AIcoria/alcor-app/releases">All versions</a> <a href="fonts/LICENSES.txt">Licenses of the typefaces</a></p>
+      <p>The pictures show the real app with made-up chats. Alcor doesn't belong to Apple, Microsoft, Meta, Xiaomi, Prism ML, Alibaba, Anthropic, OpenAI, Google or Ollama. Their names belong to them. The stars are from the Bright Star Catalogue.</p>
+    </footer>
   </div>
 </section>
 </main>
-
-<footer class="night">
-  <div class="wide">
-    <p>© 2026 AIcoria. <a href="https://github.com/AIcoria/alcor-app/releases">All versions</a> <a href="fonts/LICENSES.txt">Licenses of the typefaces</a></p>
-    <p>The pictures show the real app with made-up chats. Alcor doesn't belong to Apple, Microsoft, Meta, Xiaomi, Prism ML, Alibaba, Anthropic, OpenAI, Google or Ollama. Their names belong to them. The stars are from the Bright Star Catalogue.</p>
-  </div>
-</footer>
 </body>
 </html>
