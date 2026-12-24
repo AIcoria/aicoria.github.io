@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="pictures/icon.png" type="image/png">
 <link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="theme.js?1.5.0"></script>
-<link rel="stylesheet" href="style.css?1.5.0">
-<script type="module" src="site.js?1.5.0"></script>
+<script src="theme.js?1.6.0"></script>
+<link rel="stylesheet" href="style.css?1.6.0">
+<script type="module" src="site.js?1.6.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Skip to the content</a>
@@ -246,9 +246,10 @@
       <h3>Leaves, and only then</h3>
       <dl>
         <div><dt>When it searches the web</dt><dd><b>Your search words</b><span>go to DuckDuckGo, Wikipedia or a library of papers. It opens pages like a browser does.</span></dd></div>
-        <div><dt>When you search for more AIs</dt><dd><b>Your search words</b><span>go to Ollama and Hugging Face when you press Search. You can switch this search off.</span></dd></div>
+        <div><dt>When you search for AIs, skills or connectors</dt><dd><b>Your search words</b><span>go to Ollama and Hugging Face, or to skills.sh, SkillMD and the official list of connectors. You can switch these searches off.</span></dd></div>
         <div><dt>When you connect an AI in the cloud</dt><dd><b>What you write to it</b><span>goes to its provider. Your key is stored encrypted on your PC.</span></dd></div>
         <div><dt>When a skill needs a website</dt><dd><b>What it asks there</b><span>goes to that website, such as Open-Meteo for the weather. A new website always needs your OK.</span></dd></div>
+        <div><dt>When you add a connector</dt><dd><b>What Alcor asks it for</b><span>goes to its maker. You see it before it is sent, until you allow it for good.</span></dd></div>
         <div><dt>When it downloads or looks for a new version</dt><dd><b>Nothing about you.</b><span>AIs come from Ollama and Hugging Face, other parts from their makers. It asks this website for updates, and you can switch that off.</span></dd></div>
       </dl>
     </div>
@@ -257,7 +258,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Download Alcor 1.5.0</h2>
+    <h2>Download Alcor 1.6.0</h2>
     <div class="choices">
       <div>
         <h3>With the preinstalled AIs</h3>
@@ -310,7 +311,7 @@
           <summary>Check that your download is the real one</summary>
           <p>Run this in PowerShell, in the folder with your downloads. The result has to be the same as here.</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>9e22c342319693e1066df690e858083aead93b2f1c1f3d476014cd41a6338acd</dd><dt>Alcor-setup.exe</dt><dd>7afe56090919c4d830edac4509a25d2847d56b558e939398401f74b35627d1ed</dd><dt>Alcor-setup-with-memory.exe</dt><dd>9b5bb646c34d8e1987afb6c8430a1276d5cda2abda69a62311299071ea8b7b34</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>8c9c92475368119bbe70afc7e3d6f2bf6cae4716c5265a0827dd7b9f46f390ea</dd><dt>Alcor-setup.exe</dt><dd>f39d62e9208d95c064210fe7516cdcb78a732d34e8b7faac67e8e7e9cb4f5d05</dd><dt>Alcor-setup-with-memory.exe</dt><dd>8117fb167f6192a25da3b0432c4f8316f1467938fd43d90893756975f3895323</dd></dl>
         </details>
       </div>
     </div>
@@ -321,6 +322,8 @@
         <details><summary>What does it cost?</summary><p>Nothing. There is no account, no subscription and no advertising. Only an AI in the cloud costs what its provider asks for, if you connect one. Alcor then shows how much you use.</p></details>
         <details><summary>Is it as clever as the large AIs?</summary><p>No. An AI that fits on one PC knows less than those in a data center, and makes more mistakes. Check what matters. For hard questions, you can connect a large one with your own key.</p></details>
         <details><summary>Which languages does it speak?</summary><p>The app is in English, Spanish, French, German, Portuguese and Simplified Chinese. It takes the language of Windows, and you can choose another one in Settings. The AI answers in the language that you write in.</p></details>
+        <details><summary>Can I add more to it?</summary><p>Yes. Ask for a new skill, and it writes one. Or search the public ones right in the app: you see who made a skill, every file in it and what looks suspicious, before you add it. Connectors link it with other apps and sites, such as your calendar.</p></details>
+        <details><summary>Can I bring my chats from ChatGPT or Claude?</summary><p>Yes. Ask for your data there, and choose the file that you get in Settings. It is read on your PC. A backup of everything, for another drive or a new PC, is a single file too.</p></details>
         <details><summary>Does it work without the internet?</summary><p>Yes, once everything is downloaded: chats, memory, code, pictures and voice. Searching the web, reading papers and AIs in the cloud need it.</p></details>
         <details><summary>Can it break itself?</summary><p>It can only change the few files that make it think, talk and learn. A change has to pass tests first, and all older versions stay. The rest of the app is locked.</p></details>
         <details><summary>Can I read its code?</summary><p>The part that it rewrites, yes: it is plain JavaScript, and the app shows you each change. The app around it is free to use, but not open source.</p></details>

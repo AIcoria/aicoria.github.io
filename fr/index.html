@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?1.5.0"></script>
-<link rel="stylesheet" href="../style.css?1.5.0">
-<script type="module" src="../site.js?1.5.0"></script>
+<script src="../theme.js?1.6.0"></script>
+<link rel="stylesheet" href="../style.css?1.6.0">
+<script type="module" src="../site.js?1.6.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Aller au contenu</a>
@@ -246,9 +246,10 @@
       <h3>En sort, et seulement dans ces cas</h3>
       <dl>
         <div><dt>Quand il cherche sur le web</dt><dd><b>Vos mots de recherche</b><span>vont à DuckDuckGo, à Wikipédia ou à une bibliothèque d'articles. Il ouvre les pages comme le fait un navigateur.</span></dd></div>
-        <div><dt>Quand vous cherchez d'autres IA</dt><dd><b>Vos mots de recherche</b><span>vont à Ollama et à Hugging Face quand vous cliquez sur Rechercher. Vous pouvez désactiver cette recherche.</span></dd></div>
+        <div><dt>Quand vous cherchez des IA, des compétences ou des connecteurs</dt><dd><b>Vos mots de recherche</b><span>vont à Ollama et Hugging Face, ou à skills.sh, SkillMD et la liste officielle des connecteurs. Vous pouvez désactiver ces recherches.</span></dd></div>
         <div><dt>Quand vous connectez une IA dans le cloud</dt><dd><b>Ce que vous lui écrivez</b><span>va à son fournisseur. Votre clé est enregistrée, chiffrée, sur votre PC.</span></dd></div>
         <div><dt>Quand une compétence a besoin d'un site web</dt><dd><b>Ce qu'elle y demande</b><span>va à ce site, par exemple Open-Meteo pour la météo. Un nouveau site nécessite toujours votre accord.</span></dd></div>
+        <div><dt>Quand vous ajoutez un connecteur</dt><dd><b>Ce qu’Alcor lui demande</b><span>va à son créateur. Vous le voyez avant l’envoi, jusqu’à ce que vous l’autorisiez définitivement.</span></dd></div>
         <div><dt>Quand il télécharge ou cherche une nouvelle version</dt><dd><b>Rien sur vous.</b><span>Les IA viennent d'Ollama et de Hugging Face, les autres composants de ceux qui les font. Il cherche ses mises à jour sur ce site, et vous pouvez désactiver cela.</span></dd></div>
       </dl>
     </div>
@@ -257,7 +258,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Télécharger Alcor 1.5.0</h2>
+    <h2>Télécharger Alcor 1.6.0</h2>
     <div class="choices">
       <div>
         <h3>Avec les IA préinstallées</h3>
@@ -310,7 +311,7 @@
           <summary>Vérifiez que votre téléchargement est authentique</summary>
           <p>Exécutez ceci dans PowerShell, dans le dossier de vos téléchargements. Le résultat doit être le même qu'ici.</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>9e22c342319693e1066df690e858083aead93b2f1c1f3d476014cd41a6338acd</dd><dt>Alcor-setup.exe</dt><dd>7afe56090919c4d830edac4509a25d2847d56b558e939398401f74b35627d1ed</dd><dt>Alcor-setup-with-memory.exe</dt><dd>9b5bb646c34d8e1987afb6c8430a1276d5cda2abda69a62311299071ea8b7b34</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>8c9c92475368119bbe70afc7e3d6f2bf6cae4716c5265a0827dd7b9f46f390ea</dd><dt>Alcor-setup.exe</dt><dd>f39d62e9208d95c064210fe7516cdcb78a732d34e8b7faac67e8e7e9cb4f5d05</dd><dt>Alcor-setup-with-memory.exe</dt><dd>8117fb167f6192a25da3b0432c4f8316f1467938fd43d90893756975f3895323</dd></dl>
         </details>
       </div>
     </div>
@@ -321,6 +322,8 @@
         <details><summary>Combien ça coûte ?</summary><p>Rien. Pas de compte, pas d'abonnement, pas de publicité. Seule une IA dans le cloud coûte ce que demande son fournisseur, si vous en connectez une. Alcor vous montre alors combien vous en utilisez.</p></details>
         <details><summary>Est-il aussi intelligent que les grandes IA ?</summary><p>Non. Une IA qui tient sur un seul PC en sait moins que celles d'un centre de données, et fait plus d'erreurs. Vérifiez ce qui compte. Pour les questions difficiles, vous pouvez en connecter une grande avec votre propre clé.</p></details>
         <details><summary>Quelles langues parle-t-il ?</summary><p>L'application existe en anglais, en espagnol, en français, en allemand, en portugais et en chinois simplifié. Elle prend la langue de Windows, et vous pouvez en choisir une autre dans les Réglages. L'IA répond dans la langue dans laquelle vous lui écrivez.</p></details>
+        <details><summary>Puis-je lui ajouter des choses ?</summary><p>Oui. Demandez une nouvelle compétence, et il l’écrit. Ou cherchez les compétences publiques dans l’application : avant d’en ajouter une, vous voyez qui l’a faite, tous ses fichiers et ce qui semble suspect. Les connecteurs le relient à d’autres applications et sites, comme votre agenda.</p></details>
+        <details><summary>Puis-je importer mes discussions de ChatGPT ou de Claude ?</summary><p>Oui. Demandez-y vos données, puis choisissez dans les réglages le fichier que vous recevez. Il est lu sur votre PC. Une sauvegarde de tout, pour un autre disque ou un nouveau PC, tient aussi en un seul fichier.</p></details>
         <details><summary>Fonctionne-t-il sans internet ?</summary><p>Oui, une fois que tout est téléchargé : discussions, mémoire, code, images et voix. La recherche sur le web, la lecture d'articles et les IA dans le cloud en ont besoin.</p></details>
         <details><summary>Peut-il se casser lui-même ?</summary><p>Il ne peut modifier que les quelques fichiers qui le font penser, parler et apprendre. Une modification doit d'abord réussir des tests, et toutes les anciennes versions sont conservées. Le reste de l'application est verrouillé.</p></details>
         <details><summary>Puis-je lire son code ?</summary><p>La partie qu'il réécrit, oui : c'est du JavaScript ordinaire, et l'application vous montre chaque modification. L'application qui l'entoure est gratuite, mais pas open source.</p></details>

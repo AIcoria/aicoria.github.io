@@ -1,0 +1,13 @@
+{
+  "client_id": "https://aicoria.github.io/connect/alcor.json",
+  "client_name": "Alcor",
+  "client_uri": "https://aicoria.github.io/",
+  "redirect_uris": [
+    "http://127.0.0.1:47391/signed-in",
+    "http://127.0.0.1:47392/signed-in",
+    "http://127.0.0.1:47393/signed-in"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}

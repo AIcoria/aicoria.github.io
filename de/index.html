@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?1.5.0"></script>
-<link rel="stylesheet" href="../style.css?1.5.0">
-<script type="module" src="../site.js?1.5.0"></script>
+<script src="../theme.js?1.6.0"></script>
+<link rel="stylesheet" href="../style.css?1.6.0">
+<script type="module" src="../site.js?1.6.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Zum Inhalt springen</a>
@@ -246,9 +246,10 @@
       <h3>Verlässt ihn, und nur dann</h3>
       <dl>
         <div><dt>Wenn sie im Web sucht</dt><dd><b>Deine Suchwörter</b><span>gehen an DuckDuckGo, Wikipedia oder eine Bibliothek mit Studien. Seiten öffnet sie so wie ein Browser.</span></dd></div>
-        <div><dt>Wenn du nach weiteren KIs suchst</dt><dd><b>Deine Suchwörter</b><span>gehen an Ollama und Hugging Face, wenn du auf „Suchen“ klickst. Du kannst diese Suche abschalten.</span></dd></div>
+        <div><dt>Wenn du nach KIs, Fähigkeiten oder Konnektoren suchst</dt><dd><b>Deine Suchwörter</b><span>gehen an Ollama und Hugging Face oder an skills.sh, SkillMD und die offizielle Liste der Konnektoren. Du kannst diese Suchen ausschalten.</span></dd></div>
         <div><dt>Wenn du eine KI in der Cloud verbindest</dt><dd><b>Was du ihr schreibst</b><span>geht an ihren Anbieter. Dein Schlüssel wird verschlüsselt auf deinem PC gespeichert.</span></dd></div>
         <div><dt>Wenn eine Fähigkeit eine Website braucht</dt><dd><b>Was sie dort fragt</b><span>geht an diese Website, zum Beispiel Open-Meteo für das Wetter. Eine neue Website braucht immer dein Okay.</span></dd></div>
+        <div><dt>Wenn du einen Konnektor hinzufügst</dt><dd><b>Was Alcor von ihm wissen will</b><span>geht an seinen Hersteller. Du siehst es, bevor es gesendet wird, bis du es dauerhaft erlaubst.</span></dd></div>
         <div><dt>Wenn sie etwas herunterlädt oder nach einer neuen Version sucht</dt><dd><b>Nichts über dich.</b><span>KIs kommen von Ollama und Hugging Face, andere Teile von ihren Herstellern. Nach Updates fragt sie diese Website, und das kannst du abschalten.</span></dd></div>
       </dl>
     </div>
@@ -257,7 +258,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Alcor 1.5.0 herunterladen</h2>
+    <h2>Alcor 1.6.0 herunterladen</h2>
     <div class="choices">
       <div>
         <h3>Mit den vorinstallierten KIs</h3>
@@ -310,7 +311,7 @@
           <summary>Prüf, ob dein Download der echte ist</summary>
           <p>Führ das in PowerShell aus, im Ordner mit deinen Downloads. Das Ergebnis muss dasselbe sein wie hier.</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>9e22c342319693e1066df690e858083aead93b2f1c1f3d476014cd41a6338acd</dd><dt>Alcor-setup.exe</dt><dd>7afe56090919c4d830edac4509a25d2847d56b558e939398401f74b35627d1ed</dd><dt>Alcor-setup-with-memory.exe</dt><dd>9b5bb646c34d8e1987afb6c8430a1276d5cda2abda69a62311299071ea8b7b34</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>8c9c92475368119bbe70afc7e3d6f2bf6cae4716c5265a0827dd7b9f46f390ea</dd><dt>Alcor-setup.exe</dt><dd>f39d62e9208d95c064210fe7516cdcb78a732d34e8b7faac67e8e7e9cb4f5d05</dd><dt>Alcor-setup-with-memory.exe</dt><dd>8117fb167f6192a25da3b0432c4f8316f1467938fd43d90893756975f3895323</dd></dl>
         </details>
       </div>
     </div>
@@ -321,6 +322,8 @@
         <details><summary>Was kostet das?</summary><p>Nichts. Es gibt kein Konto, kein Abo und keine Werbung. Nur eine KI in der Cloud kostet, was ihr Anbieter verlangt, wenn du eine verbindest. Alcor zeigt dir dann, wie viel du nutzt.</p></details>
         <details><summary>Ist sie so klug wie die großen KIs?</summary><p>Nein. Eine KI, die auf einen PC passt, weiß weniger als die in einem Rechenzentrum und macht mehr Fehler. Prüf nach, was wichtig ist. Für schwere Fragen kannst du mit deinem eigenen Schlüssel eine große verbinden.</p></details>
         <details><summary>Welche Sprachen spricht sie?</summary><p>Die App gibt es auf Englisch, Spanisch, Französisch, Deutsch, Portugiesisch und in vereinfachtem Chinesisch. Sie übernimmt die Sprache von Windows, und in den Einstellungen kannst du eine andere wählen. Die KI antwortet in der Sprache, in der du ihr schreibst.</p></details>
+        <details><summary>Kann ich noch mehr hinzufügen?</summary><p>Ja. Bitte um eine neue Fähigkeit, und Alcor schreibt sie. Oder such direkt in der App nach öffentlichen: Bevor du eine hinzufügst, siehst du, wer sie gemacht hat, jede Datei darin und was verdächtig aussieht. Konnektoren verbinden Alcor mit anderen Apps und Seiten, zum Beispiel mit deinem Kalender.</p></details>
+        <details><summary>Kann ich meine Chats aus ChatGPT oder Claude mitbringen?</summary><p>Ja. Fordere dort deine Daten an und wähle die Datei, die du bekommst, in den Einstellungen aus. Sie wird auf deinem PC gelesen. Auch eine Sicherung von allem, für ein anderes Laufwerk oder einen neuen PC, ist eine einzige Datei.</p></details>
         <details><summary>Funktioniert sie ohne Internet?</summary><p>Ja, sobald alles heruntergeladen ist: Chats, Gedächtnis, Code, Bilder und Stimme. Die Suche im Web, Studien und KIs in der Cloud brauchen es.</p></details>
         <details><summary>Kann sie sich selbst kaputt machen?</summary><p>Sie kann nur die wenigen Dateien ändern, mit denen sie denkt, spricht und lernt. Eine Änderung muss zuerst Tests bestehen, und alle älteren Versionen bleiben erhalten. Der Rest der App ist gesperrt.</p></details>
         <details><summary>Kann ich ihren Code lesen?</summary><p>Den Teil, den sie umschreibt, ja: Er ist normales JavaScript, und die App zeigt dir jede Änderung. Die App drumherum ist kostenlos, aber nicht Open Source.</p></details>

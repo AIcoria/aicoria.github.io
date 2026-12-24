@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?1.5.0"></script>
-<link rel="stylesheet" href="../style.css?1.5.0">
-<script type="module" src="../site.js?1.5.0"></script>
+<script src="../theme.js?1.6.0"></script>
+<link rel="stylesheet" href="../style.css?1.6.0">
+<script type="module" src="../site.js?1.6.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">跳到正文</a>
@@ -246,9 +246,10 @@
       <h3>会离开，而且只在这些时候</h3>
       <dl>
         <div><dt>当它搜索网页时</dt><dd><b>你的搜索词</b><span>会发送到 DuckDuckGo、维基百科或论文库。它像浏览器一样打开网页。</span></dd></div>
-        <div><dt>当你搜索更多 AI 时</dt><dd><b>你的搜索词</b><span>会在你点击“搜索”时发送到 Ollama 和 Hugging Face。你可以关闭这项搜索。</span></dd></div>
+        <div><dt>当你搜索 AI、技能或连接器时</dt><dd><b>你的搜索词</b><span>会发送到 Ollama 和 Hugging Face，或者 skills.sh、SkillMD 和官方连接器列表。你可以关闭这些搜索。</span></dd></div>
         <div><dt>当你连接云端 AI 时</dt><dd><b>你写给它的内容</b><span>会发送给它的提供商。你的密钥加密保存在你的电脑上。</span></dd></div>
         <div><dt>当某项技能需要网站时</dt><dd><b>它在那里查询的内容</b><span>会发送到那个网站，例如查天气用的 Open-Meteo。新网站总要先经你同意。</span></dd></div>
+        <div><dt>当你添加连接器时</dt><dd><b>Alcor 向它提出的请求</b><span>会发送给它的制作者。发送前你都能看到，直到你选择始终允许。</span></dd></div>
         <div><dt>当它下载或检查新版本时</dt><dd><b>没有任何关于你的信息。</b><span>AI 来自 Ollama 和 Hugging Face，其他组件来自各自的制作者。它会向本网站查询更新，你可以关闭这一功能。</span></dd></div>
       </dl>
     </div>
@@ -257,7 +258,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>下载 Alcor 1.5.0</h2>
+    <h2>下载 Alcor 1.6.0</h2>
     <div class="choices">
       <div>
         <h3>带预装 AI</h3>
@@ -310,7 +311,7 @@
           <summary>核对你下载的是否为原版文件</summary>
           <p>在 PowerShell 中，进入下载文件所在的文件夹，运行这条命令。结果必须与这里的一致。</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>9e22c342319693e1066df690e858083aead93b2f1c1f3d476014cd41a6338acd</dd><dt>Alcor-setup.exe</dt><dd>7afe56090919c4d830edac4509a25d2847d56b558e939398401f74b35627d1ed</dd><dt>Alcor-setup-with-memory.exe</dt><dd>9b5bb646c34d8e1987afb6c8430a1276d5cda2abda69a62311299071ea8b7b34</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>8c9c92475368119bbe70afc7e3d6f2bf6cae4716c5265a0827dd7b9f46f390ea</dd><dt>Alcor-setup.exe</dt><dd>f39d62e9208d95c064210fe7516cdcb78a732d34e8b7faac67e8e7e9cb4f5d05</dd><dt>Alcor-setup-with-memory.exe</dt><dd>8117fb167f6192a25da3b0432c4f8316f1467938fd43d90893756975f3895323</dd></dl>
         </details>
       </div>
     </div>
@@ -321,6 +322,8 @@
         <details><summary>要花多少钱？</summary><p>不花钱。没有账号，没有订阅，也没有广告。只有当你连接云端 AI 时，才按其提供商的价格收费。那时 Alcor 会显示你的用量。</p></details>
         <details><summary>它和大型 AI 一样聪明吗？</summary><p>不。能装进一台电脑的 AI，懂的比数据中心里的少，犯的错也更多。重要的内容请自己核实。遇到难题，你可以用自己的密钥连接一个大型 AI。</p></details>
         <details><summary>它支持哪些语言？</summary><p>应用有英语、西班牙语、法语、德语、葡萄牙语和简体中文。它默认使用 Windows 的语言，你也可以在设置中选择其他语言。你用什么语言写，AI 就用什么语言回答。</p></details>
+        <details><summary>我可以给它添加更多功能吗？</summary><p>可以。让它编写新技能，它就会写。也可以直接在应用里搜索公开的技能：添加之前，你能看到是谁制作的、其中的每个文件，以及可疑之处。连接器让它与其他应用和网站相连，例如你的日历。</p></details>
+        <details><summary>我能把 ChatGPT 或 Claude 的对话带过来吗？</summary><p>可以。在那边申请你的数据，然后在设置里选择收到的文件。它只在你的电脑上读取。备份全部内容也只是一个文件，可以存到别的硬盘或搬到新电脑。</p></details>
         <details><summary>没有网络能用吗？</summary><p>可以，只要全部下载完毕：对话、记忆、代码、图片和语音都能用。搜索网页、阅读论文和云端 AI 则需要网络。</p></details>
         <details><summary>它会把自己改坏吗？</summary><p>它只能改动让它思考、说话和学习的少数几个文件。改动必须先通过测试，所有旧版本也都会保留。应用的其余部分是锁定的。</p></details>
         <details><summary>我能看它的代码吗？</summary><p>它会改写的那部分可以：那是普通的 JavaScript，应用也会向你展示每次改动。外围的应用可以免费使用，但不开源。</p></details>
