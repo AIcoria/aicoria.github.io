@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?1.6.0"></script>
-<link rel="stylesheet" href="../style.css?1.6.0">
-<script type="module" src="../site.js?1.6.0"></script>
+<script src="../theme.js?1.7.0"></script>
+<link rel="stylesheet" href="../style.css?1.7.0">
+<script type="module" src="../site.js?1.7.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Ir al contenido</a>
@@ -215,13 +215,13 @@
     </figure>
     <div>
       <h3>Vídeo</h3>
-      <p>Corta en una línea de tiempo o di qué debe cambiar. Quita las pausas, escribe subtítulos que se iluminan palabra por palabra y saca clips cortos verticales y miniaturas de un vídeo largo.</p>
+      <p>Corta en una línea de tiempo o di qué debe cambiar. Quita las pausas, escribe subtítulos que se iluminan palabra por palabra y pone encima títulos 3D animados, flechas y confeti. De un vídeo largo saca clips cortos verticales y miniaturas.</p>
     </div>
   </div>
   <div class="wide far">
     <div>
       <h3>3D</h3>
-      <p>Monta un modelo a partir de formas o di cómo debe ser. Después guárdalo para tu impresora 3D, para Unity, Unreal, Godot o Blender, o como una página web en la que se puede girar.</p>
+      <p>Monta un modelo con formas y modelos listos, píntalo, moldéalo como arcilla o di cómo debe ser. Después haz que camine, circule o se caiga, y úsalo en un vídeo. O guárdalo para tu impresora 3D, para Unity, Unreal, Godot o Blender, o como una página web en la que se puede girar.</p>
     </div>
     <figure class="window">
       <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/3d-light-phone.webp"><img src="../pictures/3d-light-1200.webp" srcset="../pictures/3d-light-1200.webp 1200w, ../pictures/3d-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor 3D de Alcor: un robot ámbar con una sonrisa luminosa saluda junto a un cactus en una maceta. Debajo está la lista de sus partes. En el chat de al lado, Alcor dice lo que ha construido."></picture>
@@ -258,7 +258,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Descargar Alcor 1.6.0</h2>
+    <h2>Descargar Alcor 1.7.0</h2>
     <div class="choices">
       <div>
         <h3>Con las IA preinstaladas</h3>
@@ -267,7 +267,7 @@
           <p class="has"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.7 3.7 7.3-8"/></svg>La IA de memoria está incluida</p>
           <p>Una pequeña IA que encuentra los recuerdos adecuados, aunque uses otras palabras.</p>
         </div>
-        <p class="size">111 MB, y después entre 7 y 35 GB más</p>
+        <p class="size">113 MB, y después entre 7 y 35 GB más</p>
         <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="Descargar Alcor con las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar con las IA</a>
       </div>
       <div>
@@ -278,7 +278,7 @@
           <noscript><p><a href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe">Descargarla con la IA de memoria</a></p></noscript>
           <p>Viene con cada IA que eliges en la app. Añádela aquí si solo usas una en la nube, o tu propio Ollama.</p>
         </div>
-        <p class="size"><span class="alone">111 MB</span><span class="along">111 MB, y después 0,7 GB más</span></p>
+        <p class="size"><span class="alone">113 MB</span><span class="along">113 MB, y después 0,7 GB más</span></p>
         <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="Descargar Alcor sin las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar sin IA</a>
         <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="Descargar Alcor sin las IA preinstaladas, pero con la IA de memoria"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar con la IA de memoria</a>
       </div>
@@ -311,7 +311,7 @@
           <summary>Comprueba que tu descarga es la auténtica</summary>
           <p>Ejecuta esto en PowerShell, en la carpeta de tus descargas. El resultado tiene que ser igual que aquí.</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>8c9c92475368119bbe70afc7e3d6f2bf6cae4716c5265a0827dd7b9f46f390ea</dd><dt>Alcor-setup.exe</dt><dd>f39d62e9208d95c064210fe7516cdcb78a732d34e8b7faac67e8e7e9cb4f5d05</dd><dt>Alcor-setup-with-memory.exe</dt><dd>8117fb167f6192a25da3b0432c4f8316f1467938fd43d90893756975f3895323</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>592c3afc1f039dc57ef57df6592f77a42ccf4a721822b31bd19f90cb83e8ae72</dd><dt>Alcor-setup.exe</dt><dd>b82595840a282aff7179a28e710371b3d81a870eb0bab5dd54fb57e654a9bd6c</dd><dt>Alcor-setup-with-memory.exe</dt><dd>0f55c2c0a561c78f2920494e7964923b9caa8a936726b34fe3a608e8a759c035</dd></dl>
         </details>
       </div>
     </div>
