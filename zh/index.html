@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?1.7.0"></script>
-<link rel="stylesheet" href="../style.css?1.7.0">
-<script type="module" src="../site.js?1.7.0"></script>
+<script src="../theme.js?1.9.0"></script>
+<link rel="stylesheet" href="../style.css?1.9.0">
+<script type="module" src="../site.js?1.9.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">跳到正文</a>
@@ -185,7 +185,7 @@
 
 <section id="spaces">
   <div class="wide">
-    <h2>一个应用，搞定对话、代码、科学、视频和 3D</h2>
+    <h2>对话、代码、科学、图片、视频和 3D，一个应用全搞定</h2>
     <p class="large">提问、写作、做计划，或者直接开口说话。给它看图片、文档，以及 YouTube、TikTok 和大多数网站的视频，也可以让它为你画画。给它一个目标，它会连续工作好几个小时。</p>
   </div>
   <div class="wide far left">
@@ -228,6 +228,30 @@
       <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/3d-dark-phone.webp"><img src="../pictures/3d-dark-1200.webp" srcset="../pictures/3d-dark-1200.webp 1200w, ../pictures/3d-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的 3D 编辑器：一个带着发光笑容的琥珀色机器人在挥手，旁边是一盆仙人掌。下方是部件列表。旁边的对话里，Alcor 说明它搭建了什么。"></picture>
     </figure>
   </div>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/photo-light-phone.webp"><img src="../pictures/photo-light-1200.webp" srcset="../pictures/photo-light-1200.webp 1200w, ../pictures/photo-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的图片编辑器：一张海报，湖面上空是北极光，有雪山、亮着窗的小木屋和标题 North。旁边是它的图层。Alcor 在对话里说明做了什么。"></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/photo-dark-phone.webp"><img src="../pictures/photo-dark-1200.webp" srcset="../pictures/photo-dark-1200.webp 1200w, ../pictures/photo-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的图片编辑器：一张海报，湖面上空是北极光，有雪山、亮着窗的小木屋和标题 North。旁边是它的图层。Alcor 在对话里说明做了什么。"></picture>
+    </figure>
+    <div>
+      <h3>图片和绘画</h3>
+      <p>图层、画笔、选区、蒙版和滤镜，和大型修图软件里的一样。可以自己动手，也支持数位板，或者说出要改什么。一帧一帧地画 2D 动画，或让图层动起来，然后存成 GIF 或放进视频。</p>
+    </div>
+  </div>
+</section>
+
+<section class="wide" id="orbit">
+  <div class="beside">
+    <div>
+      <h2>Orbit 在你的电脑上替你做，或者教你怎么做</h2>
+      <p>按下三个键，说出你需要什么。Orbit 用自己的光标在你的应用里点击和打字，你可以同时做别的事。或者它把该按的地方圈出来，由你自己来按。</p>
+      <p>发送、购买或删除之前它会先问你，按两次 Esc 就会停止。这一部分是新的，还几乎没有经过测试，所以在你开启之前是关闭的。开启后请留意它在做什么，因为它可能会出错。</p>
+    </div>
+    <figure class="bars">
+      <img class="in-light" src="../pictures/orbit-light.webp" width="520" height="411" loading="lazy" alt="Orbit 的输入条，三个画面。有人写道：把黑麦面包的食谱发给 Anna。然后它写好邮件。接着它问：要在“邮件”里按“发送”吗？">
+      <img class="in-dark" src="../pictures/orbit-dark.webp" width="520" height="411" loading="lazy" alt="Orbit 的输入条，三个画面。有人写道：把黑麦面包的食谱发给 Anna。然后它写好邮件。接着它问：要在“邮件”里按“发送”吗？">
+    </figure>
+  </div>
 </section>
 
 <section class="wide" id="stays">
@@ -247,7 +271,7 @@
       <dl>
         <div><dt>当它搜索网页时</dt><dd><b>你的搜索词</b><span>会发送到 DuckDuckGo、维基百科或论文库。它像浏览器一样打开网页。</span></dd></div>
         <div><dt>当你搜索 AI、技能或连接器时</dt><dd><b>你的搜索词</b><span>会发送到 Ollama 和 Hugging Face，或者 skills.sh、SkillMD 和官方连接器列表。你可以关闭这些搜索。</span></dd></div>
-        <div><dt>当你连接云端 AI 时</dt><dd><b>你写给它的内容</b><span>会发送给它的提供商。你的密钥加密保存在你的电脑上。</span></dd></div>
+        <div><dt>当你连接云端 AI 时</dt><dd><b>你写给它的内容</b><span>会发给它的提供商。如果你开启了 Orbit，它所用窗口的画面也会一起发送。你的密钥加密保存在你的电脑上。</span></dd></div>
         <div><dt>当某项技能需要网站时</dt><dd><b>它在那里查询的内容</b><span>会发送到那个网站，例如查天气用的 Open-Meteo。新网站总要先经你同意。</span></dd></div>
         <div><dt>当你添加连接器时</dt><dd><b>Alcor 向它提出的请求</b><span>会发送给它的制作者。发送前你都能看到，直到你选择始终允许。</span></dd></div>
         <div><dt>当它下载或检查新版本时</dt><dd><b>没有任何关于你的信息。</b><span>AI 来自 Ollama 和 Hugging Face，其他组件来自各自的制作者。它会向本网站查询更新，你可以关闭这一功能。</span></dd></div>
@@ -258,7 +282,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>下载 Alcor 1.7.0</h2>
+    <h2>下载 Alcor 1.9.0</h2>
     <div class="choices">
       <div>
         <h3>带预装 AI</h3>
@@ -311,7 +335,7 @@
           <summary>核对你下载的是否为原版文件</summary>
           <p>在 PowerShell 中，进入下载文件所在的文件夹，运行这条命令。结果必须与这里的一致。</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>592c3afc1f039dc57ef57df6592f77a42ccf4a721822b31bd19f90cb83e8ae72</dd><dt>Alcor-setup.exe</dt><dd>b82595840a282aff7179a28e710371b3d81a870eb0bab5dd54fb57e654a9bd6c</dd><dt>Alcor-setup-with-memory.exe</dt><dd>0f55c2c0a561c78f2920494e7964923b9caa8a936726b34fe3a608e8a759c035</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>c369f091b895a49d69bb515cdf19ff8cdbab11e2d2c3a5e89c709e8f8c393b80</dd><dt>Alcor-setup.exe</dt><dd>b1fd07d4aa6ef31de8112b1e5334a64fd33c01f937fb85a9c5bf25f0db5279af</dd><dt>Alcor-setup-with-memory.exe</dt><dd>504addff0334e44157a6e8fe2ff679f714d4fe6bcd19678626fc347863cd6810</dd></dl>
         </details>
       </div>
     </div>

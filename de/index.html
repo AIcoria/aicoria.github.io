@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?1.7.0"></script>
-<link rel="stylesheet" href="../style.css?1.7.0">
-<script type="module" src="../site.js?1.7.0"></script>
+<script src="../theme.js?1.9.0"></script>
+<link rel="stylesheet" href="../style.css?1.9.0">
+<script type="module" src="../site.js?1.9.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Zum Inhalt springen</a>
@@ -185,7 +185,7 @@
 
 <section id="spaces">
   <div class="wide">
-    <h2>Eine App für Chats, Code, Wissenschaft, Video und 3D</h2>
+    <h2>Eine App für Chats, Code, Wissenschaft, Fotos, Video und 3D</h2>
     <p class="large">Frag, schreib und plane, oder sprich laut mit ihr. Zeig ihr Bilder, Dokumente und Videos von YouTube, TikTok und den meisten anderen Seiten, und lass sie für dich zeichnen. Gib ihr ein Ziel, und sie arbeitet stundenlang daran weiter.</p>
   </div>
   <div class="wide far left">
@@ -228,6 +228,30 @@
       <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/3d-dark-phone.webp"><img src="../pictures/3d-dark-1200.webp" srcset="../pictures/3d-dark-1200.webp 1200w, ../pictures/3d-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Der 3D-Editor von Alcor: Ein bernsteinfarbener Roboter mit leuchtendem Lächeln winkt neben einem Kaktus im Topf. Darunter steht die Liste seiner Teile. Im Chat daneben sagt Alcor, was es gebaut hat."></picture>
     </figure>
   </div>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/photo-light-phone.webp"><img src="../pictures/photo-light-1200.webp" srcset="../pictures/photo-light-1200.webp 1200w, ../pictures/photo-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Der Fotoeditor von Alcor: ein Plakat mit Nordlichtern über einem See, verschneiten Bergen, einer Hütte mit hellem Fenster und dem Titel North. Daneben sind die Ebenen. Im Chat sagt Alcor, was entstanden ist."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/photo-dark-phone.webp"><img src="../pictures/photo-dark-1200.webp" srcset="../pictures/photo-dark-1200.webp 1200w, ../pictures/photo-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Der Fotoeditor von Alcor: ein Plakat mit Nordlichtern über einem See, verschneiten Bergen, einer Hütte mit hellem Fenster und dem Titel North. Daneben sind die Ebenen. Im Chat sagt Alcor, was entstanden ist."></picture>
+    </figure>
+    <div>
+      <h3>Fotos und Zeichnungen</h3>
+      <p>Ebenen, Pinsel, Auswahlen, Masken und Filter, wie du sie aus großen Fotoprogrammen kennst. Mach es von Hand, auch mit einem Grafiktablett, oder sag, was sich ändern soll. Zeichne 2D-Animationen Bild für Bild oder lass eine Ebene sich bewegen, und speichere das als GIF oder setz es in ein Video.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wide" id="orbit">
+  <div class="beside">
+    <div>
+      <h2>Orbit macht es auf deinem PC oder zeigt dir, wie es geht</h2>
+      <p>Drück drei Tasten und sag, was du brauchst. Orbit klickt und tippt in deinen Apps mit einem eigenen Mauszeiger, während du etwas anderes machst. Oder es legt einen Ring um das, was zu drücken ist, und du machst es selbst.</p>
+      <p>Es fragt, bevor es etwas sendet, kauft oder löscht, und hält an, wenn du zweimal Esc drückst. Dieser Teil ist neu und noch kaum getestet, deshalb ist er aus, bis du ihn einschaltest. Behalte es dann im Auge, denn es kann Fehler machen.</p>
+    </div>
+    <figure class="bars">
+      <img class="in-light" src="../pictures/orbit-light.webp" width="520" height="411" loading="lazy" alt="Die Leiste von Orbit, dreimal. Jemand schreibt: Schick Anna das Rezept für das Roggenbrot. Dann schreibt es die Nachricht. Dann fragt es: In Mail auf Senden drücken?">
+      <img class="in-dark" src="../pictures/orbit-dark.webp" width="520" height="411" loading="lazy" alt="Die Leiste von Orbit, dreimal. Jemand schreibt: Schick Anna das Rezept für das Roggenbrot. Dann schreibt es die Nachricht. Dann fragt es: In Mail auf Senden drücken?">
+    </figure>
+  </div>
 </section>
 
 <section class="wide" id="stays">
@@ -247,7 +271,7 @@
       <dl>
         <div><dt>Wenn sie im Web sucht</dt><dd><b>Deine Suchwörter</b><span>gehen an DuckDuckGo, Wikipedia oder eine Bibliothek mit Studien. Seiten öffnet sie so wie ein Browser.</span></dd></div>
         <div><dt>Wenn du nach KIs, Fähigkeiten oder Konnektoren suchst</dt><dd><b>Deine Suchwörter</b><span>gehen an Ollama und Hugging Face oder an skills.sh, SkillMD und die offizielle Liste der Konnektoren. Du kannst diese Suchen ausschalten.</span></dd></div>
-        <div><dt>Wenn du eine KI in der Cloud verbindest</dt><dd><b>Was du ihr schreibst</b><span>geht an ihren Anbieter. Dein Schlüssel wird verschlüsselt auf deinem PC gespeichert.</span></dd></div>
+        <div><dt>Wenn du eine KI in der Cloud verbindest</dt><dd><b>Was du ihr schreibst</b><span>geht an den Anbieter, zusammen mit Bildern der Fenster, die Orbit benutzt, wenn du das eingeschaltet hast. Dein Schlüssel liegt verschlüsselt auf deinem PC.</span></dd></div>
         <div><dt>Wenn eine Fähigkeit eine Website braucht</dt><dd><b>Was sie dort fragt</b><span>geht an diese Website, zum Beispiel Open-Meteo für das Wetter. Eine neue Website braucht immer dein Okay.</span></dd></div>
         <div><dt>Wenn du einen Konnektor hinzufügst</dt><dd><b>Was Alcor von ihm wissen will</b><span>geht an seinen Hersteller. Du siehst es, bevor es gesendet wird, bis du es dauerhaft erlaubst.</span></dd></div>
         <div><dt>Wenn sie etwas herunterlädt oder nach einer neuen Version sucht</dt><dd><b>Nichts über dich.</b><span>KIs kommen von Ollama und Hugging Face, andere Teile von ihren Herstellern. Nach Updates fragt sie diese Website, und das kannst du abschalten.</span></dd></div>
@@ -258,7 +282,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Alcor 1.7.0 herunterladen</h2>
+    <h2>Alcor 1.9.0 herunterladen</h2>
     <div class="choices">
       <div>
         <h3>Mit den vorinstallierten KIs</h3>
@@ -311,7 +335,7 @@
           <summary>Prüf, ob dein Download der echte ist</summary>
           <p>Führ das in PowerShell aus, im Ordner mit deinen Downloads. Das Ergebnis muss dasselbe sein wie hier.</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>592c3afc1f039dc57ef57df6592f77a42ccf4a721822b31bd19f90cb83e8ae72</dd><dt>Alcor-setup.exe</dt><dd>b82595840a282aff7179a28e710371b3d81a870eb0bab5dd54fb57e654a9bd6c</dd><dt>Alcor-setup-with-memory.exe</dt><dd>0f55c2c0a561c78f2920494e7964923b9caa8a936726b34fe3a608e8a759c035</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>c369f091b895a49d69bb515cdf19ff8cdbab11e2d2c3a5e89c709e8f8c393b80</dd><dt>Alcor-setup.exe</dt><dd>b1fd07d4aa6ef31de8112b1e5334a64fd33c01f937fb85a9c5bf25f0db5279af</dd><dt>Alcor-setup-with-memory.exe</dt><dd>504addff0334e44157a6e8fe2ff679f714d4fe6bcd19678626fc347863cd6810</dd></dl>
         </details>
       </div>
     </div>

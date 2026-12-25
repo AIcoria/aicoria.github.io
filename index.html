@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="pictures/icon.png" type="image/png">
 <link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="theme.js?1.7.0"></script>
-<link rel="stylesheet" href="style.css?1.7.0">
-<script type="module" src="site.js?1.7.0"></script>
+<script src="theme.js?1.9.0"></script>
+<link rel="stylesheet" href="style.css?1.9.0">
+<script type="module" src="site.js?1.9.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Skip to the content</a>
@@ -185,7 +185,7 @@
 
 <section id="spaces">
   <div class="wide">
-    <h2>One app for chats, code, science, video and 3D</h2>
+    <h2>One app for chats, code, science, photos, video and 3D</h2>
     <p class="large">Ask, write and plan, or talk out loud. Show it pictures, documents and videos from YouTube, TikTok and most other sites, and have it draw for you. Give it a goal, and it keeps working on it for hours.</p>
   </div>
   <div class="wide far left">
@@ -228,6 +228,30 @@
       <picture class="in-dark"><source media="(max-width: 700px)" srcset="pictures/3d-dark-phone.webp"><img src="pictures/3d-dark-1200.webp" srcset="pictures/3d-dark-1200.webp 1200w, pictures/3d-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="The 3D editor of Alcor: an amber robot with a glowing smile waves, next to a cactus in a pot. Under it is the list of its parts. In the chat next to it, Alcor says what it built."></picture>
     </figure>
   </div>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="pictures/photo-light-phone.webp"><img src="pictures/photo-light-1200.webp" srcset="pictures/photo-light-1200.webp 1200w, pictures/photo-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="The photo editor of Alcor: a poster with northern lights over a lake, snowy mountains, a cabin with a lit window and the title North. Next to it are its layers. In the chat, Alcor says what it made."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="pictures/photo-dark-phone.webp"><img src="pictures/photo-dark-1200.webp" srcset="pictures/photo-dark-1200.webp 1200w, pictures/photo-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="The photo editor of Alcor: a poster with northern lights over a lake, snowy mountains, a cabin with a lit window and the title North. Next to it are its layers. In the chat, Alcor says what it made."></picture>
+    </figure>
+    <div>
+      <h3>Photos and drawings</h3>
+      <p>Layers, brushes, selections, masks and filters, as you know them from large photo programs. Do it by hand, also with a pen tablet, or say what should change. Draw 2D animations picture by picture or let a layer move, and save that as a GIF, or put it into a video.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wide" id="orbit">
+  <div class="beside">
+    <div>
+      <h2>Orbit does it on your PC, or shows you how</h2>
+      <p>Press three keys and say what you need. Orbit clicks and types in your apps with a cursor of its own, while you go on with something else. Or it puts a ring around what to press, and you do it yourself.</p>
+      <p>It asks before it sends, buys or deletes something, and stops when you press Esc twice. This part is new and has hardly been tested, so it is off until you switch it on. Keep an eye on it then, because it can make mistakes.</p>
+    </div>
+    <figure class="bars">
+      <img class="in-light" src="pictures/orbit-light.webp" width="520" height="411" loading="lazy" alt="The bar of Orbit, three times. Somebody writes: Send Anna the recipe for the rye bread. Then it writes the message. Then it asks: Press Send in Mail?">
+      <img class="in-dark" src="pictures/orbit-dark.webp" width="520" height="411" loading="lazy" alt="The bar of Orbit, three times. Somebody writes: Send Anna the recipe for the rye bread. Then it writes the message. Then it asks: Press Send in Mail?">
+    </figure>
+  </div>
 </section>
 
 <section class="wide" id="stays">
@@ -247,7 +271,7 @@
       <dl>
         <div><dt>When it searches the web</dt><dd><b>Your search words</b><span>go to DuckDuckGo, Wikipedia or a library of papers. It opens pages like a browser does.</span></dd></div>
         <div><dt>When you search for AIs, skills or connectors</dt><dd><b>Your search words</b><span>go to Ollama and Hugging Face, or to skills.sh, SkillMD and the official list of connectors. You can switch these searches off.</span></dd></div>
-        <div><dt>When you connect an AI in the cloud</dt><dd><b>What you write to it</b><span>goes to its provider. Your key is stored encrypted on your PC.</span></dd></div>
+        <div><dt>When you connect an AI in the cloud</dt><dd><b>What you write to it</b><span>goes to its provider, with pictures of the windows that Orbit uses, if you switched that on. Your key is stored encrypted on your PC.</span></dd></div>
         <div><dt>When a skill needs a website</dt><dd><b>What it asks there</b><span>goes to that website, such as Open-Meteo for the weather. A new website always needs your OK.</span></dd></div>
         <div><dt>When you add a connector</dt><dd><b>What Alcor asks it for</b><span>goes to its maker. You see it before it is sent, until you allow it for good.</span></dd></div>
         <div><dt>When it downloads or looks for a new version</dt><dd><b>Nothing about you.</b><span>AIs come from Ollama and Hugging Face, other parts from their makers. It asks this website for updates, and you can switch that off.</span></dd></div>
@@ -258,7 +282,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Download Alcor 1.7.0</h2>
+    <h2>Download Alcor 1.9.0</h2>
     <div class="choices">
       <div>
         <h3>With the preinstalled AIs</h3>
@@ -311,7 +335,7 @@
           <summary>Check that your download is the real one</summary>
           <p>Run this in PowerShell, in the folder with your downloads. The result has to be the same as here.</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>592c3afc1f039dc57ef57df6592f77a42ccf4a721822b31bd19f90cb83e8ae72</dd><dt>Alcor-setup.exe</dt><dd>b82595840a282aff7179a28e710371b3d81a870eb0bab5dd54fb57e654a9bd6c</dd><dt>Alcor-setup-with-memory.exe</dt><dd>0f55c2c0a561c78f2920494e7964923b9caa8a936726b34fe3a608e8a759c035</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>c369f091b895a49d69bb515cdf19ff8cdbab11e2d2c3a5e89c709e8f8c393b80</dd><dt>Alcor-setup.exe</dt><dd>b1fd07d4aa6ef31de8112b1e5334a64fd33c01f937fb85a9c5bf25f0db5279af</dd><dt>Alcor-setup-with-memory.exe</dt><dd>504addff0334e44157a6e8fe2ff679f714d4fe6bcd19678626fc347863cd6810</dd></dl>
         </details>
       </div>
     </div>

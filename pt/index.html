@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?1.7.0"></script>
-<link rel="stylesheet" href="../style.css?1.7.0">
-<script type="module" src="../site.js?1.7.0"></script>
+<script src="../theme.js?1.9.0"></script>
+<link rel="stylesheet" href="../style.css?1.9.0">
+<script type="module" src="../site.js?1.9.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Ir para o conteúdo</a>
@@ -185,7 +185,7 @@
 
 <section id="spaces">
   <div class="wide">
-    <h2>Um só app para chats, código, ciência, vídeo e 3D</h2>
+    <h2>Um só app para chats, código, ciência, fotos, vídeo e 3D</h2>
     <p class="large">Pergunte, escreva e planeje, ou fale em voz alta. Mostre imagens, documentos e vídeos do YouTube, do TikTok e de quase todos os outros sites, e peça para ele desenhar para você. Dê um objetivo, e ele continua trabalhando nisso por horas.</p>
   </div>
   <div class="wide far left">
@@ -228,6 +228,30 @@
       <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/3d-dark-phone.webp"><img src="../pictures/3d-dark-1200.webp" srcset="../pictures/3d-dark-1200.webp 1200w, ../pictures/3d-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="O editor 3D do Alcor: um robô âmbar com um sorriso luminoso acena ao lado de um cacto em um vaso. Embaixo está a lista das suas partes. No chat ao lado, o Alcor diz o que construiu."></picture>
     </figure>
   </div>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/photo-light-phone.webp"><img src="../pictures/photo-light-1200.webp" srcset="../pictures/photo-light-1200.webp 1200w, ../pictures/photo-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="O editor de fotos do Alcor: um pôster com aurora boreal sobre um lago, montanhas com neve, uma cabana com a janela acesa e o título North. Ao lado estão as camadas. No chat, o Alcor diz o que fez."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/photo-dark-phone.webp"><img src="../pictures/photo-dark-1200.webp" srcset="../pictures/photo-dark-1200.webp 1200w, ../pictures/photo-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="O editor de fotos do Alcor: um pôster com aurora boreal sobre um lago, montanhas com neve, uma cabana com a janela acesa e o título North. Ao lado estão as camadas. No chat, o Alcor diz o que fez."></picture>
+    </figure>
+    <div>
+      <h3>Fotos e desenhos</h3>
+      <p>Camadas, pincéis, seleções, máscaras e filtros, como você conhece dos grandes programas de fotos. Faça à mão, também com uma mesa digitalizadora, ou diga o que deve mudar. Desenhe animações 2D quadro a quadro ou faça uma camada se mover, e salve como GIF ou coloque em um vídeo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wide" id="orbit">
+  <div class="beside">
+    <div>
+      <h2>O Orbit faz no seu PC, ou mostra como se faz</h2>
+      <p>Aperte três teclas e diga do que precisa. O Orbit clica e digita nos seus apps com um cursor próprio, enquanto você faz outra coisa. Ou põe um anel em volta do que apertar, e você mesmo faz.</p>
+      <p>Ele pergunta antes de enviar, comprar ou excluir algo, e para quando você aperta Esc duas vezes. Esta parte é nova e quase não foi testada, então fica desligada até você ligar. Aí fique de olho, porque ele pode errar.</p>
+    </div>
+    <figure class="bars">
+      <img class="in-light" src="../pictures/orbit-light.webp" width="520" height="411" loading="lazy" alt="A barra do Orbit, três vezes. Alguém escreve: Envie para a Anna a receita do pão de centeio. Depois ele escreve a mensagem. Depois pergunta: Apertar Enviar no Mail?">
+      <img class="in-dark" src="../pictures/orbit-dark.webp" width="520" height="411" loading="lazy" alt="A barra do Orbit, três vezes. Alguém escreve: Envie para a Anna a receita do pão de centeio. Depois ele escreve a mensagem. Depois pergunta: Apertar Enviar no Mail?">
+    </figure>
+  </div>
 </section>
 
 <section class="wide" id="stays">
@@ -247,7 +271,7 @@
       <dl>
         <div><dt>Quando ele pesquisa na web</dt><dd><b>Suas palavras de busca</b><span>vão para o DuckDuckGo, a Wikipédia ou uma biblioteca de artigos. Ele abre as páginas como um navegador faz.</span></dd></div>
         <div><dt>Quando você busca IAs, habilidades ou conectores</dt><dd><b>Suas palavras de busca</b><span>vão para o Ollama e o Hugging Face, ou para skills.sh, SkillMD e a lista oficial de conectores. Você pode desativar essas buscas.</span></dd></div>
-        <div><dt>Quando você conecta uma IA na nuvem</dt><dd><b>O que você escreve para ela</b><span>vai para o provedor dela. Sua chave fica guardada no seu PC, criptografada.</span></dd></div>
+        <div><dt>Quando você conecta uma IA na nuvem</dt><dd><b>O que você escreve para ela</b><span>vai para o provedor dela, junto com imagens das janelas que o Orbit usa, se você ligou isso. Sua chave fica guardada criptografada no seu PC.</span></dd></div>
         <div><dt>Quando uma habilidade precisa de um site</dt><dd><b>O que ela pergunta lá</b><span>vai para esse site, como o Open-Meteo para a previsão do tempo. Um site novo sempre precisa do seu OK.</span></dd></div>
         <div><dt>Quando você adiciona um conector</dt><dd><b>O que o Alcor pede a ele</b><span>vai para o criador. Você vê antes do envio, até permitir de vez.</span></dd></div>
         <div><dt>Quando ele baixa algo ou procura uma versão nova</dt><dd><b>Nada sobre você.</b><span>As IAs vêm do Ollama e do Hugging Face, e as outras partes, de quem as faz. Ele procura atualizações neste site, e você pode desligar isso.</span></dd></div>
@@ -258,7 +282,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Baixar o Alcor 1.7.0</h2>
+    <h2>Baixar o Alcor 1.9.0</h2>
     <div class="choices">
       <div>
         <h3>Com as IAs pré-instaladas</h3>
@@ -311,7 +335,7 @@
           <summary>Confira se o seu download é o verdadeiro</summary>
           <p>Execute isto no PowerShell, na pasta dos seus downloads. O resultado tem que ser igual ao daqui.</p>
           <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>592c3afc1f039dc57ef57df6592f77a42ccf4a721822b31bd19f90cb83e8ae72</dd><dt>Alcor-setup.exe</dt><dd>b82595840a282aff7179a28e710371b3d81a870eb0bab5dd54fb57e654a9bd6c</dd><dt>Alcor-setup-with-memory.exe</dt><dd>0f55c2c0a561c78f2920494e7964923b9caa8a936726b34fe3a608e8a759c035</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>c369f091b895a49d69bb515cdf19ff8cdbab11e2d2c3a5e89c709e8f8c393b80</dd><dt>Alcor-setup.exe</dt><dd>b1fd07d4aa6ef31de8112b1e5334a64fd33c01f937fb85a9c5bf25f0db5279af</dd><dt>Alcor-setup-with-memory.exe</dt><dd>504addff0334e44157a6e8fe2ff679f714d4fe6bcd19678626fc347863cd6810</dd></dl>
         </details>
       </div>
     </div>
