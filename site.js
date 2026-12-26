@@ -1,4 +1,4 @@
-import { ALCOR, DIPPER, STARS } from './stars.js?2.3.0';
+import { ALCOR, DIPPER, STARS } from './stars.js?2.3.1';
 
 // ---- The sky -------------------------------------------------------------------
 // A long photo of the northern sky, as it is now for people in this time zone. The stars
