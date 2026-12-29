@@ -229,6 +229,8 @@ h3 + p { margin-top: 12px }
 .choices p { margin-top: 12px }
 .choices .size { margin-top: 22px; color: #b8c6ee; font-size: 1.0625rem }
 .choices .button { margin-top: 14px }
+#studio .size { margin-top: 18px; color: #b8c6ee }
+#studio .button { margin-top: 14px }
 .extra { margin-top: 22px }
 .extra p { margin-top: 8px; color: #b8c6ee; font-size: 1.0625rem }
 .extra .add, .extra .has { margin-top: 0 }

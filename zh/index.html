@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?3.6.0"></script>
-<link rel="stylesheet" href="../style.css?3.6.0">
-<script type="module" src="../site.js?3.6.0"></script>
+<script src="../theme.js?4.0.0"></script>
+<link rel="stylesheet" href="../style.css?4.0.0">
+<script type="module" src="../site.js?4.0.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">跳到正文</a>
@@ -241,7 +241,8 @@
   <div class="wide far">
     <div>
       <h3>游戏</h3>
-      <p>不用编程，就能做自己的 3D 或 2D 游戏。选一个现成的游戏来改，点一下就能放进角色、房子和敌人，并在那里直接玩。也可以说出想要什么，Alcor 会做出来并自己试玩。你自己的模型、图片和视频也能放进去。然后把它作为网页或 Windows 程序发给朋友。</p>
+      <p>制作自己的 3D 或 2D 游戏，会不会编程都可以。选一个现成的游戏来改，让 Alcor 为你生成整个世界，或者说出想要什么，Alcor 会做出来并自己试玩。角色、画面、效果、材质、着色器、任务、过场动画、音乐和声音都有专门的编辑器。免费素材库里有数千个模型和材质，并标明每一个的许可证。</p>
+      <p>完成的游戏可以是一个快速的 Windows 程序、一个网页，或一个用手机扫描的二维码。</p>
     </div>
     <figure class="window">
       <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/game-light-phone.webp"><img src="../pictures/game-light-1200.webp" srcset="../pictures/game-light-1200.webp 1200w, ../pictures/game-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的游戏编辑器：一座绿色小岛上有骑士、村庄、水井和发光的传送门。下面是可以添加的树、花和其他东西。"></picture>
@@ -271,6 +272,7 @@
       <h3>留在电脑上</h3>
       <ul>
         <li>你的对话、笔记和文件</li>
+        <li>你制作的游戏、视频、图片和模型</li>
         <li>AI 本身，所以没有网络也能回答</li>
         <li>它对自己做过的所有改动</li>
       </ul>
@@ -282,6 +284,8 @@
         <div><dt>当它搜索网页时</dt><dd><b>你的搜索词</b><span>会发送到 DuckDuckGo、维基百科或论文库。它像浏览器一样打开网页。</span></dd></div>
         <div><dt>当你搜索 AI、技能或连接器时</dt><dd><b>你的搜索词</b><span>会发送到 Ollama 和 Hugging Face，或者 skills.sh、SkillMD 和官方连接器列表。你可以关闭这些搜索。</span></dd></div>
         <div><dt>当你连接云端 AI 时</dt><dd><b>你写给它的内容</b><span>会发给它的提供商。如果你开启了 Orbit，它所用窗口的画面也会一起发送。你的密钥加密保存在你的电脑上。</span></dd></div>
+        <div><dt>当你打开游戏的免费素材库时</dt><dd><b>你的搜索词</b><span>会发送给 ambientCG 和 Openverse。模型来自 Poly Haven。</span></dd></div>
+        <div><dt>当你连接 Claude 等 AI 应用时</dt><dd><b>它在编辑器中查看的内容</b><span>会发送给它的提供商。这需要你自己在设置中开启，也可以再关闭。</span></dd></div>
         <div><dt>当某项技能需要网站时</dt><dd><b>它在那里查询的内容</b><span>会发送到那个网站，例如查天气用的 Open-Meteo。新网站总要先经你同意。</span></dd></div>
         <div><dt>当你添加连接器时</dt><dd><b>Alcor 向它提出的请求</b><span>会发送给它的制作者。发送前你都能看到，直到你选择始终允许。</span></dd></div>
         <div><dt>当它下载或检查新版本时</dt><dd><b>没有任何关于你的信息。</b><span>AI 来自 Ollama 和 Hugging Face，其他组件来自各自的制作者。它会向本网站查询更新，你可以关闭这一功能。</span></dd></div>
@@ -292,7 +296,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>下载 Alcor 3.6.0</h2>
+    <h2>下载 Alcor 4.0.0</h2>
     <div class="choices">
       <div>
         <h3>带预装 AI</h3>
@@ -301,7 +305,7 @@
           <p class="has"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.7 3.7 7.3-8"/></svg>已包含记忆 AI</p>
           <p>一个小型 AI，即使你换了说法，也能找到对应的记忆。</p>
         </div>
-        <p class="size">114 MB，之后再下载 7 到 35 GB</p>
+        <p class="size">117 MB，之后再下载 7 到 35 GB</p>
         <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="下载带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载带 AI 的版本</a>
       </div>
       <div>
@@ -312,9 +316,18 @@
           <noscript><p><a href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe">下载带记忆 AI 的版本</a></p></noscript>
           <p>你在应用里选任何 AI 时，它都会一起下载。如果你只用云端 AI 或自己的 Ollama，就在这里添加它。</p>
         </div>
-        <p class="size"><span class="alone">114 MB</span><span class="along">114 MB，之后再下载 0.7 GB</span></p>
+        <p class="size"><span class="alone">117 MB</span><span class="along">117 MB，之后再下载 0.7 GB</span></p>
         <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="下载不带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载不带 AI 的版本</a>
         <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="下载不带预装 AI、但带记忆 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载带记忆 AI 的版本</a>
+      </div>
+    </div>
+
+    <div class="apart" id="studio">
+      <h3>Alcor Studio，只有编辑器</h3>
+      <div>
+        <p>适合已经有 AI 的人。它包含游戏、照片、视频、3D 和音乐编辑器，不含内置 AI。一键连接 Claude、Codex、Cursor 或其他 AI，它就会在编辑器里和你一起工作，无需 API 密钥。以后想要 Alcor 的其他功能，可以在设置中开启。</p>
+        <p class="size">117 MB</p>
+        <a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载 Alcor Studio</a>
       </div>
     </div>
 
@@ -344,8 +357,8 @@
         <details class="sure">
           <summary>核对你下载的是否为原版文件</summary>
           <p>在 PowerShell 中，进入下载文件所在的文件夹，运行这条命令。结果必须与这里的一致。</p>
-          <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>7e0c650a7099641e0b00604601a85cd12185f8b93b59034be3ab3f907d602ec8</dd><dt>Alcor-setup.exe</dt><dd>a9a76603337b62810faac0f50d3d8c8062c0bf911e2a774ea7e4e6840f30043c</dd><dt>Alcor-setup-with-memory.exe</dt><dd>2b6132f5203d1b10b2f38a131414a4c328f1beb03cacf8119e8746b9f3867aae</dd></dl>
+          <pre><code>Get-FileHash Alcor*setup*.exe</code></pre>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>31c6aea43ab39411a27c77147d52d0c77f7aafde719ef0f30d954fcb80cf64cd</dd><dt>Alcor-setup.exe</dt><dd>fe04be31124612ce84ad0f7c7598984a4360db5f4f87a0940dd09773c5c98734</dd><dt>Alcor-setup-with-memory.exe</dt><dd>5cd0b542d9d160dafc634623afbf6ec4c15837686264db93065586638959ff44</dd><dt>Alcor-Studio-setup.exe</dt><dd>04d86cde75821ea0b21946d11b335030fb5c5965f87195f50ad269a98f065520</dd></dl>
         </details>
       </div>
     </div>
@@ -355,6 +368,7 @@
       <div class="questions">
         <details><summary>要花多少钱？</summary><p>不花钱。没有账号，没有订阅，也没有广告。只有当你连接云端 AI 时，才按其提供商的价格收费。那时 Alcor 会显示你的用量。</p></details>
         <details><summary>它和大型 AI 一样聪明吗？</summary><p>不。能装进一台电脑的 AI，懂的比数据中心里的少，犯的错也更多。重要的内容请自己核实。遇到难题，你可以用自己的密钥连接一个大型 AI。</p></details>
+        <details><summary>可以使用我已有的 AI 吗？</summary><p>可以，在编辑器中使用。Alcor 可一键连接 Claude、Codex、Cursor 等，它们能在那里制作游戏、剪辑视频和修改照片。<a href="#studio">Alcor Studio</a> 是只含编辑器的下载版本，正是为此准备的。</p></details>
         <details><summary>它支持哪些语言？</summary><p>应用有英语、西班牙语、法语、德语、葡萄牙语和简体中文。它默认使用 Windows 的语言，你也可以在设置中选择其他语言。你用什么语言写，AI 就用什么语言回答。</p></details>
         <details><summary>我可以给它添加更多功能吗？</summary><p>可以。让它编写新技能，它就会写。也可以直接在应用里搜索公开的技能：添加之前，你能看到是谁制作的、其中的每个文件，以及可疑之处。连接器让它与其他应用和网站相连，例如你的日历。</p></details>
         <details><summary>我能把 ChatGPT 或 Claude 的对话带过来吗？</summary><p>可以。在那边申请你的数据，然后在设置里选择收到的文件。它只在你的电脑上读取。备份全部内容也只是一个文件，可以存到别的硬盘或搬到新电脑。</p></details>
@@ -369,7 +383,7 @@
 
     <footer>
       <p>© 2026 AIcoria <a href="https://github.com/AIcoria/alcor-app/releases">所有版本</a> <a href="../fonts/LICENSES.txt">字体许可证</a></p>
-      <p>图片展示的是真实的应用，界面为英文，对话是虚构的。Alcor 不隶属于 Apple、Microsoft、Meta、小米、Prism ML、阿里巴巴、Anthropic、OpenAI、Google 或 Ollama。这些名称归各自所有者所有。恒星数据来自《亮星星表》(Bright Star Catalogue)。</p>
+      <p>图片展示的是真实的应用，界面为英文，对话是虚构的。Alcor 不隶属于 Apple、Microsoft、Meta、小米、Prism ML、阿里巴巴、Anthropic、OpenAI、Google、Cursor、Ollama、Poly Haven、ambientCG 或 Openverse。这些名称归各自所有者所有。恒星数据来自《亮星星表》(Bright Star Catalogue)。</p>
     </footer>
   </div>
 </section>

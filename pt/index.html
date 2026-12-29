@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?3.6.0"></script>
-<link rel="stylesheet" href="../style.css?3.6.0">
-<script type="module" src="../site.js?3.6.0"></script>
+<script src="../theme.js?4.0.0"></script>
+<link rel="stylesheet" href="../style.css?4.0.0">
+<script type="module" src="../site.js?4.0.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Ir para o conteúdo</a>
@@ -241,7 +241,8 @@
   <div class="wide far">
     <div>
       <h3>Jogos</h3>
-      <p>Crie seus próprios jogos em 3D ou 2D, sem programar. Escolha um jogo pronto e mude-o, coloque personagens, casas e inimigos com um clique e jogue ali mesmo. Ou diga como ele deve ser, e o Alcor o constrói e testa. Seus próprios modelos, imagens e vídeos também entram. Depois envie aos amigos como página da web ou como programa para Windows.</p>
+      <p>Crie seus próprios jogos em 3D ou 2D, programando ou não. Escolha um jogo pronto e mude-o, deixe um mundo inteiro ser construído para você, ou diga como ele deve ser, e o Alcor o constrói e testa. Há criadores de personagens, telas, efeitos, materiais e shaders, de missões e cenas, e de música e sons. Uma biblioteca gratuita tem milhares de modelos e materiais, e mostra a licença de cada um.</p>
+      <p>Um jogo pronto é um único programa rápido para Windows, uma página da web ou um código que seu celular lê.</p>
     </div>
     <figure class="window">
       <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/game-light-phone.webp"><img src="../pictures/game-light-1200.webp" srcset="../pictures/game-light-1200.webp 1200w, ../pictures/game-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="O editor de jogos do Alcor: um cavaleiro em uma ilha verde com uma vila, um poço e um portal brilhante. Embaixo há árvores, flores e outras coisas para adicionar."></picture>
@@ -271,6 +272,7 @@
       <h3>Fica</h3>
       <ul>
         <li>Seus chats, notas e arquivos</li>
+        <li>Os jogos, vídeos, imagens e modelos que você faz</li>
         <li>A própria IA, por isso ela também responde sem internet</li>
         <li>Tudo o que ela mudou em si mesma</li>
       </ul>
@@ -282,6 +284,8 @@
         <div><dt>Quando ele pesquisa na web</dt><dd><b>Suas palavras de busca</b><span>vão para o DuckDuckGo, a Wikipédia ou uma biblioteca de artigos. Ele abre as páginas como um navegador faz.</span></dd></div>
         <div><dt>Quando você busca IAs, habilidades ou conectores</dt><dd><b>Suas palavras de busca</b><span>vão para o Ollama e o Hugging Face, ou para skills.sh, SkillMD e a lista oficial de conectores. Você pode desativar essas buscas.</span></dd></div>
         <div><dt>Quando você conecta uma IA na nuvem</dt><dd><b>O que você escreve para ela</b><span>vai para o provedor dela, junto com imagens das janelas que o Orbit usa, se você ligou isso. Sua chave fica guardada criptografada no seu PC.</span></dd></div>
+        <div><dt>Quando você abre a biblioteca gratuita para jogos</dt><dd><b>Suas palavras de busca</b><span>vão para o ambientCG e o Openverse. Os modelos vêm do Poly Haven.</span></dd></div>
+        <div><dt>Quando você conecta um app de IA, como o Claude</dt><dd><b>O que ele olha nos editores</b><span>vai para o provedor dele. Você mesmo ativa isso nas Configurações, e pode desativar de novo.</span></dd></div>
         <div><dt>Quando uma habilidade precisa de um site</dt><dd><b>O que ela pergunta lá</b><span>vai para esse site, como o Open-Meteo para a previsão do tempo. Um site novo sempre precisa do seu OK.</span></dd></div>
         <div><dt>Quando você adiciona um conector</dt><dd><b>O que o Alcor pede a ele</b><span>vai para o criador. Você vê antes do envio, até permitir de vez.</span></dd></div>
         <div><dt>Quando ele baixa algo ou procura uma versão nova</dt><dd><b>Nada sobre você.</b><span>As IAs vêm do Ollama e do Hugging Face, e as outras partes, de quem as faz. Ele procura atualizações neste site, e você pode desligar isso.</span></dd></div>
@@ -292,7 +296,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Baixar o Alcor 3.6.0</h2>
+    <h2>Baixar o Alcor 4.0.0</h2>
     <div class="choices">
       <div>
         <h3>Com as IAs pré-instaladas</h3>
@@ -301,7 +305,7 @@
           <p class="has"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.7 3.7 7.3-8"/></svg>A IA de memória está incluída</p>
           <p>Uma pequena IA que encontra as memórias certas, mesmo quando você usa outras palavras.</p>
         </div>
-        <p class="size">114 MB, depois mais 7 a 35 GB</p>
+        <p class="size">117 MB, depois mais 7 a 35 GB</p>
         <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="Baixar o Alcor com as IAs pré-instaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Baixar com as IAs</a>
       </div>
       <div>
@@ -312,9 +316,18 @@
           <noscript><p><a href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe">Baixar com a IA de memória</a></p></noscript>
           <p>Ela vem junto com qualquer IA que você escolher no app. Adicione aqui se você só usa uma IA na nuvem, ou o seu próprio Ollama.</p>
         </div>
-        <p class="size"><span class="alone">114 MB</span><span class="along">114 MB, depois mais 0,7 GB</span></p>
+        <p class="size"><span class="alone">117 MB</span><span class="along">117 MB, depois mais 0,7 GB</span></p>
         <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="Baixar o Alcor sem as IAs pré-instaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Baixar sem as IAs</a>
         <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="Baixar o Alcor sem as IAs pré-instaladas, mas com a IA de memória"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Baixar com a IA de memória</a>
+      </div>
+    </div>
+
+    <div class="apart" id="studio">
+      <h3>Alcor Studio, só os editores</h3>
+      <div>
+        <p>Para quem já tem uma IA. Ele tem os editores de jogos, fotos, vídeo, 3D e música, e nenhuma IA própria. Conecte Claude, Codex, Cursor ou outra com um clique, e ela trabalha com você nos editores. Você não precisa de chave de API. Se depois quiser o resto do Alcor, ative-o nas Configurações.</p>
+        <p class="size">117 MB</p>
+        <a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Baixar o Alcor Studio</a>
       </div>
     </div>
 
@@ -344,8 +357,8 @@
         <details class="sure">
           <summary>Confira se o seu download é o verdadeiro</summary>
           <p>Execute isto no PowerShell, na pasta dos seus downloads. O resultado tem que ser igual ao daqui.</p>
-          <pre><code>Get-FileHash Alcor-setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>7e0c650a7099641e0b00604601a85cd12185f8b93b59034be3ab3f907d602ec8</dd><dt>Alcor-setup.exe</dt><dd>a9a76603337b62810faac0f50d3d8c8062c0bf911e2a774ea7e4e6840f30043c</dd><dt>Alcor-setup-with-memory.exe</dt><dd>2b6132f5203d1b10b2f38a131414a4c328f1beb03cacf8119e8746b9f3867aae</dd></dl>
+          <pre><code>Get-FileHash Alcor*setup*.exe</code></pre>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>31c6aea43ab39411a27c77147d52d0c77f7aafde719ef0f30d954fcb80cf64cd</dd><dt>Alcor-setup.exe</dt><dd>fe04be31124612ce84ad0f7c7598984a4360db5f4f87a0940dd09773c5c98734</dd><dt>Alcor-setup-with-memory.exe</dt><dd>5cd0b542d9d160dafc634623afbf6ec4c15837686264db93065586638959ff44</dd><dt>Alcor-Studio-setup.exe</dt><dd>04d86cde75821ea0b21946d11b335030fb5c5965f87195f50ad269a98f065520</dd></dl>
         </details>
       </div>
     </div>
@@ -355,6 +368,7 @@
       <div class="questions">
         <details><summary>Quanto custa?</summary><p>Nada. Não há conta, assinatura nem publicidade. Só uma IA na nuvem custa o que o provedor cobrar, se você conectar uma. Nesse caso, o Alcor mostra quanto você usa.</p></details>
         <details><summary>Ele é tão inteligente quanto as grandes IAs?</summary><p>Não. Uma IA que cabe em um PC sabe menos do que as de um data center e comete mais erros. Confira o que importa. Para perguntas difíceis, você pode conectar uma grande com a sua própria chave.</p></details>
+        <details><summary>Posso usar a IA que já tenho?</summary><p>Sim, nos editores. O Alcor conecta Claude, Codex, Cursor e outras com um clique, e ali elas criam jogos, cortam vídeos e mudam fotos. O <a href="#studio">Alcor Studio</a> é um download só com os editores, exatamente para isso.</p></details>
         <details><summary>Quais idiomas ele fala?</summary><p>O app está em inglês, espanhol, francês, alemão, português e chinês simplificado. Ele usa o idioma do Windows, e você pode escolher outro nas Configurações. A IA responde no idioma em que você escreve.</p></details>
         <details><summary>Posso adicionar mais coisas?</summary><p>Sim. Peça uma habilidade nova, e ele a escreve. Ou busque as públicas no próprio app: antes de adicionar uma, você vê quem a fez, todos os arquivos dela e o que parece suspeito. Os conectores o ligam a outros apps e sites, como o seu calendário.</p></details>
         <details><summary>Posso trazer meus chats do ChatGPT ou do Claude?</summary><p>Sim. Peça seus dados lá e escolha nas Configurações o arquivo que receber. Ele é lido no seu PC. Um backup de tudo, para outra unidade ou um PC novo, também é um único arquivo.</p></details>
@@ -369,7 +383,7 @@
 
     <footer>
       <p>© 2026 AIcoria. <a href="https://github.com/AIcoria/alcor-app/releases">Todas as versões</a> <a href="../fonts/LICENSES.txt">Licenças das fontes</a></p>
-      <p>As imagens mostram o app de verdade, em inglês e com chats inventados. O Alcor não pertence à Apple, Microsoft, Meta, Xiaomi, Prism ML, Alibaba, Anthropic, OpenAI, Google nem Ollama. Os nomes pertencem a elas. As estrelas são do Bright Star Catalogue.</p>
+      <p>As imagens mostram o app de verdade, em inglês e com chats inventados. O Alcor não pertence à Apple, Microsoft, Meta, Xiaomi, Prism ML, Alibaba, Anthropic, OpenAI, Google, Cursor, Ollama, Poly Haven, ambientCG nem Openverse. Os nomes pertencem a elas. As estrelas são do Bright Star Catalogue.</p>
     </footer>
   </div>
 </section>
