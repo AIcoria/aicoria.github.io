@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="pictures/icon.png" type="image/png">
 <link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="theme.js?4.1.0"></script>
-<link rel="stylesheet" href="style.css?4.1.0">
-<script type="module" src="site.js?4.1.0"></script>
+<script src="theme.js?4.2.0"></script>
+<link rel="stylesheet" href="style.css?4.2.0">
+<script type="module" src="site.js?4.2.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Skip to the content</a>
@@ -242,7 +242,7 @@
     <div>
       <h3>Games</h3>
       <p>Make your own games in 3D or 2D, with or without programming. Pick a ready game and change it, let a whole world be built for you, or say what it should be, and Alcor builds it and tries it out. There are makers for characters, screens, effects, materials and shaders, for quests and cutscenes, and for music and sounds. A free library has thousands of models and materials, and shows the license of each.</p>
-      <p>A finished game is one fast program for Windows, a web page, or a code that your phone scans.</p>
+      <p>A finished game is one fast program for Windows, a web page, or a code that your phone scans. Friends can play it with you: you host it on your own PC, and they join with a short code.</p>
     </div>
     <figure class="window">
       <picture class="in-light"><source media="(max-width: 700px)" srcset="pictures/game-light-phone.webp"><img src="pictures/game-light-1200.webp" srcset="pictures/game-light-1200.webp 1200w, pictures/game-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="The game editor of Alcor: a knight on a green island with a village, a well and a glowing portal. Under it are trees, flowers and other things to add."></picture>
@@ -285,6 +285,7 @@
         <div><dt>When you search for AIs, skills or connectors</dt><dd><b>Your search words</b><span>go to Ollama and Hugging Face, or to skills.sh, SkillMD and the official list of connectors. You can switch these searches off.</span></dd></div>
         <div><dt>When you connect an AI in the cloud</dt><dd><b>What you write to it</b><span>goes to its provider, with pictures of the windows that Orbit uses, if you switched that on. Your key is stored encrypted on your PC.</span></dd></div>
         <div><dt>When you open the free library for games</dt><dd><b>Your search words</b><span>go to ambientCG and Openverse. Models come from Poly Haven.</span></dd></div>
+        <div><dt>When you play a game with friends over the internet</dt><dd><b>Your internet address</b><span>goes to the friends who join with your code. The public servers that help your two PCs find each other, with two of them from Google and Cloudflare, see it too, as every website does, but not the code, the game or what you write. In the same Wi-Fi nothing leaves your home.</span></dd></div>
         <div><dt>When you connect an AI app, such as Claude</dt><dd><b>What it looks at in the editors</b><span>goes to its provider. You switch this on yourself in Settings, and can switch it off again.</span></dd></div>
         <div><dt>When a skill needs a website</dt><dd><b>What it asks there</b><span>goes to that website, such as Open-Meteo for the weather. A new website always needs your OK.</span></dd></div>
         <div><dt>When you add a connector</dt><dd><b>What Alcor asks it for</b><span>goes to its maker. You see it before it is sent, until you allow it for good.</span></dd></div>
@@ -296,7 +297,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Download Alcor 4.1.0</h2>
+    <h2>Download Alcor 4.2.0</h2>
     <div class="choices">
       <div>
         <h3>With the preinstalled AIs</h3>
@@ -357,7 +358,7 @@
         <ul class="systems">
           <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-linux.deb"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Ubuntu and Debian</a><span>137 MB</span></li>
           <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-linux.tar.gz"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Other kinds of Linux</a><span>137 MB</span></li>
-          <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac.dmg"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Mac with an Apple chip</a><span>134 MB</span></li>
+          <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac.dmg"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Mac with an Apple chip</a><span>133 MB</span></li>
           <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac-intel.dmg"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Mac with an Intel chip</a><span>139 MB</span></li>
         </ul>
         <p class="small">For Linux you need a 64-bit processor from Intel or AMD. The file for other kinds of Linux is a folder: unpack it and start <strong>alcor</strong> in it. A Mac needs macOS 13 or newer. Something doesn't work? <a href="https://github.com/AIcoria/alcor-app/issues">Tell us on GitHub</a>.</p>
@@ -384,7 +385,7 @@
           <pre><code>Get-FileHash Alcor*</code></pre>
           <p>In the terminal on Linux or a Mac:</p>
           <pre><code>shasum -a 256 Alcor*</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>9666abfb6e9d146ac9e97221d4ec736ee93efaa6ff4cbf35aba7d405f599f4bc</dd><dt>Alcor-setup.exe</dt><dd>1c00f8a18f503b3189f70254116f1b564562f5f079ca43826c84e60448efd625</dd><dt>Alcor-setup-with-memory.exe</dt><dd>f8461775d6752a6e0c3e615920329458d2e2724eaf81e5a22ea1d6ed85b0dc3e</dd><dt>Alcor-Studio-setup.exe</dt><dd>816b74ba97beb190218c361a05349bbca902381ac6e7935ba11fb35756b93fee</dd><dt>Alcor-linux.deb</dt><dd>0187fb63fff2496fa48791614428fb51de3979de595cef66f53839b395f968f6</dd><dt>Alcor-linux.tar.gz</dt><dd>73778673c1dc2b3146585935bb4792c53d28ee4b2fba086018b407faa16368ff</dd><dt>Alcor-mac.dmg</dt><dd>9886811da5d31b94ee3ad246806602331abf0b2ed0d2410ca4a89d9012e7c853</dd><dt>Alcor-mac-intel.dmg</dt><dd>0576ccff739719ee3059f0e888a671fc787c8a2b64b66af93feec81c2b89601b</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>48356b3a5d505840289fbc64e4ec0cab4a7eae56ca959162c047d29b2b00950f</dd><dt>Alcor-setup.exe</dt><dd>9c1ce8160553d673962c2b7d0c0a013f0d46ca47de8aa7a8b5e371e8054e0bf2</dd><dt>Alcor-setup-with-memory.exe</dt><dd>3f67844022fd39fcd6f6ec2e714e761a9c49e719a74373ac4cc15a6c764b2afb</dd><dt>Alcor-Studio-setup.exe</dt><dd>97482633e18fd95187cb02aa7c5aba2a115ceefbb28de2db413b8d8b03e7fd1c</dd><dt>Alcor-linux.deb</dt><dd>b8d6f3b2e78e17f1e53f9f4c2b9697ec0840ef43d30d3908646b4bf4866d1a25</dd><dt>Alcor-linux.tar.gz</dt><dd>791593efa9d5abad8a693bab93c6685a0964a4e3c77427fe05c92c73cb89285b</dd><dt>Alcor-mac.dmg</dt><dd>9f53ff668eb0b31e2f852a44962843e250098266a9ec6f37944baccbcaf1b2ad</dd><dt>Alcor-mac-intel.dmg</dt><dd>119fd4cde6683b4d1b6b97c740e8da74d0778c4608d2db5281fd4b08a51cdaf4</dd></dl>
         </details>
       </div>
     </div>

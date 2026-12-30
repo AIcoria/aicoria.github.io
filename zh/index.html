@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?4.1.0"></script>
-<link rel="stylesheet" href="../style.css?4.1.0">
-<script type="module" src="../site.js?4.1.0"></script>
+<script src="../theme.js?4.2.0"></script>
+<link rel="stylesheet" href="../style.css?4.2.0">
+<script type="module" src="../site.js?4.2.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">跳到正文</a>
@@ -242,7 +242,7 @@
     <div>
       <h3>游戏</h3>
       <p>制作自己的 3D 或 2D 游戏，会不会编程都可以。选一个现成的游戏来改，让 Alcor 为你生成整个世界，或者说出想要什么，Alcor 会做出来并自己试玩。角色、画面、效果、材质、着色器、任务、过场动画、音乐和声音都有专门的编辑器。免费素材库里有数千个模型和材质，并标明每一个的许可证。</p>
-      <p>完成的游戏可以是一个快速的 Windows 程序、一个网页，或一个用手机扫描的二维码。</p>
+      <p>做好的游戏是一个快速的 Windows 程序、一个网页，或一个手机可扫的二维码。朋友可以和你一起玩：你在自己的电脑上开房，他们用一个简短的加入码加入。</p>
     </div>
     <figure class="window">
       <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/game-light-phone.webp"><img src="../pictures/game-light-1200.webp" srcset="../pictures/game-light-1200.webp 1200w, ../pictures/game-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的游戏编辑器：一座绿色小岛上有骑士、村庄、水井和发光的传送门。下面是可以添加的树、花和其他东西。"></picture>
@@ -285,6 +285,7 @@
         <div><dt>当你搜索 AI、技能或连接器时</dt><dd><b>你的搜索词</b><span>会发送到 Ollama 和 Hugging Face，或者 skills.sh、SkillMD 和官方连接器列表。你可以关闭这些搜索。</span></dd></div>
         <div><dt>当你连接云端 AI 时</dt><dd><b>你写给它的内容</b><span>会发给它的提供商。如果你开启了 Orbit，它所用窗口的画面也会一起发送。你的密钥加密保存在你的电脑上。</span></dd></div>
         <div><dt>当你打开游戏的免费素材库时</dt><dd><b>你的搜索词</b><span>会发送给 ambientCG 和 Openverse。模型来自 Poly Haven。</span></dd></div>
+        <div><dt>当你通过互联网和朋友一起玩游戏时</dt><dd><b>你的网络地址</b><span>会发送给用你的加入码加入的朋友。帮助你们两台电脑找到对方的公共服务器（其中两个来自 Google 和 Cloudflare）也会看到它，就像任何网站一样，但看不到加入码、游戏或你写的内容。在同一 Wi-Fi 中，没有任何东西离开你家。</span></dd></div>
         <div><dt>当你连接 Claude 等 AI 应用时</dt><dd><b>它在编辑器中查看的内容</b><span>会发送给它的提供商。这需要你自己在设置中开启，也可以再关闭。</span></dd></div>
         <div><dt>当某项技能需要网站时</dt><dd><b>它在那里查询的内容</b><span>会发送到那个网站，例如查天气用的 Open-Meteo。新网站总要先经你同意。</span></dd></div>
         <div><dt>当你添加连接器时</dt><dd><b>Alcor 向它提出的请求</b><span>会发送给它的制作者。发送前你都能看到，直到你选择始终允许。</span></dd></div>
@@ -296,7 +297,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>下载 Alcor 4.1.0</h2>
+    <h2>下载 Alcor 4.2.0</h2>
     <div class="choices">
       <div>
         <h3>带预装 AI</h3>
@@ -357,7 +358,7 @@
         <ul class="systems">
           <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-linux.deb"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Ubuntu 和 Debian</a><span>137 MB</span></li>
           <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-linux.tar.gz"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>其他 Linux 系统</a><span>137 MB</span></li>
-          <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac.dmg"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>搭载 Apple 芯片的 Mac</a><span>134 MB</span></li>
+          <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac.dmg"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>搭载 Apple 芯片的 Mac</a><span>133 MB</span></li>
           <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac-intel.dmg"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>搭载 Intel 芯片的 Mac</a><span>139 MB</span></li>
         </ul>
         <p class="small">Linux 需要 Intel 或 AMD 的 64 位处理器。“其他 Linux 系统”的文件是一个文件夹：解压后启动其中的 <strong>alcor</strong>。Mac 需要 macOS 13 或更高版本。遇到问题？<a href="https://github.com/AIcoria/alcor-app/issues">请在 GitHub 上告诉我们</a>。</p>
@@ -384,7 +385,7 @@
           <pre><code>Get-FileHash Alcor*</code></pre>
           <p>在 Linux 或 Mac 的终端中：</p>
           <pre><code>shasum -a 256 Alcor*</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>9666abfb6e9d146ac9e97221d4ec736ee93efaa6ff4cbf35aba7d405f599f4bc</dd><dt>Alcor-setup.exe</dt><dd>1c00f8a18f503b3189f70254116f1b564562f5f079ca43826c84e60448efd625</dd><dt>Alcor-setup-with-memory.exe</dt><dd>f8461775d6752a6e0c3e615920329458d2e2724eaf81e5a22ea1d6ed85b0dc3e</dd><dt>Alcor-Studio-setup.exe</dt><dd>816b74ba97beb190218c361a05349bbca902381ac6e7935ba11fb35756b93fee</dd><dt>Alcor-linux.deb</dt><dd>0187fb63fff2496fa48791614428fb51de3979de595cef66f53839b395f968f6</dd><dt>Alcor-linux.tar.gz</dt><dd>73778673c1dc2b3146585935bb4792c53d28ee4b2fba086018b407faa16368ff</dd><dt>Alcor-mac.dmg</dt><dd>9886811da5d31b94ee3ad246806602331abf0b2ed0d2410ca4a89d9012e7c853</dd><dt>Alcor-mac-intel.dmg</dt><dd>0576ccff739719ee3059f0e888a671fc787c8a2b64b66af93feec81c2b89601b</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>48356b3a5d505840289fbc64e4ec0cab4a7eae56ca959162c047d29b2b00950f</dd><dt>Alcor-setup.exe</dt><dd>9c1ce8160553d673962c2b7d0c0a013f0d46ca47de8aa7a8b5e371e8054e0bf2</dd><dt>Alcor-setup-with-memory.exe</dt><dd>3f67844022fd39fcd6f6ec2e714e761a9c49e719a74373ac4cc15a6c764b2afb</dd><dt>Alcor-Studio-setup.exe</dt><dd>97482633e18fd95187cb02aa7c5aba2a115ceefbb28de2db413b8d8b03e7fd1c</dd><dt>Alcor-linux.deb</dt><dd>b8d6f3b2e78e17f1e53f9f4c2b9697ec0840ef43d30d3908646b4bf4866d1a25</dd><dt>Alcor-linux.tar.gz</dt><dd>791593efa9d5abad8a693bab93c6685a0964a4e3c77427fe05c92c73cb89285b</dd><dt>Alcor-mac.dmg</dt><dd>9f53ff668eb0b31e2f852a44962843e250098266a9ec6f37944baccbcaf1b2ad</dd><dt>Alcor-mac-intel.dmg</dt><dd>119fd4cde6683b4d1b6b97c740e8da74d0778c4608d2db5281fd4b08a51cdaf4</dd></dl>
         </details>
       </div>
     </div>
