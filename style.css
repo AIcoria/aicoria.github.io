@@ -231,6 +231,14 @@ h3 + p { margin-top: 12px }
 .choices .button { margin-top: 14px }
 #studio .size { margin-top: 18px; color: #b8c6ee }
 #studio .button { margin-top: 14px }
+.systems { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px 16px; margin: 22px 0 18px; padding: 0; list-style: none }
+.systems .button { display: block; padding-inline: 14px; white-space: normal }
+.systems span { display: block; margin-top: 7px; color: #b8c6ee; font-size: 1rem; text-align: center }
+.warns { margin: 20px 0 }
+.warns > div { padding: 13px 0; border-top: 1px solid rgb(190 206 255 / .2) }
+.warns > div:last-child { border-bottom: 1px solid rgb(190 206 255 / .2) }
+.warns dt { font-weight: 650 }
+.warns dd { margin: 3px 0 0; max-width: 74ch; color: #cdd8f8 }
 .extra { margin-top: 22px }
 .extra p { margin-top: 8px; color: #b8c6ee; font-size: 1.0625rem }
 .extra .add, .extra .has { margin-top: 0 }

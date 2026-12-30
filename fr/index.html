@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?4.0.0"></script>
-<link rel="stylesheet" href="../style.css?4.0.0">
-<script type="module" src="../site.js?4.0.0"></script>
+<script src="../theme.js?4.1.0"></script>
+<link rel="stylesheet" href="../style.css?4.1.0">
+<script type="module" src="../site.js?4.1.0"></script>
 </head>
 <body>
 <a class="skip" href="#itself">Aller au contenu</a>
@@ -69,7 +69,7 @@
         <button class="add" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="alone" d="M10 4.5v11M4.5 10h11"/><path class="along" d="m4.5 10.5 3.700 3.700 7.300-8"/></svg><span class="alone">Ajouter l'IA de mémoire</span><span class="along">IA de mémoire ajoutée</span></button>
       </div>
     </div>
-    <p class="small">Gratuit, pour Windows 11. <a href="#download">Quelle version choisir ?</a></p>
+    <p class="small">Gratuit, pour Windows 11, et en bêta pour <a href="#others">Linux et Mac</a>. <a href="#download">Quelle version choisir ?</a></p>
   </div>
   <div class="wide above">
     <fieldset class="tabs" id="looks"><legend class="unseen">L'apparence de l'application</legend>
@@ -296,7 +296,7 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Télécharger Alcor 4.0.0</h2>
+    <h2>Télécharger Alcor 4.1.0</h2>
     <div class="choices">
       <div>
         <h3>Avec les IA préinstallées</h3>
@@ -350,15 +350,41 @@
       </div>
     </div>
 
-    <div class="apart">
-      <h3>Windows vous avertira</h3>
+    <div class="apart" id="others">
+      <h3>Linux et Mac, en bêta</h3>
       <div>
-        <p>Alcor n'est pas signé avec un certificat payant : Windows dit donc qu'il a protégé votre PC. Si vous faites confiance à Alcor, choisissez <strong>Informations complémentaires</strong>, puis <strong>Exécuter quand même</strong>. Là où Smart App Control (contrôle intelligent des applications) est activé, Windows le bloque, et aucune exception n'est possible pour une seule application.</p>
+        <p>Ce sont les premières versions pour d'autres systèmes. Elles ont tous les éditeurs d'Alcor Studio. Dans les Réglages, vous pouvez aussi activer le chat, avec votre propre Ollama ou une IA dans le cloud. Ce qui ne marche pour l'instant que sous Windows, comme les IA préinstallées, est indiqué dans l'app.</p>
+        <ul class="systems">
+          <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-linux.deb"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Ubuntu et Debian</a><span>137 Mo</span></li>
+          <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-linux.tar.gz"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Autres Linux</a><span>137 Mo</span></li>
+          <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac.dmg"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Mac avec puce Apple</a><span>134 Mo</span></li>
+          <li><a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-mac-intel.dmg"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Mac avec puce Intel</a><span>139 Mo</span></li>
+        </ul>
+        <p class="small">Pour Linux, il faut un processeur 64 bits d'Intel ou d'AMD. Le fichier pour les autres Linux est un dossier : décompressez-le et lancez <strong>alcor</strong> dedans. Un Mac doit avoir macOS 13 ou plus récent. Quelque chose ne marche pas ? <a href="https://github.com/AIcoria/alcor-app/issues">Dites-le-nous sur GitHub</a>.</p>
+      </div>
+    </div>
+
+    <div class="apart" id="warnings">
+      <h3>Les avertissements possibles</h3>
+      <div>
+        <p>Un certificat indique à l'ordinateur qui a fait un programme. Il coûte de l'argent chaque année. Alcor est gratuit et n'en a pas, alors vous pouvez voir des avertissements, quel que soit le contenu.</p>
+        <dl class="warns">
+          <div><dt>« Windows a protégé votre ordinateur »</dt><dd>Windows affiche ceci pour les programmes sans certificat. Choisissez <strong>Informations complémentaires</strong>, puis <strong>Exécuter quand même</strong>.</dd></div>
+          <div><dt>« N'est pas fréquemment téléchargé »</dt><dd>Des navigateurs comme Edge et Chrome le disent des fichiers récents que peu de gens ont. Choisissez de conserver le fichier.</dd></div>
+          <div><dt>Smart App Control le bloque</dt><dd>Cette partie de Windows 11 ne laisse s'ouvrir que des programmes signés ou bien connus, et ne peut pas faire d'exception pour une seule app. Alcor ne s'ouvre pas tant qu'elle est activée.</dd></div>
+          <div><dt>Un antivirus trouve quelque chose</dt><dd>Alcor peut exécuter du code, utiliser la souris si vous le permettez et modifier son propre code. Les antivirus regardent cela de près et prennent parfois un nouveau programme pour quelque chose de dangereux. Vérifiez que votre fichier est le vrai, et laissez votre antivirus activé.</dd></div>
+          <div><dt>Le pare-feu demande pour Alcor</dt><dd>Seulement quand vous jouez à un jeu sur un téléphone ou un autre PC, parce qu'il reçoit le jeu du vôtre. Autorisez-le pour les réseaux privés.</dd></div>
+          <div><dt>Vos propres jeux</dt><dd>Un jeu que vous enregistrez comme programme pour Windows n'a pas de certificat non plus, alors vos amis voient le même avertissement. Enregistré comme page web, il s'ouvre sans.</dd></div>
+          <div><dt>« Apple n'a pas pu vérifier Alcor »</dt><dd>Sur un Mac, ouvrez Réglages Système, puis Confidentialité et sécurité, et cliquez sur <strong>Ouvrir quand même</strong> plus bas.</dd></div>
+        </dl>
+        <p>Le vrai Alcor vient uniquement de ce site et de sa page sur GitHub.</p>
         <details class="sure">
           <summary>Vérifiez que votre téléchargement est authentique</summary>
-          <p>Exécutez ceci dans PowerShell, dans le dossier de vos téléchargements. Le résultat doit être le même qu'ici.</p>
-          <pre><code>Get-FileHash Alcor*setup*.exe</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>31c6aea43ab39411a27c77147d52d0c77f7aafde719ef0f30d954fcb80cf64cd</dd><dt>Alcor-setup.exe</dt><dd>fe04be31124612ce84ad0f7c7598984a4360db5f4f87a0940dd09773c5c98734</dd><dt>Alcor-setup-with-memory.exe</dt><dd>5cd0b542d9d160dafc634623afbf6ec4c15837686264db93065586638959ff44</dd><dt>Alcor-Studio-setup.exe</dt><dd>04d86cde75821ea0b21946d11b335030fb5c5965f87195f50ad269a98f065520</dd></dl>
+          <p>Exécutez ceci dans le dossier de vos téléchargements. Le résultat doit être le même qu'ici. Dans PowerShell sous Windows :</p>
+          <pre><code>Get-FileHash Alcor*</code></pre>
+          <p>Dans le terminal sous Linux ou sur un Mac :</p>
+          <pre><code>shasum -a 256 Alcor*</code></pre>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>9666abfb6e9d146ac9e97221d4ec736ee93efaa6ff4cbf35aba7d405f599f4bc</dd><dt>Alcor-setup.exe</dt><dd>1c00f8a18f503b3189f70254116f1b564562f5f079ca43826c84e60448efd625</dd><dt>Alcor-setup-with-memory.exe</dt><dd>f8461775d6752a6e0c3e615920329458d2e2724eaf81e5a22ea1d6ed85b0dc3e</dd><dt>Alcor-Studio-setup.exe</dt><dd>816b74ba97beb190218c361a05349bbca902381ac6e7935ba11fb35756b93fee</dd><dt>Alcor-linux.deb</dt><dd>0187fb63fff2496fa48791614428fb51de3979de595cef66f53839b395f968f6</dd><dt>Alcor-linux.tar.gz</dt><dd>73778673c1dc2b3146585935bb4792c53d28ee4b2fba086018b407faa16368ff</dd><dt>Alcor-mac.dmg</dt><dd>9886811da5d31b94ee3ad246806602331abf0b2ed0d2410ca4a89d9012e7c853</dd><dt>Alcor-mac-intel.dmg</dt><dd>0576ccff739719ee3059f0e888a671fc787c8a2b64b66af93feec81c2b89601b</dd></dl>
         </details>
       </div>
     </div>
@@ -369,15 +395,15 @@
         <details><summary>Combien ça coûte ?</summary><p>Rien. Pas de compte, pas d'abonnement, pas de publicité. Seule une IA dans le cloud coûte ce que demande son fournisseur, si vous en connectez une. Alcor vous montre alors combien vous en utilisez.</p></details>
         <details><summary>Est-il aussi intelligent que les grandes IA ?</summary><p>Non. Une IA qui tient sur un seul PC en sait moins que celles d'un centre de données, et fait plus d'erreurs. Vérifiez ce qui compte. Pour les questions difficiles, vous pouvez en connecter une grande avec votre propre clé.</p></details>
         <details><summary>Puis-je utiliser l'IA que j'ai déjà ?</summary><p>Oui, dans les éditeurs. Alcor relie Claude, Codex, Cursor et d'autres en un clic, et elles y créent des jeux, montent des vidéos et modifient des photos. <a href="#studio">Alcor Studio</a> est un téléchargement avec seulement les éditeurs, exactement pour cela.</p></details>
-        <details><summary>Quelles langues parle-t-il ?</summary><p>L'application existe en anglais, en espagnol, en français, en allemand, en portugais et en chinois simplifié. Elle prend la langue de Windows, et vous pouvez en choisir une autre dans les Réglages. L'IA répond dans la langue dans laquelle vous lui écrivez.</p></details>
+        <details><summary>Quelles langues parle-t-il ?</summary><p>L'application existe en anglais, en espagnol, en français, en allemand, en portugais et en chinois simplifié. Elle prend la langue de votre ordinateur, et vous pouvez en choisir une autre dans les Réglages. L'IA répond dans la langue dans laquelle vous lui écrivez.</p></details>
         <details><summary>Puis-je lui ajouter des choses ?</summary><p>Oui. Demandez une nouvelle compétence, et il l’écrit. Ou cherchez les compétences publiques dans l’application : avant d’en ajouter une, vous voyez qui l’a faite, tous ses fichiers et ce qui semble suspect. Les connecteurs le relient à d’autres applications et sites, comme votre agenda.</p></details>
         <details><summary>Puis-je importer mes discussions de ChatGPT ou de Claude ?</summary><p>Oui. Demandez-y vos données, puis choisissez dans les réglages le fichier que vous recevez. Il est lu sur votre PC. Une sauvegarde de tout, pour un autre disque ou un nouveau PC, tient aussi en un seul fichier.</p></details>
         <details><summary>Fonctionne-t-il sans internet ?</summary><p>Oui, une fois que tout est téléchargé : discussions, mémoire, code, images et voix. La recherche sur le web, la lecture d'articles et les IA dans le cloud en ont besoin.</p></details>
         <details><summary>Peut-il se casser lui-même ?</summary><p>Il ne peut modifier que les quelques fichiers qui le font penser, parler et apprendre. Une modification doit d'abord réussir des tests, et toutes les anciennes versions sont conservées. Le reste de l'application est verrouillé.</p></details>
         <details><summary>Puis-je lire son code ?</summary><p>La partie qu'il réécrit, oui : c'est du JavaScript ordinaire, et l'application vous montre chaque modification. L'application qui l'entoure est gratuite, mais pas open source.</p></details>
         <details><summary>Comment fonctionnent les mises à jour ?</summary><p>Toutes seules. Alcor récupère la nouvelle version en arrière-plan, et elle est là au prochain démarrage. Une petite icône apparaît quand elle est prête, si vous la voulez tout de suite. Vous pouvez désactiver cela dans les Réglages. Vos discussions, sa mémoire, ses compétences et les IA restent.</p></details>
-        <details><summary>Comment le désinstaller ?</summary><p>Dans les paramètres de Windows, sous Applications. On vous demande alors si les IA et vos discussions doivent aussi être supprimées.</p></details>
-        <details><summary>Fonctionne-t-il sur Mac ou Linux ?</summary><p>Pas encore. Pour l'instant, il faut Windows 11 et un processeur 64 bits d'Intel ou d'AMD.</p></details>
+        <details><summary>Comment le désinstaller ?</summary><p>Dans les paramètres de Windows, sous Applications. On vous demande alors si les IA et vos discussions doivent aussi être supprimées. Sous Linux, supprimez le paquet <strong>alcor</strong> ou son dossier. Sur un Mac, mettez-le à la corbeille.</p></details>
+        <details><summary>Fonctionne-t-il sur Mac ou Linux ?</summary><p>Oui, depuis la version 4.1, en <a href="#others">bêta</a>. Tous les éditeurs y sont. Certaines parties ont encore besoin de Windows 11, comme les IA préinstallées et Orbit.</p></details>
       </div>
     </div>
 
