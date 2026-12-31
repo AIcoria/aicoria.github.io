@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Alcor，会改写自己的 AI</title>
-<meta name="description" content="一个免费的 AI，在你自己的 Windows 电脑上运行。它会记住你告诉它的事，从错误中学习，改进自己的代码，每次改动都等你批准。">
+<title>Alcor Studio，免费的游戏引擎，带有 3D、视频和照片编辑器</title>
+<meta name="description" content="制作 3D 和 2D 游戏，搭建模型并做动画，编辑视频和照片，画画和做音乐，全部在你电脑上的一个免费应用里完成。">
 <meta name="theme-color" content="#0d1843">
 <link rel="canonical" href="https://aicoria.github.io/zh/">
 <link rel="alternate" hreflang="en" href="https://aicoria.github.io/">
@@ -17,24 +17,25 @@
 <link rel="alternate" hreflang="x-default" href="https://aicoria.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aicoria.github.io/zh/">
-<meta property="og:title" content="Alcor，会改写自己的 AI">
-<meta property="og:description" content="一个免费的 AI，在你自己的 Windows 电脑上运行。它会改进自己的代码，改之前先问你。">
+<meta property="og:title" content="Alcor Studio，免费的游戏引擎，带有 3D、视频和照片编辑器">
+<meta property="og:description" content="游戏、3D 模型、视频、照片、绘画和音乐，全部在你电脑上的一个免费应用里。">
 <meta property="og:image" content="https://aicoria.github.io/pictures/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?4.5.0"></script>
-<link rel="stylesheet" href="../style.css?4.5.0">
-<script type="module" src="../site.js?4.5.0"></script>
+<script src="../theme.js?4.5.1"></script>
+<link rel="stylesheet" href="../style.css?4.5.1">
+<script type="module" src="../site.js?4.5.1"></script>
 </head>
 <body>
-<a class="skip" href="#itself">跳到正文</a>
+<a class="skip" href="#spaces">跳到正文</a>
 
 <nav class="bar" aria-label="本页内容">
   <div class="wide">
     <a class="name" href="#top"><svg data-rings="4" aria-hidden="true"></svg>Alcor</a>
     <ul>
-      <li><a href="#itself">它能做什么</a></li>
+      <li><a href="#spaces">它能做什么</a></li>
+      <li><a href="#ai">带 AI 的版本</a></li>
       <li><a href="#stays">隐私</a></li>
       <li><a href="#questions">常见问题</a></li>
     </ul>
@@ -54,42 +55,112 @@
   <canvas id="stars" aria-hidden="true"></canvas>
   <div class="wide opening">
     <p id="also" hidden><a href="../" lang="en" hreflang="en" hidden>This page is also in English</a><a href="../es/" lang="es" hreflang="es" hidden>Esta página también está en español</a><a href="../fr/" lang="fr" hreflang="fr" hidden>Cette page existe aussi en français</a><a href="../de/" lang="de" hreflang="de" hidden>Diese Seite gibt es auch auf Deutsch</a><a href="../pt/" lang="pt-BR" hreflang="pt" hidden>Esta página também está em português</a></p>
-    <h1>会改写自己的 AI，改之前先问你</h1>
-    <p class="lead">Alcor 在你自己的 Windows 电脑上运行。它会记住你告诉它的事，从错误中学习，并改进自己的代码。每次改动都会先经过测试，然后等你同意。</p>
+    <h1>在一个免费应用里制作游戏、3D、视频和照片</h1>
+    <p class="lead">Alcor Studio 是一个游戏引擎，带有 3D 模型、视频、照片、绘画和音乐编辑器。在其中一个里做的东西，可以用在其他编辑器里。</p>
     <div class="buttons">
       <div>
-        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="下载带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>带预装 AI</a>
-        <p>首次打开时会自动下载</p>
+        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载 Alcor Studio</a>
+        <p>117 MB，只有编辑器</p>
       </div>
       <div>
-        <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="下载不带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>不带预装 AI</a>
-        <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="下载不带预装 AI、但带记忆 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>不带预装 AI</a>
-        <p class="alone">只有应用，AI 由你自己添加</p>
-        <p class="along">应用，加一个用于记忆的小型 AI</p>
-        <button class="add" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="alone" d="M10 4.5v11M4.5 10h11"/><path class="along" d="m4.5 10.5 3.700 3.700 7.300-8"/></svg><span class="alone">添加记忆 AI</span><span class="along">已添加记忆 AI</span></button>
+        <a class="button clear" href="#with-ai">自带 AI 的版本</a>
+        <p>编辑器，加上在你电脑上运行的 AI</p>
       </div>
     </div>
     <p class="small">免费，适用于 Windows 11，另有 <a href="#others">Linux 和 Mac</a> 测试版。<a href="#download">我该选哪个？</a></p>
   </div>
   <div class="wide above">
+    <p class="caption">这是你所在时区此刻的北方星空。金色的那颗就是 Alcor（辅星），北斗七星斗柄上一颗暗淡的小星。古人曾用它来测试视力。</p>
+  </div>
+  <figure class="wide window first">
+    <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/game-light-phone.webp"><img src="../pictures/game-light-1200.webp" srcset="../pictures/game-light-1200.webp 1200w, ../pictures/game-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" alt="Alcor 的游戏编辑器：一座绿色小岛上有骑士、村庄、水井和发光的传送门。下面是可以添加的树、花和其他东西。"></picture>
+    <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/game-dark-phone.webp"><img src="../pictures/game-dark-1200.webp" srcset="../pictures/game-dark-1200.webp 1200w, ../pictures/game-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" alt="Alcor 的游戏编辑器：一座绿色小岛上有骑士、村庄、水井和发光的传送门。下面是可以添加的树、花和其他东西。"></picture>
+  </figure>
+</header>
+
+<main>
+<section id="spaces">
+  <div class="wide">
+    <h2>一个游戏引擎，还有制作游戏里一切内容的编辑器</h2>
+    <p class="large">全部亲手制作，编程或不编程都可以。也可以连接你已有的 AI，比如 Claude，让它在编辑器里和你一起工作。</p>
+  </div>
+  <div class="wide pair">
+    <h3>游戏</h3>
+    <p>制作自己的 3D 或 2D 游戏，会不会编程都可以。有 35 个现成的游戏，从平台跳跃、赛车到解谜、策略、卡牌、弹球和故事。选一个来改，让 Alcor 为你生成整个世界，或者告诉你连接的 AI 想要什么，它会做出来并自己试玩。角色（也包括像素画）、画面、效果、材质、着色器、任务、过场动画、音乐和声音都有专门的编辑器。免费素材库里有数千个模型和材质，并标明每一个的许可证。</p>
+    <p>做好的游戏是一个快速的 Windows 程序、一个网页，或一个手机可扫的二维码。朋友可以和你一起玩：你在自己的电脑上开房，他们用一个简短的加入码加入。</p>
+  </div>
+  <div class="wide far">
+    <div>
+      <h3>3D</h3>
+      <p>用各种形状和现成模型拼出一个模型，像在 Blender 中一样拉出面、磨圆棱边，像黏土一样塑形，给它上色，或者直接说出你想要什么。这一切都由你的显卡计算，还可以用 W A S D 在其中飞行。然后让它走路、开动或倒下，用在视频里。也可以保存给 3D 打印机、Unity、Unreal、Godot 或 Blender 使用，或存成能转动模型的网页。</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/3d-light-phone.webp"><img src="../pictures/3d-light-1200.webp" srcset="../pictures/3d-light-1200.webp 1200w, ../pictures/3d-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的 3D 编辑器：一个带着发光笑容的琥珀色机器人在挥手，旁边是一盆仙人掌。下方是部件列表。"></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/3d-dark-phone.webp"><img src="../pictures/3d-dark-1200.webp" srcset="../pictures/3d-dark-1200.webp 1200w, ../pictures/3d-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的 3D 编辑器：一个带着发光笑容的琥珀色机器人在挥手，旁边是一盆仙人掌。下方是部件列表。"></picture>
+    </figure>
+  </div>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/video-light-phone.webp"><img src="../pictures/video-light-1200.webp" srcset="../pictures/video-light-1200.webp 1200w, ../pictures/video-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的视频编辑器：一个面包，上面有标题 Sunday bread 和一行字幕。旁边是可供选择的滤镜，下面的时间轴上有三个片段、转场、文字、字幕和音乐。"></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/video-dark-phone.webp"><img src="../pictures/video-dark-1200.webp" srcset="../pictures/video-dark-1200.webp 1200w, ../pictures/video-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的视频编辑器：一个面包，上面有标题 Sunday bread 和一行字幕。旁边是可供选择的滤镜，下面的时间轴上有三个片段、转场、文字、字幕和音乐。"></picture>
+    </figure>
+    <div>
+      <h3>视频</h3>
+      <p>在时间轴上剪辑，或者直接说要改什么：47 种滤镜、35 种转场、曲线和色轮，还有随时间的变化。它会去掉停顿，写出逐词亮起的字幕，还能加上 3D 动画标题。长视频可以变成竖屏短片段。</p>
+    </div>
+  </div>
+  <div class="wide far">
+    <div>
+      <h3>图片和绘画</h3>
+      <p>图层、画笔、选区、蒙版和滤镜，和大型修图软件里的一样。可以自己动手，也支持数位板，或者说出要改什么。一帧一帧地画 2D 动画，或让图层动起来，然后存成 GIF 或放进视频。</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/photo-light-phone.webp"><img src="../pictures/photo-light-1200.webp" srcset="../pictures/photo-light-1200.webp 1200w, ../pictures/photo-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的图片编辑器：一张海报，湖面上空是北极光，有雪山、亮着窗的小木屋和标题 North。旁边是它的图层。"></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/photo-dark-phone.webp"><img src="../pictures/photo-dark-1200.webp" srcset="../pictures/photo-dark-1200.webp 1200w, ../pictures/photo-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的图片编辑器：一张海报，湖面上空是北极光，有雪山、亮着窗的小木屋和标题 North。旁边是它的图层。"></picture>
+    </figure>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wide">
+    <h2>如果你想要，也有自带 AI 的版本</h2>
+    <p class="large">完整版 Alcor 也有所有这些编辑器，还有一个在你电脑上运行的 AI。你可以提问、写作、做计划，或者直接说话。给它一个目标，它会连续工作几个小时。</p>
     <fieldset class="tabs" id="looks"><legend class="unseen">应用的外观</legend>
       <label><input type="radio" name="look" value="apple" checked><span>Apple 风格</span></label>
       <label><input type="radio" name="look" value="windows"><span>Windows 风格</span></label>
       <label><input type="radio" name="look" value="simple"><span>简洁</span></label>
     </fieldset>
-    <p class="caption">这是你所在时区此刻的北方星空。金色的那颗就是 Alcor（辅星），北斗七星斗柄上一颗暗淡的小星。古人曾用它来测试视力。</p>
   </div>
-  <figure class="wide window first" data-look="apple">
-    <picture class="apple in-light"><source media="(max-width: 700px)" srcset="../pictures/apple-light-phone.webp"><img src="../pictures/apple-light-1200.webp" srcset="../pictures/apple-light-1200.webp 1200w, ../pictures/apple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Apple 风格的 Alcor。它回答冬夜用双筒望远镜能看到什么：它查看了记忆，用表格列出四样东西，并记下这个人想找到开阳星和辅星。"></picture>
-    <picture class="apple in-dark"><source media="(max-width: 700px)" srcset="../pictures/apple-dark-phone.webp"><img src="../pictures/apple-dark-1200.webp" srcset="../pictures/apple-dark-1200.webp 1200w, ../pictures/apple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Apple 风格的 Alcor，深色。它回答冬夜用双筒望远镜能看到什么：它查看了记忆，用表格列出四样东西，并记下这个人想找到开阳星和辅星。"></picture>
-    <picture class="windows in-light"><source media="(max-width: 700px)" srcset="../pictures/windows-light-phone.webp"><img src="../pictures/windows-light-1200.webp" srcset="../pictures/windows-light-1200.webp 1200w, ../pictures/windows-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，Windows 风格"></picture>
-    <picture class="windows in-dark"><source media="(max-width: 700px)" srcset="../pictures/windows-dark-phone.webp"><img src="../pictures/windows-dark-1200.webp" srcset="../pictures/windows-dark-1200.webp 1200w, ../pictures/windows-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，Windows 风格，深色"></picture>
-    <picture class="simple in-light"><source media="(max-width: 700px)" srcset="../pictures/simple-light-phone.webp"><img src="../pictures/simple-light-1200.webp" srcset="../pictures/simple-light-1200.webp 1200w, ../pictures/simple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，简洁风格"></picture>
-    <picture class="simple in-dark"><source media="(max-width: 700px)" srcset="../pictures/simple-dark-phone.webp"><img src="../pictures/simple-dark-1200.webp" srcset="../pictures/simple-dark-1200.webp 1200w, ../pictures/simple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，简洁风格，深色"></picture>
+  <figure class="wide window looks" data-look="apple">
+    <picture class="apple in-light"><source media="(max-width: 700px)" srcset="../pictures/apple-light-phone.webp"><img src="../pictures/apple-light-1200.webp" loading="lazy" srcset="../pictures/apple-light-1200.webp 1200w, ../pictures/apple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Apple 风格的 Alcor。它回答冬夜用双筒望远镜能看到什么：它查看了记忆，用表格列出四样东西，并记下这个人想找到开阳星和辅星。"></picture>
+    <picture class="apple in-dark"><source media="(max-width: 700px)" srcset="../pictures/apple-dark-phone.webp"><img src="../pictures/apple-dark-1200.webp" loading="lazy" srcset="../pictures/apple-dark-1200.webp 1200w, ../pictures/apple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Apple 风格的 Alcor，深色。它回答冬夜用双筒望远镜能看到什么：它查看了记忆，用表格列出四样东西，并记下这个人想找到开阳星和辅星。"></picture>
+    <picture class="windows in-light"><source media="(max-width: 700px)" srcset="../pictures/windows-light-phone.webp"><img src="../pictures/windows-light-1200.webp" loading="lazy" srcset="../pictures/windows-light-1200.webp 1200w, ../pictures/windows-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，Windows 风格"></picture>
+    <picture class="windows in-dark"><source media="(max-width: 700px)" srcset="../pictures/windows-dark-phone.webp"><img src="../pictures/windows-dark-1200.webp" loading="lazy" srcset="../pictures/windows-dark-1200.webp 1200w, ../pictures/windows-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，Windows 风格，深色"></picture>
+    <picture class="simple in-light"><source media="(max-width: 700px)" srcset="../pictures/simple-light-phone.webp"><img src="../pictures/simple-light-1200.webp" loading="lazy" srcset="../pictures/simple-light-1200.webp 1200w, ../pictures/simple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，简洁风格"></picture>
+    <picture class="simple in-dark"><source media="(max-width: 700px)" srcset="../pictures/simple-dark-phone.webp"><img src="../pictures/simple-dark-1200.webp" loading="lazy" srcset="../pictures/simple-dark-1200.webp 1200w, ../pictures/simple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="同一段对话，简洁风格，深色"></picture>
   </figure>
-</header>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/code-light-phone.webp"><img src="../pictures/code-light-1200.webp" srcset="../pictures/code-light-1200.webp 1200w, ../pictures/code-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 做了一个显示今天月亮模样的网页。网页就在对话旁边运行：盈凸月，被照亮 74%。"></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/code-dark-phone.webp"><img src="../pictures/code-dark-1200.webp" srcset="../pictures/code-dark-1200.webp 1200w, ../pictures/code-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 做了一个显示今天月亮模样的网页。网页就在对话旁边运行：盈凸月，被照亮 74%。"></picture>
+    </figure>
+    <div>
+      <h3>代码</h3>
+      <p>说出你想要的东西。它会写代码，能运行 19 种语言，并修复出错的地方。你可以检查每一行改动，也可以全部撤销。</p>
+    </div>
+  </div>
+  <div class="wide far">
+    <div>
+      <h3>科学</h3>
+      <p>它会查找并阅读论文，把自己的每个论断与来源对照，并标出无法证实的内容。它还能用你的数据画出图表。</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/science-light-phone.webp"><img src="../pictures/science-light-1200.webp" srcset="../pictures/science-light-1200.webp 1200w, ../pictures/science-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 算出了奥斯陆、罗马和内罗毕全年的白昼时长，并画成有三条线的图表。"></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/science-dark-phone.webp"><img src="../pictures/science-dark-1200.webp" srcset="../pictures/science-dark-1200.webp 1200w, ../pictures/science-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 算出了奥斯陆、罗马和内罗毕全年的白昼时长，并画成有三条线的图表。"></picture>
+    </figure>
+  </div>
+</section>
 
-<main>
 <section id="itself" class="wide">
   <div class="beside">
     <div>
@@ -183,73 +254,6 @@
   </div>
 </section>
 
-<section id="spaces">
-  <div class="wide">
-    <h2>一个应用，聊天、代码、科学、照片、视频、3D 和游戏都能做</h2>
-    <p class="large">提问、写作、做计划，或者直接开口说话。给它看图片、文档，以及 YouTube、TikTok 和大多数网站的视频，也可以让它为你画画。给它一个目标，它会连续工作好几个小时。</p>
-  </div>
-  <div class="wide far left">
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/code-light-phone.webp"><img src="../pictures/code-light-1200.webp" srcset="../pictures/code-light-1200.webp 1200w, ../pictures/code-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 做了一个显示今天月亮模样的网页。网页就在对话旁边运行：盈凸月，被照亮 74%。"></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/code-dark-phone.webp"><img src="../pictures/code-dark-1200.webp" srcset="../pictures/code-dark-1200.webp 1200w, ../pictures/code-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 做了一个显示今天月亮模样的网页。网页就在对话旁边运行：盈凸月，被照亮 74%。"></picture>
-    </figure>
-    <div>
-      <h3>代码</h3>
-      <p>说出你想要的东西。它会写代码，能运行 19 种语言，并修复出错的地方。你可以检查每一行改动，也可以全部撤销。</p>
-    </div>
-  </div>
-  <div class="wide far">
-    <div>
-      <h3>科学</h3>
-      <p>它会查找并阅读论文，把自己的每个论断与来源对照，并标出无法证实的内容。它还能用你的数据画出图表。</p>
-    </div>
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/science-light-phone.webp"><img src="../pictures/science-light-1200.webp" srcset="../pictures/science-light-1200.webp 1200w, ../pictures/science-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 算出了奥斯陆、罗马和内罗毕全年的白昼时长，并画成有三条线的图表。"></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/science-dark-phone.webp"><img src="../pictures/science-dark-1200.webp" srcset="../pictures/science-dark-1200.webp 1200w, ../pictures/science-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 算出了奥斯陆、罗马和内罗毕全年的白昼时长，并画成有三条线的图表。"></picture>
-    </figure>
-  </div>
-  <div class="wide far left">
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/video-light-phone.webp"><img src="../pictures/video-light-1200.webp" srcset="../pictures/video-light-1200.webp 1200w, ../pictures/video-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的视频编辑器：一个面包，上面有标题 Sunday bread 和一行字幕。旁边是可供选择的滤镜，下面的时间轴上有三个片段、转场、文字、字幕和音乐。"></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/video-dark-phone.webp"><img src="../pictures/video-dark-1200.webp" srcset="../pictures/video-dark-1200.webp 1200w, ../pictures/video-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的视频编辑器：一个面包，上面有标题 Sunday bread 和一行字幕。旁边是可供选择的滤镜，下面的时间轴上有三个片段、转场、文字、字幕和音乐。"></picture>
-    </figure>
-    <div>
-      <h3>视频</h3>
-      <p>在时间轴上剪辑，或者直接说要改什么：47 种滤镜、35 种转场、曲线和色轮，还有随时间的变化。它会去掉停顿，写出逐词亮起的字幕，还能加上 3D 动画标题。长视频可以变成竖屏短片段。</p>
-    </div>
-  </div>
-  <div class="wide far">
-    <div>
-      <h3>3D</h3>
-      <p>用各种形状和现成模型拼出一个模型，像在 Blender 中一样拉出面、磨圆棱边，像黏土一样塑形，给它上色，或者直接说出你想要什么。这一切都由你的显卡计算，还可以用 W A S D 在其中飞行。然后让它走路、开动或倒下，用在视频里。也可以保存给 3D 打印机、Unity、Unreal、Godot 或 Blender 使用，或存成能转动模型的网页。</p>
-    </div>
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/3d-light-phone.webp"><img src="../pictures/3d-light-1200.webp" srcset="../pictures/3d-light-1200.webp 1200w, ../pictures/3d-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的 3D 编辑器：一个带着发光笑容的琥珀色机器人在挥手，旁边是一盆仙人掌。下方是部件列表。旁边的对话里，Alcor 说明它搭建了什么。"></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/3d-dark-phone.webp"><img src="../pictures/3d-dark-1200.webp" srcset="../pictures/3d-dark-1200.webp 1200w, ../pictures/3d-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的 3D 编辑器：一个带着发光笑容的琥珀色机器人在挥手，旁边是一盆仙人掌。下方是部件列表。旁边的对话里，Alcor 说明它搭建了什么。"></picture>
-    </figure>
-  </div>
-  <div class="wide far left">
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/photo-light-phone.webp"><img src="../pictures/photo-light-1200.webp" srcset="../pictures/photo-light-1200.webp 1200w, ../pictures/photo-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的图片编辑器：一张海报，湖面上空是北极光，有雪山、亮着窗的小木屋和标题 North。旁边是它的图层。Alcor 在对话里说明做了什么。"></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/photo-dark-phone.webp"><img src="../pictures/photo-dark-1200.webp" srcset="../pictures/photo-dark-1200.webp 1200w, ../pictures/photo-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的图片编辑器：一张海报，湖面上空是北极光，有雪山、亮着窗的小木屋和标题 North。旁边是它的图层。Alcor 在对话里说明做了什么。"></picture>
-    </figure>
-    <div>
-      <h3>图片和绘画</h3>
-      <p>图层、画笔、选区、蒙版和滤镜，和大型修图软件里的一样。可以自己动手，也支持数位板，或者说出要改什么。一帧一帧地画 2D 动画，或让图层动起来，然后存成 GIF 或放进视频。</p>
-    </div>
-  </div>
-  <div class="wide far">
-    <div>
-      <h3>游戏</h3>
-      <p>制作自己的 3D 或 2D 游戏，会不会编程都可以。有 35 个现成的游戏，从平台跳跃、赛车到解谜、策略、卡牌、弹球和故事。选一个来改，让 Alcor 为你生成整个世界，或者说出想要什么，Alcor 会做出来并自己试玩。角色（也包括像素画）、画面、效果、材质、着色器、任务、过场动画、音乐和声音都有专门的编辑器。免费素材库里有数千个模型和材质，并标明每一个的许可证。</p>
-      <p>做好的游戏是一个快速的 Windows 程序、一个网页，或一个手机可扫的二维码。朋友可以和你一起玩：你在自己的电脑上开房，他们用一个简短的加入码加入。</p>
-    </div>
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/game-light-phone.webp"><img src="../pictures/game-light-1200.webp" srcset="../pictures/game-light-1200.webp 1200w, ../pictures/game-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的游戏编辑器：一座绿色小岛上有骑士、村庄、水井和发光的传送门。下面是可以添加的树、花和其他东西。"></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/game-dark-phone.webp"><img src="../pictures/game-dark-1200.webp" srcset="../pictures/game-dark-1200.webp 1200w, ../pictures/game-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor 的游戏编辑器：一座绿色小岛上有骑士、村庄、水井和发光的传送门。下面是可以添加的树、花和其他东西。"></picture>
-    </figure>
-  </div>
-</section>
 
 <section class="wide" id="orbit">
   <div class="beside">
@@ -297,7 +301,19 @@
 
 <section id="download">
   <div class="wide">
-    <h2>下载 Alcor 4.5.0</h2>
+    <h2>下载 Alcor Studio 4.5.1</h2>
+    <div class="main" id="studio">
+      <div>
+        <p>包含所有编辑器：游戏、3D、视频、照片、绘画和音乐。免费，无需账号，不自带 AI。</p>
+        <p>你已经有 AI 了吗？一键连接 Claude、Codex、Cursor 或其他 AI，它就能在编辑器里和你一起工作。不需要 API 密钥。以后想要 Alcor 的其他功能，可以在设置里打开。</p>
+      </div>
+      <div>
+        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载 Alcor Studio</a>
+        <p class="size">117 MB，适用于 Windows 11</p>
+      </div>
+    </div>
+
+    <h3 class="then" id="with-ai">自带 AI 的 Alcor</h3>
     <div class="choices">
       <div>
         <h3>带预装 AI</h3>
@@ -307,7 +323,7 @@
           <p>一个小型 AI，即使你换了说法，也能找到对应的记忆。</p>
         </div>
         <p class="size">117 MB，之后再下载 7 到 35 GB</p>
-        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="下载带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载带 AI 的版本</a>
+        <a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="下载带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载带 AI 的版本</a>
       </div>
       <div>
         <h3>不带预装 AI</h3>
@@ -320,15 +336,6 @@
         <p class="size"><span class="alone">117 MB</span><span class="along">117 MB，之后再下载 0.7 GB</span></p>
         <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="下载不带预装 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载不带 AI 的版本</a>
         <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="下载不带预装 AI、但带记忆 AI 的 Alcor"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载带记忆 AI 的版本</a>
-      </div>
-    </div>
-
-    <div class="apart" id="studio">
-      <h3>Alcor Studio，只有编辑器</h3>
-      <div>
-        <p>适合已经有 AI 的人。它包含游戏、照片、视频、3D 和音乐编辑器，不含内置 AI。一键连接 Claude、Codex、Cursor 或其他 AI，它就会在编辑器里和你一起工作，无需 API 密钥。以后想要 Alcor 的其他功能，可以在设置中开启。</p>
-        <p class="size">117 MB</p>
-        <a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>下载 Alcor Studio</a>
       </div>
     </div>
 
@@ -385,7 +392,7 @@
           <pre><code>Get-FileHash Alcor*</code></pre>
           <p>在 Linux 或 Mac 的终端中：</p>
           <pre><code>shasum -a 256 Alcor*</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>d868ebf35856b03f8dd6e5684b37cb41489bff0492dfcf8dc248fa0ce641d811</dd><dt>Alcor-setup.exe</dt><dd>cf42c019232c69df8b6b9b8312542b4cc93d1c75fb36311df9bd6ba2f8906fc0</dd><dt>Alcor-setup-with-memory.exe</dt><dd>aebd1b8422f3dbbc08add648515c72ef2b1b0b261013fcacf8803d880410449d</dd><dt>Alcor-Studio-setup.exe</dt><dd>fafa66266caf261a91f52986474b80f1f3f58e92c8024e02bdafbeb6195057e7</dd><dt>Alcor-linux.deb</dt><dd>a10851f4ee596fc501fc2ca669b62c45247f8afae02968f10489d665d8d03ed4</dd><dt>Alcor-linux.tar.gz</dt><dd>1dc438efc2d84241e7fdd30c9f96c7b0d20af3e63a979227f465ebd26eddf163</dd><dt>Alcor-mac.dmg</dt><dd>55c60688eb8a9f5424e88d8fa8f82d9751678e1dc18093d913d38e9948bd0f3a</dd><dt>Alcor-mac-intel.dmg</dt><dd>c2889ae96b81c40559e6ec259a46f5c4456fd1b870ce8e6fc5320abbfdc4ae4f</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>01ca8eb31ce2b4ec47b5ddc51892c1117665e48d81e563c6ba804e8e84f77b73</dd><dt>Alcor-setup.exe</dt><dd>2c4fe84344ad7412ce2d7ec75159847b150223467bfba3f451ecf0588678d651</dd><dt>Alcor-setup-with-memory.exe</dt><dd>e8648869694f52e225fdf3b128bfeeb200c62e2e3346e7acf9653c5aa739329f</dd><dt>Alcor-Studio-setup.exe</dt><dd>b77e979b86d90f3bb2bd34571c368ffeebd3db7121f82d42f1894a825d20ef3a</dd><dt>Alcor-linux.deb</dt><dd>72195622659f90f49807059fecbcb29beeb24ab5458c5b11a5f035ec7f2da311</dd><dt>Alcor-linux.tar.gz</dt><dd>33e35e520a5680b458f209ab8a8065a15002b377e6891dbbdaeb68e3129eb9c9</dd><dt>Alcor-mac.dmg</dt><dd>84c9fb561c5e237b7a1a05ceec67618b35678aef7826576eadaa7b76763b0a6a</dd><dt>Alcor-mac-intel.dmg</dt><dd>e2469ffff9866473f8a7dbca2091496d65f4acc216fd276d8a2ad4db77fe8c3c</dd></dl>
         </details>
       </div>
     </div>

@@ -1,4 +1,4 @@
-import { ALCOR, DIPPER, STARS } from './stars.js?4.5.0';
+import { ALCOR, DIPPER, STARS } from './stars.js?4.5.1';
 
 // ---- The sky -------------------------------------------------------------------
 // A long photo of the northern sky, as it is now for people in this time zone. The stars
@@ -221,7 +221,7 @@ if (theirs && theirs !== its && before !== its) {
 
 // ---- What can be switched ----------------------------------------------------------
 
-const looks = document.querySelector('#looks'), shown = document.querySelector('.first');
+const looks = document.querySelector('#looks'), shown = document.querySelector('[data-look]');
 for (const input of looks.querySelectorAll('input')) {
   if (input.checked) shown.dataset.look = input.value; // the browser may still know the last choice
   input.addEventListener('change', () => { shown.dataset.look = input.value; });

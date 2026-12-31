@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Alcor, una IA que se reescribe a sí misma</title>
-<meta name="description" content="Una IA gratuita para tu propio PC con Windows. Recuerda lo que le cuentas, aprende de sus errores y mejora su propio código, y cada cambio espera tu visto bueno.">
+<title>Alcor Studio, un motor de juegos gratis con editores de 3D, vídeo y fotos</title>
+<meta name="description" content="Crea juegos en 3D y 2D, construye y anima modelos 3D, edita vídeos y fotos, dibuja y haz música, todo en una sola app gratis en tu PC.">
 <meta name="theme-color" content="#0d1843">
 <link rel="canonical" href="https://aicoria.github.io/es/">
 <link rel="alternate" hreflang="en" href="https://aicoria.github.io/">
@@ -17,24 +17,25 @@
 <link rel="alternate" hreflang="x-default" href="https://aicoria.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aicoria.github.io/es/">
-<meta property="og:title" content="Alcor, una IA que se reescribe a sí misma">
-<meta property="og:description" content="Una IA gratuita para tu propio PC con Windows. Mejora su propio código, y antes te pregunta.">
+<meta property="og:title" content="Alcor Studio, un motor de juegos gratis con editores de 3D, vídeo y fotos">
+<meta property="og:description" content="Juegos, modelos 3D, vídeos, fotos, dibujos y música, todo en una sola app gratis en tu PC.">
 <meta property="og:image" content="https://aicoria.github.io/pictures/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../pictures/icon.png" type="image/png">
 <link rel="preload" href="../fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../theme.js?4.5.0"></script>
-<link rel="stylesheet" href="../style.css?4.5.0">
-<script type="module" src="../site.js?4.5.0"></script>
+<script src="../theme.js?4.5.1"></script>
+<link rel="stylesheet" href="../style.css?4.5.1">
+<script type="module" src="../site.js?4.5.1"></script>
 </head>
 <body>
-<a class="skip" href="#itself">Ir al contenido</a>
+<a class="skip" href="#spaces">Ir al contenido</a>
 
 <nav class="bar" aria-label="En esta página">
   <div class="wide">
     <a class="name" href="#top"><svg data-rings="4" aria-hidden="true"></svg>Alcor</a>
     <ul>
-      <li><a href="#itself">Qué hace</a></li>
+      <li><a href="#spaces">Qué hace</a></li>
+      <li><a href="#ai">Con una IA</a></li>
       <li><a href="#stays">Privacidad</a></li>
       <li><a href="#questions">Preguntas</a></li>
     </ul>
@@ -54,42 +55,112 @@
   <canvas id="stars" aria-hidden="true"></canvas>
   <div class="wide opening">
     <p id="also" hidden><a href="../" lang="en" hreflang="en" hidden>This page is also in English</a><a href="../fr/" lang="fr" hreflang="fr" hidden>Cette page existe aussi en français</a><a href="../de/" lang="de" hreflang="de" hidden>Diese Seite gibt es auch auf Deutsch</a><a href="../pt/" lang="pt-BR" hreflang="pt" hidden>Esta página também está em português</a><a href="../zh/" lang="zh-CN" hreflang="zh" hidden>此页面也有简体中文版</a></p>
-    <h1>Una IA que se reescribe a sí misma, y antes te pregunta</h1>
-    <p class="lead">Alcor funciona en tu propio PC con Windows. Recuerda lo que le cuentas, aprende de sus errores y mejora su propio código. Cada cambio se prueba y después espera tu visto bueno.</p>
+    <h1>Crea juegos, 3D, vídeos y fotos en una sola app gratis</h1>
+    <p class="lead">Alcor Studio es un motor de juegos con editores de modelos 3D, vídeo, fotos, dibujo y música. Lo que haces en uno, lo puedes usar en los demás.</p>
     <div class="buttons">
       <div>
-        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="Descargar Alcor con las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Con las IA preinstaladas</a>
-        <p>Se descargan la primera vez que se abre</p>
+        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar Alcor Studio</a>
+        <p>117 MB, solo los editores</p>
       </div>
       <div>
-        <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="Descargar Alcor sin las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Sin las IA preinstaladas</a>
-        <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="Descargar Alcor sin las IA preinstaladas, pero con la IA de memoria"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Sin las IA preinstaladas</a>
-        <p class="alone">Solo la app, y tú añades una IA</p>
-        <p class="along">La app y una pequeña IA para su memoria</p>
-        <button class="add" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="alone" d="M10 4.5v11M4.5 10h11"/><path class="along" d="m4.5 10.5 3.700 3.700 7.300-8"/></svg><span class="alone">Añadir la IA de memoria</span><span class="along">IA de memoria añadida</span></button>
+        <a class="button clear" href="#with-ai">Con su propia IA</a>
+        <p>Los editores y una IA en tu PC</p>
       </div>
     </div>
     <p class="small">Gratis, para Windows 11, y como beta para <a href="#others">Linux y Mac</a>. <a href="#download">¿Cuál necesito?</a></p>
   </div>
   <div class="wide above">
+    <p class="caption">Este es el cielo del norte sobre tu zona horaria en este momento. La estrella dorada es Alcor, una estrella tenue en la cola de la Osa Mayor. Antiguamente servía para poner a prueba la vista.</p>
+  </div>
+  <figure class="wide window first">
+    <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/game-light-phone.webp"><img src="../pictures/game-light-1200.webp" srcset="../pictures/game-light-1200.webp 1200w, ../pictures/game-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" alt="El editor de juegos de Alcor: un caballero en una isla verde con un pueblo, un pozo y un portal que brilla. Debajo hay árboles, flores y otras cosas para añadir."></picture>
+    <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/game-dark-phone.webp"><img src="../pictures/game-dark-1200.webp" srcset="../pictures/game-dark-1200.webp 1200w, ../pictures/game-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" alt="El editor de juegos de Alcor: un caballero en una isla verde con un pueblo, un pozo y un portal que brilla. Debajo hay árboles, flores y otras cosas para añadir."></picture>
+  </figure>
+</header>
+
+<main>
+<section id="spaces">
+  <div class="wide">
+    <h2>Un motor de juegos, y un editor para todo lo que hay en el juego</h2>
+    <p class="large">Hazlo todo a mano, con o sin programar. O conecta una IA que ya tengas, como Claude, y deja que trabaje contigo en los editores.</p>
+  </div>
+  <div class="wide pair">
+    <h3>Juegos</h3>
+    <p>Haz tus propios juegos en 3D o 2D, programando o sin programar. Hay 35 juegos listos, desde plataformas y carreras hasta puzles, estrategia, cartas, pinball e historias. Elige uno y cámbialo, deja que se construya un mundo entero para ti, o dile a la IA que conectaste cómo debe ser, y ella lo construye y lo prueba. Hay creadores de personajes, también en pixel art, pantallas, efectos, materiales y shaders, de misiones y escenas, y de música y sonidos. Una biblioteca gratuita tiene miles de modelos y materiales, y muestra la licencia de cada uno.</p>
+    <p>Un juego terminado es un programa rápido para Windows, una página web o un código que tu móvil escanea. Tus amigos pueden jugarlo contigo: lo alojas en tu propio PC y ellos se unen con un código corto.</p>
+  </div>
+  <div class="wide far">
+    <div>
+      <h3>3D</h3>
+      <p>Monta un modelo con formas y modelos listos, saca sus caras y redondea sus aristas como en Blender, moldéalo como arcilla, píntalo o di cómo debe ser. Todo se calcula en tu tarjeta gráfica, y vuelas por él con W A S D. Después haz que camine, circule o se caiga, y úsalo en un vídeo. O guárdalo para tu impresora 3D, para Unity, Unreal, Godot o Blender, o como una página web en la que se puede girar.</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/3d-light-phone.webp"><img src="../pictures/3d-light-1200.webp" srcset="../pictures/3d-light-1200.webp 1200w, ../pictures/3d-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor 3D de Alcor: un robot ámbar con una sonrisa luminosa saluda junto a un cactus en una maceta. Debajo está la lista de sus partes."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/3d-dark-phone.webp"><img src="../pictures/3d-dark-1200.webp" srcset="../pictures/3d-dark-1200.webp 1200w, ../pictures/3d-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor 3D de Alcor: un robot ámbar con una sonrisa luminosa saluda junto a un cactus en una maceta. Debajo está la lista de sus partes."></picture>
+    </figure>
+  </div>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/video-light-phone.webp"><img src="../pictures/video-light-1200.webp" srcset="../pictures/video-light-1200.webp 1200w, ../pictures/video-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de vídeo de Alcor: una hogaza de pan con el título Sunday bread y un subtítulo. Al lado hay filtros para elegir, y debajo una línea de tiempo con tres clips, transiciones, textos, subtítulos y música."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/video-dark-phone.webp"><img src="../pictures/video-dark-1200.webp" srcset="../pictures/video-dark-1200.webp 1200w, ../pictures/video-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de vídeo de Alcor: una hogaza de pan con el título Sunday bread y un subtítulo. Al lado hay filtros para elegir, y debajo una línea de tiempo con tres clips, transiciones, textos, subtítulos y música."></picture>
+    </figure>
+    <div>
+      <h3>Vídeo</h3>
+      <p>Corta en una línea de tiempo o di qué debe cambiar: 47 filtros, 35 transiciones, curvas y ruedas de color, y cambios con el tiempo. Quita las pausas, escribe subtítulos que se iluminan palabra por palabra y pone encima títulos 3D animados. De un vídeo largo saca clips cortos verticales.</p>
+    </div>
+  </div>
+  <div class="wide far">
+    <div>
+      <h3>Fotos y dibujos</h3>
+      <p>Capas, pinceles, selecciones, máscaras y filtros, como los conoces de los grandes programas de fotos. Hazlo a mano, también con una tableta gráfica, o di qué debe cambiar. Dibuja animaciones 2D imagen por imagen o haz que se mueva una capa, y guárdalo como GIF o ponlo en un vídeo.</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/photo-light-phone.webp"><img src="../pictures/photo-light-1200.webp" srcset="../pictures/photo-light-1200.webp 1200w, ../pictures/photo-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de fotos de Alcor: un cartel con auroras boreales sobre un lago, montañas nevadas, una cabaña con una ventana iluminada y el título North. Al lado están sus capas."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/photo-dark-phone.webp"><img src="../pictures/photo-dark-1200.webp" srcset="../pictures/photo-dark-1200.webp 1200w, ../pictures/photo-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de fotos de Alcor: un cartel con auroras boreales sobre un lago, montañas nevadas, una cabaña con una ventana iluminada y el título North. Al lado están sus capas."></picture>
+    </figure>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wide">
+    <h2>Si quieres, con su propia IA</h2>
+    <p class="large">El Alcor completo tiene también todos estos editores, y una IA que funciona en tu PC. Pregunta, escribe y planifica, o habla en voz alta. Dale un objetivo, y sigue trabajando en él durante horas.</p>
     <fieldset class="tabs" id="looks"><legend class="unseen">El aspecto de la app</legend>
       <label><input type="radio" name="look" value="apple" checked><span>Estilo Apple</span></label>
       <label><input type="radio" name="look" value="windows"><span>Estilo Windows</span></label>
       <label><input type="radio" name="look" value="simple"><span>Sencillo</span></label>
     </fieldset>
-    <p class="caption">Este es el cielo del norte sobre tu zona horaria en este momento. La estrella dorada es Alcor, una estrella tenue en la cola de la Osa Mayor. Antiguamente servía para poner a prueba la vista.</p>
   </div>
-  <figure class="wide window first" data-look="apple">
-    <picture class="apple in-light"><source media="(max-width: 700px)" srcset="../pictures/apple-light-phone.webp"><img src="../pictures/apple-light-1200.webp" srcset="../pictures/apple-light-1200.webp 1200w, ../pictures/apple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor en su estilo Apple. Responde qué se puede ver con prismáticos una noche de invierno: ha mirado en su memoria, enumera cuatro cosas en una tabla y anota que la persona quiere encontrar Mizar y Alcor."></picture>
-    <picture class="apple in-dark"><source media="(max-width: 700px)" srcset="../pictures/apple-dark-phone.webp"><img src="../pictures/apple-dark-1200.webp" srcset="../pictures/apple-dark-1200.webp 1200w, ../pictures/apple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor en su estilo Apple, oscuro. Responde qué se puede ver con prismáticos una noche de invierno: ha mirado en su memoria, enumera cuatro cosas en una tabla y anota que la persona quiere encontrar Mizar y Alcor."></picture>
-    <picture class="windows in-light"><source media="(max-width: 700px)" srcset="../pictures/windows-light-phone.webp"><img src="../pictures/windows-light-1200.webp" srcset="../pictures/windows-light-1200.webp 1200w, ../pictures/windows-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo Windows"></picture>
-    <picture class="windows in-dark"><source media="(max-width: 700px)" srcset="../pictures/windows-dark-phone.webp"><img src="../pictures/windows-dark-1200.webp" srcset="../pictures/windows-dark-1200.webp 1200w, ../pictures/windows-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo Windows, oscuro"></picture>
-    <picture class="simple in-light"><source media="(max-width: 700px)" srcset="../pictures/simple-light-phone.webp"><img src="../pictures/simple-light-1200.webp" srcset="../pictures/simple-light-1200.webp 1200w, ../pictures/simple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo sencillo"></picture>
-    <picture class="simple in-dark"><source media="(max-width: 700px)" srcset="../pictures/simple-dark-phone.webp"><img src="../pictures/simple-dark-1200.webp" srcset="../pictures/simple-dark-1200.webp 1200w, ../pictures/simple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo sencillo, oscuro"></picture>
+  <figure class="wide window looks" data-look="apple">
+    <picture class="apple in-light"><source media="(max-width: 700px)" srcset="../pictures/apple-light-phone.webp"><img src="../pictures/apple-light-1200.webp" loading="lazy" srcset="../pictures/apple-light-1200.webp 1200w, ../pictures/apple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor en su estilo Apple. Responde qué se puede ver con prismáticos una noche de invierno: ha mirado en su memoria, enumera cuatro cosas en una tabla y anota que la persona quiere encontrar Mizar y Alcor."></picture>
+    <picture class="apple in-dark"><source media="(max-width: 700px)" srcset="../pictures/apple-dark-phone.webp"><img src="../pictures/apple-dark-1200.webp" loading="lazy" srcset="../pictures/apple-dark-1200.webp 1200w, ../pictures/apple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="Alcor en su estilo Apple, oscuro. Responde qué se puede ver con prismáticos una noche de invierno: ha mirado en su memoria, enumera cuatro cosas en una tabla y anota que la persona quiere encontrar Mizar y Alcor."></picture>
+    <picture class="windows in-light"><source media="(max-width: 700px)" srcset="../pictures/windows-light-phone.webp"><img src="../pictures/windows-light-1200.webp" loading="lazy" srcset="../pictures/windows-light-1200.webp 1200w, ../pictures/windows-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo Windows"></picture>
+    <picture class="windows in-dark"><source media="(max-width: 700px)" srcset="../pictures/windows-dark-phone.webp"><img src="../pictures/windows-dark-1200.webp" loading="lazy" srcset="../pictures/windows-dark-1200.webp 1200w, ../pictures/windows-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo Windows, oscuro"></picture>
+    <picture class="simple in-light"><source media="(max-width: 700px)" srcset="../pictures/simple-light-phone.webp"><img src="../pictures/simple-light-1200.webp" loading="lazy" srcset="../pictures/simple-light-1200.webp 1200w, ../pictures/simple-light-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo sencillo"></picture>
+    <picture class="simple in-dark"><source media="(max-width: 700px)" srcset="../pictures/simple-dark-phone.webp"><img src="../pictures/simple-dark-1200.webp" loading="lazy" srcset="../pictures/simple-dark-1200.webp 1200w, ../pictures/simple-dark-2384.webp 2384w" sizes="(min-width: 1260px) 1160px, 94vw" width="1192" height="766" loading="lazy" alt="El mismo chat en el estilo sencillo, oscuro"></picture>
   </figure>
-</header>
+  <div class="wide far left">
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/code-light-phone.webp"><img src="../pictures/code-light-1200.webp" srcset="../pictures/code-light-1200.webp 1200w, ../pictures/code-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha hecho una página web que muestra la luna tal como está hoy. La página se ejecuta junto al chat: una luna gibosa creciente, iluminada al 74 por ciento."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/code-dark-phone.webp"><img src="../pictures/code-dark-1200.webp" srcset="../pictures/code-dark-1200.webp 1200w, ../pictures/code-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha hecho una página web que muestra la luna tal como está hoy. La página se ejecuta junto al chat: una luna gibosa creciente, iluminada al 74 por ciento."></picture>
+    </figure>
+    <div>
+      <h3>Código</h3>
+      <p>Di qué quieres tener. Escribe el código, lo ejecuta en cualquiera de 19 lenguajes y arregla lo que falle. Puedes revisar cada línea cambiada y deshacerlo todo.</p>
+    </div>
+  </div>
+  <div class="wide far">
+    <div>
+      <h3>Ciencia</h3>
+      <p>Encuentra artículos y los lee, compara cada una de sus afirmaciones con la fuente y marca lo que no ha podido respaldar. Con tus números dibuja gráficos.</p>
+    </div>
+    <figure class="window">
+      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/science-light-phone.webp"><img src="../pictures/science-light-1200.webp" srcset="../pictures/science-light-1200.webp 1200w, ../pictures/science-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha calculado cuánta luz del día reciben Oslo, Roma y Nairobi a lo largo del año, y lo muestra en un gráfico con tres líneas."></picture>
+      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/science-dark-phone.webp"><img src="../pictures/science-dark-1200.webp" srcset="../pictures/science-dark-1200.webp 1200w, ../pictures/science-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha calculado cuánta luz del día reciben Oslo, Roma y Nairobi a lo largo del año, y lo muestra en un gráfico con tres líneas."></picture>
+    </figure>
+  </div>
+</section>
 
-<main>
 <section id="itself" class="wide">
   <div class="beside">
     <div>
@@ -183,73 +254,6 @@
   </div>
 </section>
 
-<section id="spaces">
-  <div class="wide">
-    <h2>Una sola app para chats, código, ciencia, fotos, vídeo, 3D y juegos</h2>
-    <p class="large">Pregunta, escribe y planifica, o habla en voz alta. Enséñale imágenes, documentos y vídeos de YouTube, TikTok y casi cualquier otro sitio, y pídele que dibuje para ti. Dale un objetivo, y sigue trabajando en él durante horas.</p>
-  </div>
-  <div class="wide far left">
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/code-light-phone.webp"><img src="../pictures/code-light-1200.webp" srcset="../pictures/code-light-1200.webp 1200w, ../pictures/code-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha hecho una página web que muestra la luna tal como está hoy. La página se ejecuta junto al chat: una luna gibosa creciente, iluminada al 74 por ciento."></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/code-dark-phone.webp"><img src="../pictures/code-dark-1200.webp" srcset="../pictures/code-dark-1200.webp 1200w, ../pictures/code-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha hecho una página web que muestra la luna tal como está hoy. La página se ejecuta junto al chat: una luna gibosa creciente, iluminada al 74 por ciento."></picture>
-    </figure>
-    <div>
-      <h3>Código</h3>
-      <p>Di qué quieres tener. Escribe el código, lo ejecuta en cualquiera de 19 lenguajes y arregla lo que falle. Puedes revisar cada línea cambiada y deshacerlo todo.</p>
-    </div>
-  </div>
-  <div class="wide far">
-    <div>
-      <h3>Ciencia</h3>
-      <p>Encuentra artículos y los lee, compara cada una de sus afirmaciones con la fuente y marca lo que no ha podido respaldar. Con tus números dibuja gráficos.</p>
-    </div>
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/science-light-phone.webp"><img src="../pictures/science-light-1200.webp" srcset="../pictures/science-light-1200.webp 1200w, ../pictures/science-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha calculado cuánta luz del día reciben Oslo, Roma y Nairobi a lo largo del año, y lo muestra en un gráfico con tres líneas."></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/science-dark-phone.webp"><img src="../pictures/science-dark-1200.webp" srcset="../pictures/science-dark-1200.webp 1200w, ../pictures/science-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="Alcor ha calculado cuánta luz del día reciben Oslo, Roma y Nairobi a lo largo del año, y lo muestra en un gráfico con tres líneas."></picture>
-    </figure>
-  </div>
-  <div class="wide far left">
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/video-light-phone.webp"><img src="../pictures/video-light-1200.webp" srcset="../pictures/video-light-1200.webp 1200w, ../pictures/video-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de vídeo de Alcor: una hogaza de pan con el título Sunday bread y un subtítulo. Al lado hay filtros para elegir, y debajo una línea de tiempo con tres clips, transiciones, textos, subtítulos y música."></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/video-dark-phone.webp"><img src="../pictures/video-dark-1200.webp" srcset="../pictures/video-dark-1200.webp 1200w, ../pictures/video-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de vídeo de Alcor: una hogaza de pan con el título Sunday bread y un subtítulo. Al lado hay filtros para elegir, y debajo una línea de tiempo con tres clips, transiciones, textos, subtítulos y música."></picture>
-    </figure>
-    <div>
-      <h3>Vídeo</h3>
-      <p>Corta en una línea de tiempo o di qué debe cambiar: 47 filtros, 35 transiciones, curvas y ruedas de color, y cambios con el tiempo. Quita las pausas, escribe subtítulos que se iluminan palabra por palabra y pone encima títulos 3D animados. De un vídeo largo saca clips cortos verticales.</p>
-    </div>
-  </div>
-  <div class="wide far">
-    <div>
-      <h3>3D</h3>
-      <p>Monta un modelo con formas y modelos listos, saca sus caras y redondea sus aristas como en Blender, moldéalo como arcilla, píntalo o di cómo debe ser. Todo se calcula en tu tarjeta gráfica, y vuelas por él con W A S D. Después haz que camine, circule o se caiga, y úsalo en un vídeo. O guárdalo para tu impresora 3D, para Unity, Unreal, Godot o Blender, o como una página web en la que se puede girar.</p>
-    </div>
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/3d-light-phone.webp"><img src="../pictures/3d-light-1200.webp" srcset="../pictures/3d-light-1200.webp 1200w, ../pictures/3d-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor 3D de Alcor: un robot ámbar con una sonrisa luminosa saluda junto a un cactus en una maceta. Debajo está la lista de sus partes. En el chat de al lado, Alcor dice lo que ha construido."></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/3d-dark-phone.webp"><img src="../pictures/3d-dark-1200.webp" srcset="../pictures/3d-dark-1200.webp 1200w, ../pictures/3d-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor 3D de Alcor: un robot ámbar con una sonrisa luminosa saluda junto a un cactus en una maceta. Debajo está la lista de sus partes. En el chat de al lado, Alcor dice lo que ha construido."></picture>
-    </figure>
-  </div>
-  <div class="wide far left">
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/photo-light-phone.webp"><img src="../pictures/photo-light-1200.webp" srcset="../pictures/photo-light-1200.webp 1200w, ../pictures/photo-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de fotos de Alcor: un cartel con auroras boreales sobre un lago, montañas nevadas, una cabaña con una ventana iluminada y el título North. Al lado están sus capas. En el chat, Alcor dice qué ha hecho."></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/photo-dark-phone.webp"><img src="../pictures/photo-dark-1200.webp" srcset="../pictures/photo-dark-1200.webp 1200w, ../pictures/photo-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de fotos de Alcor: un cartel con auroras boreales sobre un lago, montañas nevadas, una cabaña con una ventana iluminada y el título North. Al lado están sus capas. En el chat, Alcor dice qué ha hecho."></picture>
-    </figure>
-    <div>
-      <h3>Fotos y dibujos</h3>
-      <p>Capas, pinceles, selecciones, máscaras y filtros, como los conoces de los grandes programas de fotos. Hazlo a mano, también con una tableta gráfica, o di qué debe cambiar. Dibuja animaciones 2D imagen por imagen o haz que se mueva una capa, y guárdalo como GIF o ponlo en un vídeo.</p>
-    </div>
-  </div>
-  <div class="wide far">
-    <div>
-      <h3>Juegos</h3>
-      <p>Haz tus propios juegos en 3D o 2D, programando o sin programar. Hay 35 juegos listos, desde plataformas y carreras hasta puzles, estrategia, cartas, pinball e historias. Elige uno y cámbialo, deja que se construya un mundo entero para ti, o di cómo debe ser, y Alcor lo construye y lo prueba. Hay creadores de personajes, también en pixel art, pantallas, efectos, materiales y shaders, de misiones y escenas, y de música y sonidos. Una biblioteca gratuita tiene miles de modelos y materiales, y muestra la licencia de cada uno.</p>
-      <p>Un juego terminado es un programa rápido para Windows, una página web o un código que tu móvil escanea. Tus amigos pueden jugarlo contigo: lo alojas en tu propio PC y ellos se unen con un código corto.</p>
-    </div>
-    <figure class="window">
-      <picture class="in-light"><source media="(max-width: 700px)" srcset="../pictures/game-light-phone.webp"><img src="../pictures/game-light-1200.webp" srcset="../pictures/game-light-1200.webp 1200w, ../pictures/game-light-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de juegos de Alcor: un caballero en una isla verde con un pueblo, un pozo y un portal que brilla. Debajo hay árboles, flores y otras cosas para añadir."></picture>
-      <picture class="in-dark"><source media="(max-width: 700px)" srcset="../pictures/game-dark-phone.webp"><img src="../pictures/game-dark-1200.webp" srcset="../pictures/game-dark-1200.webp 1200w, ../pictures/game-dark-2384.webp 2384w" sizes="(min-width: 900px) 70vw, 94vw" width="1192" height="766" loading="lazy" alt="El editor de juegos de Alcor: un caballero en una isla verde con un pueblo, un pozo y un portal que brilla. Debajo hay árboles, flores y otras cosas para añadir."></picture>
-    </figure>
-  </div>
-</section>
 
 <section class="wide" id="orbit">
   <div class="beside">
@@ -297,7 +301,19 @@
 
 <section id="download">
   <div class="wide">
-    <h2>Descargar Alcor 4.5.0</h2>
+    <h2>Descargar Alcor Studio 4.5.1</h2>
+    <div class="main" id="studio">
+      <div>
+        <p>Todos los editores: juegos, 3D, vídeo, fotos, dibujo y música. Es gratis, no hay cuenta, y no trae una IA propia.</p>
+        <p>¿Ya tienes una IA? Conecta Claude, Codex, Cursor u otra con un clic, y trabaja contigo en los editores. No necesitas una clave de API. Si más tarde quieres el resto de Alcor, actívalo en Ajustes.</p>
+      </div>
+      <div>
+        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar Alcor Studio</a>
+        <p class="size">117 MB, para Windows 11</p>
+      </div>
+    </div>
+
+    <h3 class="then" id="with-ai">Alcor con su propia IA</h3>
     <div class="choices">
       <div>
         <h3>Con las IA preinstaladas</h3>
@@ -307,7 +323,7 @@
           <p>Una pequeña IA que encuentra los recuerdos adecuados, aunque uses otras palabras.</p>
         </div>
         <p class="size">117 MB, y después entre 7 y 35 GB más</p>
-        <a class="button gold" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="Descargar Alcor con las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar con las IA</a>
+        <a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe" aria-label="Descargar Alcor con las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar con las IA</a>
       </div>
       <div>
         <h3>Sin las IA preinstaladas</h3>
@@ -320,15 +336,6 @@
         <p class="size"><span class="alone">117 MB</span><span class="along">117 MB, y después 0,7 GB más</span></p>
         <a class="button clear alone" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup.exe" aria-label="Descargar Alcor sin las IA preinstaladas"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar sin IA</a>
         <a class="button clear along" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-setup-with-memory.exe" aria-label="Descargar Alcor sin las IA preinstaladas, pero con la IA de memoria"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar con la IA de memoria</a>
-      </div>
-    </div>
-
-    <div class="apart" id="studio">
-      <h3>Alcor Studio, solo los editores</h3>
-      <div>
-        <p>Para quienes ya tienen una IA. Tiene los editores de juegos, fotos, vídeo, 3D y música, y ninguna IA propia. Conecta Claude, Codex, Cursor u otra con un clic, y trabajará contigo en los editores. No necesitas clave de API. Si más adelante quieres el resto de Alcor, actívalo en Ajustes.</p>
-        <p class="size">117 MB</p>
-        <a class="button clear" href="https://github.com/AIcoria/alcor-app/releases/latest/download/Alcor-Studio-setup.exe"><svg class="down" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 17h12"/></svg>Descargar Alcor Studio</a>
       </div>
     </div>
 
@@ -385,7 +392,7 @@
           <pre><code>Get-FileHash Alcor*</code></pre>
           <p>En el terminal de Linux o de un Mac:</p>
           <pre><code>shasum -a 256 Alcor*</code></pre>
-          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>d868ebf35856b03f8dd6e5684b37cb41489bff0492dfcf8dc248fa0ce641d811</dd><dt>Alcor-setup.exe</dt><dd>cf42c019232c69df8b6b9b8312542b4cc93d1c75fb36311df9bd6ba2f8906fc0</dd><dt>Alcor-setup-with-memory.exe</dt><dd>aebd1b8422f3dbbc08add648515c72ef2b1b0b261013fcacf8803d880410449d</dd><dt>Alcor-Studio-setup.exe</dt><dd>fafa66266caf261a91f52986474b80f1f3f58e92c8024e02bdafbeb6195057e7</dd><dt>Alcor-linux.deb</dt><dd>a10851f4ee596fc501fc2ca669b62c45247f8afae02968f10489d665d8d03ed4</dd><dt>Alcor-linux.tar.gz</dt><dd>1dc438efc2d84241e7fdd30c9f96c7b0d20af3e63a979227f465ebd26eddf163</dd><dt>Alcor-mac.dmg</dt><dd>55c60688eb8a9f5424e88d8fa8f82d9751678e1dc18093d913d38e9948bd0f3a</dd><dt>Alcor-mac-intel.dmg</dt><dd>c2889ae96b81c40559e6ec259a46f5c4456fd1b870ce8e6fc5320abbfdc4ae4f</dd></dl>
+          <dl class="sums"><dt>Alcor-setup-with-AIs.exe</dt><dd>01ca8eb31ce2b4ec47b5ddc51892c1117665e48d81e563c6ba804e8e84f77b73</dd><dt>Alcor-setup.exe</dt><dd>2c4fe84344ad7412ce2d7ec75159847b150223467bfba3f451ecf0588678d651</dd><dt>Alcor-setup-with-memory.exe</dt><dd>e8648869694f52e225fdf3b128bfeeb200c62e2e3346e7acf9653c5aa739329f</dd><dt>Alcor-Studio-setup.exe</dt><dd>b77e979b86d90f3bb2bd34571c368ffeebd3db7121f82d42f1894a825d20ef3a</dd><dt>Alcor-linux.deb</dt><dd>72195622659f90f49807059fecbcb29beeb24ab5458c5b11a5f035ec7f2da311</dd><dt>Alcor-linux.tar.gz</dt><dd>33e35e520a5680b458f209ab8a8065a15002b377e6891dbbdaeb68e3129eb9c9</dd><dt>Alcor-mac.dmg</dt><dd>84c9fb561c5e237b7a1a05ceec67618b35678aef7826576eadaa7b76763b0a6a</dd><dt>Alcor-mac-intel.dmg</dt><dd>e2469ffff9866473f8a7dbca2091496d65f4acc216fd276d8a2ad4db77fe8c3c</dd></dl>
         </details>
       </div>
     </div>
